@@ -1,0 +1,176 @@
+% !TEX program = xelatex
+% Memoria - Actividad 2 (Grupal): Planificación para un rover marciano
+% Formato (rúbrica): Calibri o similar, 12 pt, interlineado 1.5, entrega en PDF,
+% máximo 8 páginas sin contar portada ni apéndices.
+% Compila con XeLaTeX o LuaLaTeX (Calibri) o con pdfLaTeX (Carlito).
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{iftex}
+
+% --- Idioma ----------------------------------------------------------------
+\usepackage[spanish,provide=*]{babel}
+
+% --- Tipografía: Calibri o similar -----------------------------------------
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \IfFileExists{carlito.sty}{%
+    \usepackage[sfdefault,lf]{carlito}%
+  }{%
+    \usepackage{tgheros}%
+    \renewcommand{\familydefault}{\sfdefault}%
+  }
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Calibri}{%
+    \setmainfont{Calibri}%
+  }{%
+    \IfFontExistsTF{Carlito}{%
+      \setmainfont{Carlito}%
+    }{%
+      \setmainfont{TeX Gyre Heros}%
+    }%
+  }
+\fi
+
+% --- Formato de página -----------------------------------------------------
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing % interlineado 1.5
+
+% --- Paquetes útiles -------------------------------------------------------
+\usepackage{graphicx}
+\graphicspath{{figuras/}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{titlesec}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+
+\captionsetup{font=small}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single}
+
+% --- Títulos: "Parte N." en el cuerpo y "Apéndice X." en los apéndices ------
+\titleformat{\section}{\Large\bfseries\raggedright}{Parte \thesection.}{0.5em}{}
+
+% --- Hueco de sección sin redactar: sustituir por el texto ------------------
+\newcommand{\pendiente}{\leavevmode\par}
+
+% --- Datos de portada ------------------------------------------------------
+\newcommand{\integrantes}{Alexis Barra\\ Ignacio [Apellido]}
+\newcommand{\asignatura}{Razonamiento y Planificación Automática}
+\newcommand{\titulo}{Actividad 2 (Grupal): Planificación para un \textit{rover} marciano}
+
+\begin{document}
+
+% =========================================================================
+% PORTADA
+% =========================================================================
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\Large Máster Universitario en Inteligencia Artificial\par}
+  \vspace{0.5cm}
+  {\large \asignatura\par}
+  \vspace{3cm}
+  {\LARGE\bfseries \titulo\par}
+  \vfill
+  {\large \integrantes\par}
+  \vspace{0.5cm}
+  {\large \today\par}
+\end{titlepage}
+
+% La numeración comienza tras la portada (la portada no cuenta en la extensión)
+\setcounter{page}{1}
+
+% =========================================================================
+% PARTE 1
+% =========================================================================
+\section{Instalación y prueba del entorno de desarrollo y conceptos básicos}
+
+\subsection{Instalación del entorno de desarrollo y planificador}
+\pendiente
+
+\subsection{Encadenamiento hacia delante}
+\pendiente
+
+\subsection{Encadenamiento hacia atrás}
+\pendiente
+
+\subsection{Ejecución y análisis del caso base}
+\pendiente
+
+% =========================================================================
+% PARTE 2
+% =========================================================================
+\section{Modificación del estado inicial y objetivos}
+
+\subsection{Nuevo \textit{waypoint} con muestras de suelo y roca}
+\pendiente
+
+\subsection{Incorporación de un segundo \textit{rover}}
+\pendiente
+
+% =========================================================================
+% PARTE 3
+% =========================================================================
+\section{Ejecución y evaluación del planificador}
+
+\subsection{Análisis del caso 2.1 y comparación con el caso base}
+\pendiente
+
+\subsection{Análisis del caso 2.2 y comparación con el caso base}
+\pendiente
+
+\subsection{Conclusiones}
+\pendiente
+
+% =========================================================================
+% PARTE 4
+% =========================================================================
+\section{Modificación del dominio}
+
+\subsection{Descripción de la solución}
+\pendiente
+
+\subsection{Nuevo fichero de dominio}
+\pendiente
+
+\subsection{Caso de prueba}
+\pendiente
+
+\subsection{Ejecución y análisis del resultado}
+\pendiente
+
+% =========================================================================
+% APARTADOS FINALES
+% =========================================================================
+\section*{Dificultades encontradas}
+\pendiente
+
+\section*{Declaración de uso de IA}
+\pendiente
+
+% Normas APA: orden alfabético y sangría francesa.
+\section*{Referencias}
+\begingroup
+\setlength{\parindent}{-1.27cm}
+\setlength{\leftskip}{1.27cm}
+\pendiente
+\endgroup
+
+% =========================================================================
+% APÉNDICES (no cuentan en la extensión)
+% =========================================================================
+\clearpage
+\appendix
+\titleformat{\section}{\Large\bfseries\raggedright}{Apéndice \thesection.}{0.5em}{}
+
+\section{Capturas de la ejecución del planificador}
+\pendiente
+
+\end{document}

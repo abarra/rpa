@@ -408,6 +408,7 @@ Base para la declaración de la memoria.
 | 2026-11-29 | Alexis | Claude Code | Análisis del enunciado y la rúbrica, reparto de tareas y creación de este documento |
 | 2026-11-30 | Alexis | Claude Code | Lectura de las transcripciones de clase y elaboración de la guía de la sección 11 |
 | 2026-12-01 | Alexis | Claude Code | Commit y push de los cambios y actualización de este documento y del README |
+| 2026-12-01 | Alexis | Claude Code | Esqueleto de la memoria en LaTeX (portada, títulos y formato, sin desarrollo), actualización de este documento y commit |
 
 ## 10. Bitácora
 
@@ -419,6 +420,7 @@ Base para la declaración de la memoria.
 | 2026-11-30 | Alexis | Añadidas la fecha de entrega, las reglas dadas en clase y la guía de clases (sección 11) |
 | 2026-11-30 | Alexis | Primera prueba con PDDL: plan obtenido para el mundo de bloques |
 | 2026-12-01 | Alexis | Extensión PDDL y planificador remoto configurados; ejemplos de PDDL subidos al repositorio |
+| 2026-12-01 | Alexis | Esqueleto de la memoria en `Development/Memoria_Actividad2/Memoria_Actividad2.tex`; falta el contenido y el apellido de Ignacio |
 
 ---
 
