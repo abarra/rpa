@@ -6,7 +6,7 @@
 | **Integrantes** | Alexis Barra · Ignacio _(apellido por confirmar)_ |
 | **Fecha de entrega** | **2026-12-07** (lunes), según el profesor en clase; hora por confirmar en la plataforma |
 | **Fuentes** | `muinar04_act2.docx` · `Rúbrica_MIA_RYPA_act2.xlsx` · `Actividad2_Grupal_Código_para_estudiantes/` · grabaciones de clase (sección 11) |
-| **Última actualización** | 2026-11-30 |
+| **Última actualización** | 2026-12-01 |
 
 **Estados:** ⬜ pendiente · 🟡 en curso · 🔵 en revisión · ✅ terminado · ⛔ bloqueado
 
@@ -18,7 +18,7 @@
 
 | ID | Tarea | Pts | Depende de (solo tareas propias) | Estado |
 |---|---|---:|---|---|
-| A0 | Entorno propio y ejecución propia del caso base | – | – | ⬜ |
+| A0 | Entorno propio y ejecución propia del caso base | – | – | 🟡 |
 | 1.1 | Evidencia de instalación | 1,0 | A0 | ⬜ |
 | 2.1 | Problema 2.1: código y comentarios | 1,0 | – | ⬜ |
 | 2.2 | Problema 2.2: código y comentarios | 1,0 | – | ⬜ |
@@ -217,7 +217,7 @@ Quedan 0,5 páginas para dificultades, declaración de IA y referencias. Las cap
 
 ## 4. Checklist por persona
 
-El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respondió y listaba `dual-bfws-ffparser` y `lama-first`. No se ha ejecutado ningún problema todavía. Alternativa en línea: editor.planning.domains. El servicio falló durante el laboratorio de clase; ver el plan alternativo en 11.5.
+El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respondió y listaba `dual-bfws-ffparser` y `lama-first`. El 2026-11-30 se obtuvo un plan de 4 acciones para el mundo de bloques (`PDDL/Mundo_de_bloques_PDDL/problem.plan`, que no indica el planificador usado). El caso base del *rover* sigue sin ejecutarse. Alternativa en línea: editor.planning.domains. El servicio falló durante el laboratorio de clase; ver el plan alternativo en 11.5.
 
 ### 4.1 Alexis
 
@@ -225,12 +225,12 @@ El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respond
 - [ ] Semana 9, min 32–56: explicación de la actividad
 - [ ] Semana 10, min 3–28, 39–46 y 52–130: laboratorio de PDDL
 - [ ] Semana 11, min 10–55: teoría de planificación
-- [ ] Material «PDL Lab» descargado de la plataforma
+- [ ] Material «PDL Lab» descargado de la plataforma (en `PDDL/` están el mundo de bloques y la inspección industrial; faltan las diapositivas)
 
 **A0 — Entorno**
 - [x] VS Code instalado
-- [ ] Extensión PDDL: `code --install-extension jan-dolejsi.pddl` (el 2026-11-30 no estaba instalada)
-- [ ] Planificador remoto configurado
+- [x] Extensión PDDL (`jan-dolejsi.pddl` 2.28.2)
+- [x] Planificador remoto configurado
 - [ ] Caso base ejecutado con los dos planificadores y métricas en la sección 5
 
 **Parte 1**
@@ -407,6 +407,7 @@ Base para la declaración de la memoria.
 |---|---|---|---|
 | 2026-11-29 | Alexis | Claude Code | Análisis del enunciado y la rúbrica, reparto de tareas y creación de este documento |
 | 2026-11-30 | Alexis | Claude Code | Lectura de las transcripciones de clase y elaboración de la guía de la sección 11 |
+| 2026-12-01 | Alexis | Claude Code | Commit y push de los cambios y actualización de este documento y del README |
 
 ## 10. Bitácora
 
@@ -416,6 +417,8 @@ Base para la declaración de la memoria.
 | 2026-11-29 | Alexis | Reparto rehecho en dos bloques paralelos sin bloqueos |
 | 2026-11-29 | Alexis | Creado `PASOS.txt` con los pasos de cada integrante |
 | 2026-11-30 | Alexis | Añadidas la fecha de entrega, las reglas dadas en clase y la guía de clases (sección 11) |
+| 2026-11-30 | Alexis | Primera prueba con PDDL: plan obtenido para el mundo de bloques |
+| 2026-12-01 | Alexis | Extensión PDDL y planificador remoto configurados; ejemplos de PDDL subidos al repositorio |
 
 ---
 
