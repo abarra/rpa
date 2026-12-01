@@ -24,3 +24,6 @@
 
 # --- LibreOffice: ficheros de bloqueo ---
 .~lock.*#
+
+# --- Clases grabadas (videos y transcripciones, 4 GB) ---
+/Clases/

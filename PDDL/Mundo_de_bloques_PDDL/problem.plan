@@ -1,0 +1,10 @@
+;;!domain: bloques
+;;!problem: bloques-ejemplo
+
+0.00000: (PICK-UP B)
+0.00100: (STACK B C)
+0.00200: (PICK-UP A)
+0.00300: (STACK A B)
+
+; Makespan: 0.003
+; Metric: 0.003
