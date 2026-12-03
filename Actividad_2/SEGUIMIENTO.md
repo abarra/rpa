@@ -409,6 +409,9 @@ Base para la declaración de la memoria.
 | 2026-11-30 | Alexis | Claude Code | Lectura de las transcripciones de clase y elaboración de la guía de la sección 11 |
 | 2026-12-01 | Alexis | Claude Code | Commit y push de los cambios y actualización de este documento y del README |
 | 2026-12-01 | Alexis | Claude Code | Esqueleto de la memoria en LaTeX (portada, títulos y formato, sin desarrollo), actualización de este documento y commit |
+| 2026-12-02 | Alexis | Claude Code | Recorte de capturas y redacción del apéndice de instalación (1.1); explicación de encadenamiento hacia delante y hacia atrás y de BFWS; redacción de 1.2, 1.3 y 1.4 a partir de borradores; apéndice con la salida del planificador; referencias APA; corrección ortográfica |
+| 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
+| 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
 
 ## 10. Bitácora
 
