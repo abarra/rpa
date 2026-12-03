@@ -1,0 +1,18 @@
+;;!domain: Rover-battery
+;;!problem: roverprob25262
+
+0.00000: (calibrate rover0 camera0 objective1 waypoint1)
+0.00100: (take_image rover0 waypoint1 objective1 camera0 high_res)
+0.00200: (communicate_image_data rover0 general objective1 high_res waypoint1 waypoint2)
+0.00300: (navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b2 b1)
+0.00400: (sample_soil rover0 rover0store waypoint2)
+0.00500: (drop rover0 rover0store)
+0.00600: (recharge rover0 general waypoint2 bat0 b4 b1)
+0.00700: (navigate-bat rover0 waypoint2 waypoint1 bat0 b4 b4 b3)
+0.00800: (navigate-bat rover0 waypoint1 waypoint3 bat0 b4 b3 b2)
+0.00900: (sample_rock rover0 rover0store waypoint3)
+0.01000: (communicate_rock_data rover0 general waypoint3 waypoint3 waypoint2)
+0.01100: (communicate_soil_data rover0 general waypoint2 waypoint3 waypoint2)
+
+; Makespan: 0.011000000000000003
+; Metric: 0.011000000000000003
