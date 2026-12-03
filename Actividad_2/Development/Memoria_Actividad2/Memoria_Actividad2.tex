@@ -52,6 +52,7 @@
 \usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
 
 \captionsetup{font=small}
+\captionsetup[table]{name=Tabla} % babel en español usa "Cuadro" por defecto
 \lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single}
 
 % --- Títulos: "Parte N." en el cuerpo y "Apéndice X." en los apéndices ------
@@ -93,16 +94,81 @@
 \section{Instalación y prueba del entorno de desarrollo y conceptos básicos}
 
 \subsection{Instalación del entorno de desarrollo y planificador}
-\pendiente
+Para el entorno de desarrollo se optó por usar Visual Studio Code versión 1.148.0 instalando la extensión de PDDL de Jan Dolejsi. Esta extensión agrega funcionalidades a Visual Studio Code para trabajar con proyectos de PDDL, los cuales no son nativos en este IDE. Los pasos que se siguieron para la instalación, configuración y prueba del entorno de desarrollo fueron los siguientes:
+
+{\sloppy % permite cortar líneas con nombres de fichero largos sin desbordar el margen
+\begin{enumerate}
+    \item Búsqueda e instalación de la extensión PDDL de Jan Dolejsi desde el \textit{marketplace}.
+    \item Ejecución del planificador sobre \texttt{rovers\_dominio.pddl} con \textit{PDDL: Run the planner and display the plan} (\texttt{Alt+P}).
+    \item Configuración del servicio público de \textit{planning.domains} como planificador remoto (\textit{Planning-as-a-service}).
+    \item Selección del planificador BFWS (\texttt{dual-bfws-ffparser}) entre los que ofrece el servicio.
+    \item Obtención de un plan de 12 acciones en 1,961~s y exportación del mismo como \texttt{rovers\_problema.plan}.
+\end{enumerate}
+}
+\noindent El detalle de cada paso, con las capturas correspondientes, se recoge en el Apéndice~\ref{app:instalacion}.
 
 \subsection{Encadenamiento hacia delante}
-\pendiente
+El Encadenamiento hacia delante significa que el planificador busca un plan partiendo desde el estado inicial y avanzando hacia el objetivo (Russell y Norvig, 2021). En nuestro caso el estado inicial es que el rover0 está en waypoint1, con el almacén vacío y la cámara sin calibrar, y el goal es comunicar la información de la muestra de suelo tomada en el waypoint 2,  comunicar la información de la muestra de roca tomada en el waypoint 3,  comunicar una imagen de alta resolución del objetivo 1. Como posibles primeros pasos de las acciones aplicables en ese estado son:
+
+\begin{enumerate}
+\item calibrate rover0 camera0 objective1 waypoint1, porque objective1 es visible desde waypoint1.
+\item sample\_rock rover0 rover0store waypoint1, porque hay una muestra de roca en waypoint1.
+\item navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b2 b1, porque el rover puede desplazarse de waypoint1 a waypoint2 y la batería puede bajar de b2 a b1.
+\item navigate-bat rover0 waypoint1 waypoint3 bat0 b4 b2 b1, porque el rover puede desplazarse de waypoint1 a waypoint3 y la batería puede bajar de b2 a b1.
+\end{enumerate}
+
+No hay más acciones aplicables en el estado inicial: \texttt{recharge} exige estar en \texttt{waypoint2}, donde se encuentra el \textit{lander}; \texttt{drop} requiere el almacén lleno, y \texttt{take\_image} y las acciones de comunicación necesitan una calibración o unos datos que todavía no existen.
+
+Para la ejecución se utilizó el planificador BFWS (\textit{Best-First Width Search}) en su variante Dual-BFWS (\texttt{dual-bfws-ffparser}) (Lipovetzky y Geffner, 2017). BFWS realiza una búsqueda \textit{best-first} hacia delante que genera el espacio de estados de forma incremental: expande primero los estados más \textit{novedosos}, es decir, los que hacen verdaderos hechos o combinaciones de hechos no vistos antes en la búsqueda, y desempata por el número de metas pendientes. Si esta fase no encuentra solución, lanza una búsqueda completa guiada por la heurística del plan relajado de FF (Hoffmann y Nebel, 2001). Esta heurística no forma parte del modelo PDDL, que solo describe el dominio y el problema, sino que es interna del planificador. En este caso el plan se encontró en la primera fase (1-BFWS), por lo que no fue necesaria la búsqueda con la heurística de FF.
+
+El plan obtenido comienza con una de las acciones aplicables en el estado inicial:
+\begin{center}
+\texttt{0.00000: (CALIBRATE ROVER0 CAMERA0 OBJECTIVE1 WAYPOINT1)}
+\end{center}
+Tanto \texttt{calibrate} como \texttt{navigate-bat} generan estados novedosos y ninguna cumple todavía una meta, por lo que el orden entre ambas no puede atribuirse con certeza a la heurística. Aun así, empezar por la calibración es coherente: es imprescindible para obtener la imagen de \texttt{objective1}, no elimina ningún hecho ni consume batería, y permite tomar la imagen sin mover el \textit{rover}, como hace la segunda acción del plan (\texttt{take\_image} en \texttt{waypoint1}). En cambio, \texttt{sample\_rock} en \texttt{waypoint1}, aunque es aplicable, no contribuye al objetivo, que exige la roca de \texttt{waypoint3}.
 
 \subsection{Encadenamiento hacia atrás}
-\pendiente
+El encadenamiento hacia atrás significa que el planificador busca un plan partiendo desde el objetivo y retrocediendo hacia el estado inicial (Russell y Norvig, 2021). El estado inicial y el objetivo son los descritos en el apartado anterior, ya que el dominio y el problema no cambian. Ninguno de los planificadores disponibles en el servicio realiza búsqueda hacia atrás, por lo que este análisis es conceptual y no tiene validación empírica directa. En este caso los candidatos a primer paso no son las acciones aplicables en el estado inicial, sino las acciones \textit{relevantes} para el objetivo, es decir, las que producen alguna de sus metas sin eliminar ninguna otra:
+
+{\sloppy
+\begin{enumerate}
+\item communicate\_soil\_data rover0 general waypoint2 ?x waypoint2, con ?x igual a waypoint0, waypoint1 o waypoint3, porque es la única acción que produce communicated\_soil\_data waypoint2.
+\item communicate\_rock\_data rover0 general waypoint3 ?x waypoint2, con ?x igual a waypoint0, waypoint1 o waypoint3, porque es la única acción que produce communicated\_rock\_data waypoint3.
+\item communicate\_image\_data rover0 general objective1 high\_res ?x waypoint2, con ?x igual a waypoint0, waypoint1 o waypoint3, porque es la única acción que produce communicated\_image\_data objective1 high\_res.
+\end{enumerate}
+}
+
+En las tres acciones el último parámetro queda fijado en \texttt{waypoint2}, porque la precondición \texttt{at\_lander general ?y} solo se cumple donde está el \textit{lander}, mientras que \texttt{?x}, el \textit{waypoint} desde el que se transmite, puede ser cualquiera de los visibles desde \texttt{waypoint2} por la precondición \texttt{visible ?x ?y}. Cada candidata da lugar así a tres acciones instanciadas, nueve en total. Al elegir una acción, las metas que produce se sustituyen por sus precondiciones, y la búsqueda termina cuando todas las metas pendientes se cumplen en el estado inicial; el plan son las acciones encontradas en orden inverso. A diferencia del encadenamiento hacia delante, acciones aplicables pero irrelevantes, como \texttt{sample\_rock} en \texttt{waypoint1} o \texttt{navigate-bat}, no se consideran en este primer paso porque no producen ninguna meta.
+
+Aunque BFWS busca hacia delante, el plan obtenido leído en orden inverso ilustra este razonamiento. Su última acción es uno de los tres candidatos, con \texttt{?x = waypoint3}:
+\begin{center}
+{\small\texttt{0.01100: (COMMUNICATE\_ROCK\_DATA ROVER0 GENERAL WAYPOINT3 WAYPOINT3 WAYPOINT2)}}
+\end{center}
+Para ejecutarla, el \textit{rover} debe tener el análisis de la roca de \texttt{waypoint3} y estar en ese \textit{waypoint}; retrocediendo, esto lleva a \texttt{sample\_rock}, que a su vez requiere vaciar el almacén (\texttt{drop}) y desplazarse a \texttt{waypoint3} (\texttt{navigate-bat}). Esta cadena coincide con las cuatro últimas acciones del plan en orden inverso. Empezar por la meta de roca es una elección arbitraria: hacerlo por la de suelo o la de imagen daría otro orden igualmente válido.
 
 \subsection{Ejecución y análisis del caso base}
-\pendiente
+El caso base se ejecutó con Dual-BFWS (\texttt{dual-bfws-ffparser}) a través del servicio remoto configurado en el apartado 1.1, sin modificar ningún parámetro del planificador. La tabla~\ref{tab:caso-base} resume los datos de la ejecución.
+
+\begin{table}[tbp]
+\centering
+\small
+\begin{tabularx}{0.9\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Planificador & Dual-BFWS (\texttt{dual-bfws-ffparser}) \\
+Problema instanciado & 82 acciones, 40 \textit{fluents} y 3 metas \\
+Búsqueda ejecutada & 1-BFWS (primera fase de Dual-BFWS) \\
+Coste del plan & 12 acciones (coste unitario) \\
+Nodos generados / expandidos & 166 / 113 \\
+Tiempo de búsqueda & 0,00046~s (1,966~s con la comunicación remota) \\
+\bottomrule
+\end{tabularx}
+\caption{Datos de la ejecución del caso base.}
+\label{tab:caso-base}
+\end{table}
+
+El plan consigue primero la imagen de \texttt{objective1} sin mover el \textit{rover}, ya que puede calibrar, fotografiar y transmitir desde \texttt{waypoint1}. Después se desplaza a \texttt{waypoint2}, donde recarga la batería junto al \textit{lander} y toma la muestra de suelo; vuelve a \texttt{waypoint1}, desde donde la transmite de camino a \texttt{waypoint3}, y allí vacía el almacén (\texttt{drop}), toma la muestra de roca y la transmite. El orden de los desplazamientos viene impuesto por la batería: el \textit{rover} parte con nivel \texttt{b2}, suficiente solo para dos movimientos, y necesita al menos tres porque no hay conexión directa entre \texttt{waypoint2} y \texttt{waypoint3}; visitar primero \texttt{waypoint2} le permite recargar. El plan no contiene acciones innecesarias: las tres metas requieren siete acciones de obtención y transmisión de datos, incluida la calibración, a las que se suman tres desplazamientos, una recarga y un \texttt{drop}, imprescindible porque el \textit{rover} dispone de un único almacén.
+
+La traza confirma que el plan se encontró en la primera fase, 1-BFWS, sin necesidad de la búsqueda completa. El reducido número de nodos expandidos (113) refleja la eficacia de la poda por novedad, que descarta los estados que no aportan hechos nuevos.
 
 % =========================================================================
 % PARTE 2
@@ -110,7 +176,17 @@
 \section{Modificación del estado inicial y objetivos}
 
 \subsection{Nuevo \textit{waypoint} con muestras de suelo y roca}
-\pendiente
+{\sloppy % nombres de predicados largos sin desbordar el margen
+Partiendo del problema inicial, se añadió un nuevo \textit{waypoint} con muestras de suelo y roca, sin modificar el dominio. Los cambios se realizaron en el fichero \texttt{rovers\_parte2.1\_problema.pddl}, donde cada bloque nuevo está señalado con el comentario \texttt{; Parte 2.1}:
+
+\begin{itemize}
+    \item \textbf{Nuevo objeto.} Se declaró \texttt{waypoint4} de tipo \texttt{Waypoint}.
+    \item \textbf{Conexiones.} \texttt{waypoint4} se conectó con \texttt{waypoint2} y \texttt{waypoint3} mediante los predicados \texttt{visible} y \texttt{can\_traverse}, declarados en ambos sentidos. Ambos son necesarios: \texttt{navigate-bat} exige los dos para desplazarse, y sin el sentido de vuelta el \textit{rover} podría entrar en \texttt{waypoint4} pero no salir. Se eligió \texttt{waypoint2} porque en él se encuentra el \textit{lander}, lo que permite recargar la batería cerca del nuevo punto, y \texttt{waypoint3} porque también contiene una muestra de roca, de modo que el \textit{rover} puede recorrer \texttt{waypoint2}, \texttt{waypoint4} y \texttt{waypoint3} sin retroceder.
+    \item \textbf{Muestras.} Se añadieron \texttt{at\_soil\_sample} y \texttt{at\_rock\_sample} en \texttt{waypoint4}.
+    \item \textbf{Visibilidad de objetivos.} Aunque el enunciado no lo exige, se declararon \texttt{objective0} y \texttt{objective1} como visibles desde \texttt{waypoint4}, para que el nuevo punto sea coherente con el resto del mapa, desde el que ambos objetivos son observables.
+    \item \textbf{Objetivos.} Al \textit{goal} se añadieron \texttt{communicated\_soil\_data waypoint4} y \texttt{communicated\_rock\_data waypoint4}, que obligan a recoger y transmitir ambas muestras, y \texttt{at rover0 waypoint1}, para que el \textit{rover} termine la misión en ese punto.
+\end{itemize}
+\par}
 
 \subsection{Incorporación de un segundo \textit{rover}}
 \pendiente
@@ -160,7 +236,11 @@
 \begingroup
 \setlength{\parindent}{-1.27cm}
 \setlength{\leftskip}{1.27cm}
-\pendiente
+Hoffmann, J. y Nebel, B. (2001). The FF planning system: Fast plan generation through heuristic search. \textit{Journal of Artificial Intelligence Research, 14}, 253--302. \url{https://doi.org/10.1613/jair.855}
+
+Lipovetzky, N. y Geffner, H. (2017). Best-first width search: Exploration and exploitation in classical planning. En \textit{Proceedings of the Thirty-First AAAI Conference on Artificial Intelligence} (pp. 3590--3596). AAAI Press. \url{https://doi.org/10.1609/aaai.v31i1.11027}
+
+Russell, S. y Norvig, P. (2021). \textit{Artificial intelligence: A modern approach} (4.ª ed.). Pearson.
 \endgroup
 
 % =========================================================================
@@ -170,7 +250,176 @@
 \appendix
 \titleformat{\section}{\Large\bfseries\raggedright}{Apéndice \thesection.}{0.5em}{}
 
-\section{Capturas de la ejecución del planificador}
-\pendiente
+\section{Instalación y configuración del entorno de desarrollo}
+\label{app:instalacion}
+Pasos seguidos para instalar y configurar la extensión PDDL en Visual Studio Code y realizar una primera ejecución del planificador sobre el caso base.
+
+\begin{enumerate}
+    \item \textbf{Búsqueda de la extensión.} Desde la vista de extensiones de Visual Studio Code (\textit{Extensions: Marketplace}) se buscó el término \texttt{PDDL}. Entre los resultados aparecen varias extensiones; se eligió \textit{PDDL} de Jan Dolejsi (\textit{Planning Domain Description Language support}), que es la más utilizada (figura~\ref{fig:inst-1}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.35\textwidth]{images/recortes/paso1_buscar_extension.png}
+        \caption{Búsqueda de la extensión PDDL en el \textit{marketplace} de Visual Studio Code.}
+        \label{fig:inst-1}
+    \end{figure}
+
+    \item \textbf{Instalación de la extensión.} Se pulsó \textit{Install} y, una vez finalizada la instalación, la página de la extensión muestra las opciones \textit{Disable} y \textit{Uninstall}, lo que confirma que quedó activa en el IDE (figura~\ref{fig:inst-2}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.8\textwidth]{images/recortes/paso2_extension_instalada.png}
+        \caption{Extensión PDDL de Jan Dolejsi instalada.}
+        \label{fig:inst-2}
+    \end{figure}
+
+    \item \textbf{Ejecución del planificador.} Con la extensión instalada, en el explorador de archivos se hizo clic derecho sobre el fichero de dominio \texttt{rovers\_dominio.pddl} y se seleccionó la opción \textit{PDDL: Run the planner and display the plan} (atajo \texttt{Alt+P}) (figura~\ref{fig:inst-3}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.55\textwidth]{images/recortes/paso3_ejecutar_planificador.png}
+        \caption{Opción del menú contextual para lanzar el planificador.}
+        \label{fig:inst-3}
+    \end{figure}
+
+    \item \textbf{Configuración de un nuevo planificador.} Como aún no había ningún planificador configurado, la extensión solicita elegir uno. Se seleccionó \textit{Create new planner configuration} (figura~\ref{fig:inst-4}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.6\textwidth]{images/recortes/paso4_nueva_configuracion.png}
+        \caption{Selección de \textit{Create new planner configuration}.}
+        \label{fig:inst-4}
+    \end{figure}
+    La configuración se completó siguiendo estos subpasos:
+    \begin{enumerate}
+        \item En la página \textit{PDDL Overview}, dentro de la sección \textit{Configuration}, se pulsó el botón \texttt{+} junto a \textit{Planning engine} para añadir un nuevo motor de planificación (figura~\ref{fig:inst-4-1}).
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.5\textwidth]{images/recortes/paso4_1_motor_planificacion.png}
+            \caption{Sección \textit{Configuration} de la página \textit{PDDL Overview}.}
+            \label{fig:inst-4-1}
+        \end{figure}
+
+        \item La extensión despliega los tipos de planificador disponibles: ejecutables locales, comandos, \textit{jars} de Java, planificadores como POPF o LPG-td y servicios remotos. Se optó por un servicio remoto de tipo \textit{Planning-as-a-service URL}, de forma que no hace falta instalar ningún planificador en local (figura~\ref{fig:inst-4-2}).
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.6\textwidth]{images/recortes/paso4_2_tipo_planificador.png}
+            \caption{Tipos de planificador que se pueden configurar.}
+            \label{fig:inst-4-2}
+        \end{figure}
+
+        \item Se introdujo la URL del servicio de \texttt{planning.domains} y se confirmó con \texttt{Enter} (figura~\ref{fig:inst-4-3}):
+        \begin{center}\url{https://solver.planning.domains:5001/package}\end{center}
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.6\textwidth]{images/recortes/paso4_3_url_servicio.png}
+            \caption{URL del servicio de planificación.}
+            \label{fig:inst-4-3}
+        \end{figure}
+
+        \item El nuevo motor aparece en la lista de \textit{Planning engine} y queda seleccionado como planificador por defecto (figura~\ref{fig:inst-4-4}).
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\textwidth]{images/recortes/paso4_4_planificador_agregado.png}
+            \caption{Servicio de planificación añadido y seleccionado.}
+            \label{fig:inst-4-4}
+        \end{figure}
+
+        \item Al volver a lanzar el planificador, Visual Studio Code pide confirmar el envío del dominio y del problema PDDL al servicio externo. Se aceptó con \textit{Yes, send my PDDL to this service} (figura~\ref{fig:inst-4-5}).
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.75\textwidth]{images/recortes/paso4_5_confirmacion_envio.png}
+            \caption{Confirmación del envío de los ficheros PDDL al servicio.}
+            \label{fig:inst-4-5}
+        \end{figure}
+    \end{enumerate}
+
+    \item \textbf{Selección del planificador.} El servicio ofrece varios planificadores: BFWS, ENHSP, LAMA-first, Metric-FF, OPTIC, TFD, entre otros. Se seleccionó \textit{BFWS -- FF-parser version} (figura~\ref{fig:inst-5}), cuyo identificador en el servicio es \texttt{dual-bfws-ffparser}.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.6\textwidth]{images/recortes/paso5_seleccion_planificador.png}
+        \caption{Planificadores disponibles en el servicio.}
+        \label{fig:inst-5}
+    \end{figure}
+
+    \item \textbf{Resultado de la planificación.} El planificador encontró un plan de 12 acciones en 1,961~s. La pestaña \textit{Planner output} muestra el plan de forma gráfica, con la secuencia de acciones y su distribución por objeto (\textit{rover}, \textit{waypoints}, etc.), y el panel \textit{Output} muestra el plan en texto junto con la métrica y el \textit{makespan} (figura~\ref{fig:inst-6}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.6\textwidth]{images/recortes/paso6_plan_visual.png}\\[0.5em]
+        \includegraphics[width=0.75\textwidth]{images/recortes/paso6_salida_texto.png}
+        \caption{Plan obtenido: vista gráfica (arriba) y salida en texto (abajo).}
+        \label{fig:inst-6}
+    \end{figure}
+
+    \item \textbf{Exportación del plan.} Desde el menú de la vista \textit{Planner output} (icono \texttt{$\equiv$}) se pueden generar un informe HTML, exportar el plan como fichero \texttt{.plan} o crear un test PDDL. Se eligió \textit{Export as .plan file} (figura~\ref{fig:inst-7}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.6\textwidth]{images/recortes/paso7_menu_acciones.png}
+        \caption{Acciones disponibles sobre el plan obtenido.}
+        \label{fig:inst-7}
+    \end{figure}
+    El plan quedó guardado como \texttt{rovers\_problema.plan} junto a los ficheros del dominio y del problema (figura~\ref{fig:inst-7-1}).
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.75\textwidth]{images/recortes/paso7_1_archivo_plan.png}
+        \caption{Fichero \texttt{rovers\_problema.plan} exportado.}
+        \label{fig:inst-7-1}
+    \end{figure}
+\end{enumerate}
+
+\clearpage
+\section{Salida de la ejecución del planificador}
+\label{app:salida}
+Salida completa de Dual-BFWS para el caso base, tal como la muestra el panel \textit{Output} de Visual Studio Code. La figura~\ref{fig:inst-6} del Apéndice~\ref{app:instalacion} contiene la captura correspondiente.
+
+{\singlespacing
+\begin{lstlisting}[basicstyle=\ttfamily\fontsize{8.5}{10}\selectfont]
+Planning service: https://solver.planning.domains:5001/package/dual-bfws-ffparser/solve
+Domain: Rover-battery, Problem: roverprob25262
+ --- OK.
+ Match tree built with 82 nodes.
+
+PDDL problem description loaded: 
+	Domain: ROVER-BATTERY
+	Problem: ROVERPROB25262
+	#Actions: 82
+	#Fluents: 40
+Goals found: 3
+Goals_Edges found: 3
+Starting search with 1-BFWS...
+--[3 / 0]--
+--[3 / 2]--
+--[3 / 3]--
+--[3 / 4]--
+--[3 / 5]--
+--[2 / 0]--
+--[2 / 3]--
+--[2 / 4]--
+--[1 / 0]--
+--[1 / 5]--
+--[0 / 0]--
+--[0 / 6]--
+Total time: 0.000458998
+Nodes generated during search: 166
+Nodes expanded during search: 113
+Plan found with cost: 12
+Fast-BFS search completed in 0.000458998 secs
+
+
+Plan found:
+0.00000: (CALIBRATE ROVER0 CAMERA0 OBJECTIVE1 WAYPOINT1)
+0.00100: (TAKE_IMAGE ROVER0 WAYPOINT1 OBJECTIVE1 CAMERA0 HIGH_RES)
+0.00200: (COMMUNICATE_IMAGE_DATA ROVER0 GENERAL OBJECTIVE1 HIGH_RES WAYPOINT1 WAYPOINT2)
+0.00300: (NAVIGATE-BAT ROVER0 WAYPOINT1 WAYPOINT2 BAT0 B4 B2 B1)
+0.00400: (RECHARGE ROVER0 GENERAL WAYPOINT2 BAT0 B4 B1)
+0.00500: (SAMPLE_SOIL ROVER0 ROVER0STORE WAYPOINT2)
+0.00600: (NAVIGATE-BAT ROVER0 WAYPOINT2 WAYPOINT1 BAT0 B4 B4 B3)
+0.00700: (COMMUNICATE_SOIL_DATA ROVER0 GENERAL WAYPOINT2 WAYPOINT1 WAYPOINT2)
+0.00800: (NAVIGATE-BAT ROVER0 WAYPOINT1 WAYPOINT3 BAT0 B4 B3 B2)
+0.00900: (DROP ROVER0 ROVER0STORE)
+0.01000: (SAMPLE_ROCK ROVER0 ROVER0STORE WAYPOINT3)
+0.01100: (COMMUNICATE_ROCK_DATA ROVER0 GENERAL WAYPOINT3 WAYPOINT3 WAYPOINT2)
+Metric: 0.011000000000000003
+Makespan: 0.011000000000000003
+States evaluated: undefined
+Planner found 1 plan(s) in 1.966secs.
+\end{lstlisting}
+}
 
 \end{document}
