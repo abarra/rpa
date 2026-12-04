@@ -328,7 +328,7 @@ Coste del plan & 14 & 14 \\
 \label{tab:parte4}
 \end{table}
 
-Los dos planes siguen la misma idea. Al principio el \textit{lander} está en \texttt{waypoint2}, que no es un lugar adecuado, así que no se puede recargar ni transmitir datos. Los dos \textit{rovers} van hasta él y lo remolcan a \texttt{waypoint3}, gastando el último nivel de batería de cada uno. Allí recargan y terminan de recoger y transmitir los datos desde un \textit{waypoint} cercano. Además, ambos planificadores reparten las muestras entre los dos \textit{rovers}. Esto confirma que los cambios funcionan: ningún plan usa el \textit{lander} antes de llevarlo a un lugar adecuado, y el remolque gasta batería de los dos \textit{rovers}. Para comprobar que el remolque es imprescindible, se ejecutó aparte el mismo problema sin el hecho \texttt{different}, y no tiene solución.
+Los dos planes siguen la misma idea. Al principio el \textit{lander} está en \texttt{waypoint2}, que no es un lugar adecuado, así que no se puede recargar ni transmitir datos. Los dos \textit{rovers} van hasta él y lo remolcan a \texttt{waypoint3}, gastando el último nivel de batería de cada uno. Allí recargan y terminan de recoger y transmitir los datos desde un \textit{waypoint} cercano. Además, ambos planificadores reparten las muestras entre los dos \textit{rovers}. Esto confirma que los cambios funcionan: ningún plan usa el \textit{lander} antes de llevarlo a un lugar adecuado, y el remolque gasta batería de los dos \textit{rovers}. Además, se comprobó aparte que el mismo problema sin el hecho \texttt{different} no tiene solución, lo que confirma que el remolque es imprescindible.
 
 Ambos planes tienen 14 acciones, una más que el mínimo, porque recargan los dos \textit{rovers} cuando bastaría con recargar uno y dejarle el resto del trabajo. Como en la Parte 3, los planificadores buscan un plan válido y no el más corto. LAMA llega al plan expandiendo muchos menos nodos, porque sus heurísticas lo orientan mejor en este problema.
 
@@ -339,7 +339,16 @@ Como posibles mejoras del dominio, el remolque podría gastar más batería que 
 % APARTADOS FINALES
 % =========================================================================
 \section*{Dificultades encontradas}
-\pendiente
+{\sloppy % nombres de predicados largos sin desbordar el margen
+\begin{itemize}
+    \item \textbf{Servicio remoto del planificador.} El servicio de \textit{planning.domains} no siempre respondía, como ocurrió durante el laboratorio de clase, lo que obligó a repetir algunas ejecuciones más tarde.
+    \item \textbf{Errores de modelado difíciles de ver.} En los problemas de la Parte 2, declarar una conexión en un solo sentido o una meta imposible no produce ningún error de sintaxis: el planificador simplemente no encuentra plan. Hubo que revisar cada hecho del estado inicial para encontrar la causa.
+    \item \textbf{Metas y acciones.} En el caso de prueba de la Parte 4 se intentó primero poner la acción \texttt{tow\_lander} como meta, lo que el editor marcó como símbolo no declarado. Se resolvió entendiendo que la meta solo puede describir un estado, y que el planificador decide qué acciones usar para alcanzarlo.
+    \item \textbf{Diseñar un caso de prueba útil.} La primera versión del problema de la Parte 4 declaraba todos los \textit{waypoints} como adecuados, así que la nueva restricción no se notaba, y al segundo \textit{rover} le faltaban hechos para poder remolcar. Hubo que rediseñarlo para que el remolque fuera imprescindible.
+    \item \textbf{Detalles de sintaxis y del editor.} Un guion pegado a un nombre (\texttt{camera1-}) hacía que el objeto no se reconociera, y la extensión de PDDL siguió mostrando el aviso hasta reiniciar Visual Studio Code. Además, los ficheros no pueden contener tildes, ni siquiera en los comentarios.
+    \item \textbf{Interpretar la salida del planificador.} La heurística de BFWS es interna y la traza solo muestra números, por lo que fue necesario consultar el artículo del planificador para entender qué representaban.
+\end{itemize}
+\par}
 
 \section*{Declaración de uso de IA}
 Durante la actividad se utilizó Claude Code (Anthropic), un asistente de IA generativa integrado en Visual Studio Code, para las siguientes tareas:
@@ -347,7 +356,7 @@ Durante la actividad se utilizó Claude Code (Anthropic), un asistente de IA gen
 \begin{itemize}
     \item \textbf{Organización.} Análisis del enunciado y de la rúbrica, reparto de tareas, guía de las clases grabadas elaborada a partir de sus transcripciones y esqueleto de la memoria en \LaTeX.
     \item \textbf{Código PDDL.} Los problemas 2.1 y 2.2 los implementó el grupo. La IA los revisó, señaló los errores (conexiones en un solo sentido, metas incompletas o imposibles, cámara y batería compartidas entre \textit{rovers}) y comprobó que tuvieran solución; las correcciones las hizo el grupo. En el problema 2.2 la IA reescribió los comentarios y uniformó el formato, sin cambiar el código. En la Parte 4 el grupo implementó el dominio y el problema; la IA los revisó, corrigió dos comentarios del dominio, propuso y aplicó los cambios del caso de prueba que obligan a remolcar el \textit{lander} y comprobó que el problema tiene solución.
-    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; explicación de conceptos (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y búsqueda de referencias; redacción de los apartados 1.2 a 1.4, 2.1, 2.2, 3.1 a 3.3 y 4.2 a 4.4, y mejora de la redacción del 4.1, a partir de los borradores, datos e indicaciones del grupo; cálculo de los costes mínimos de los planes; y corrección ortográfica y de formato.
+    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; explicación de conceptos (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y búsqueda de referencias; redacción de los apartados 1.2 a 1.4, 2.1, 2.2, 3.1 a 3.3, 4.2 a 4.4 y dificultades encontradas, y mejora de la redacción del 4.1, a partir de los borradores, datos e indicaciones del grupo; cálculo de los costes mínimos de los planes; y corrección ortográfica y de formato.
 \end{itemize}
 
 El grupo ejecutó el planificador en todos los casos, revisó cada texto y pidió los cambios necesarios, eliminando o reformulando las partes que no consideraba correctas o adecuadas.
