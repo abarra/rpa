@@ -58,10 +58,11 @@ Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex`
 
 - [x] **4.2 en la memoria:** apartado «Nuevo fichero de dominio» redactado. El código del dominio está terminado y validado.
 - [ ] **4.3, `camera1`:** en `rovers_parte4_problema.pddl` solo tiene `on_board`. Completarla (`calibration_target` y `supports`, como en 2.2) o quitarla junto con `equipped_for_imaging rover1` y su mención en la 4.3.
-- [ ] **4.3, comentario:** la línea 96 del problema dice «necesario para el goal»; ahora el tramo wp2–wp3 es necesario para el remolque.
-- [ ] **4.4, frase sin `different`:** la comprobación de que no hay solución la hizo la IA con un BFS propio. Ejecutarla con BFWS o LAMA, o decir que se calculó aparte.
+- [x] **4.3, comentario:** corregido el comentario del tramo wp2–wp3 (ahora dice que es necesario para remolcar).
+- [x] **4.4, frase sin `different`:** reformulada como «se comprobó aparte» (la comprobación la hizo la IA con un BFS propio). Opcional: ejecutarla con BFWS o LAMA.
 - [ ] **Ficheros de ejecución de la Parte 4:** `Codigo_base/p4_resuelt0_llama.txt` (cero en lugar de «o», «llama») y `p4_resuelto_bfws.txt`; valorar renombrarlos como `rovers_parte4_ejecucion_*.txt`.
-- [ ] **Dificultades encontradas** en la memoria (y sección 8 de este documento, vacía).
+- [x] **Dificultades encontradas** redactadas en la memoria como borrador; Alexis las reescribirá con sus palabras.
+- [ ] **Reescribir con palabras propias** las secciones redactadas por la IA (ver la declaración de IA de la memoria).
 - [ ] **Longitud:** el cuerpo ocupa unas 10 páginas (de la 2 a la 11, más referencias en la 12); el máximo es 8. Recortar al final.
 - [ ] **AV:** 2.1 y 2.2 solo constan ejecutados con BFWS; falta `lama-first`.
 - [ ] Apellido de Ignacio en la portada.
@@ -411,7 +412,11 @@ Anotarlas sobre la marcha: el enunciado exige este apartado en la memoria.
 
 | Fecha | Quién | Problema | Solución |
 |---|---|---|---|
-| | | | |
+| 2026-12 | Grupo | Servicio remoto inestable (falló en el laboratorio) | Repetir las ejecuciones más tarde |
+| 2026-12-02/03 | Alexis | Conexiones en un sentido y metas imposibles en 2.1 y 2.2: sin error de sintaxis, solo «sin plan» | Revisar hecho por hecho el estado inicial |
+| 2026-12-04 | Alexis | `tow_lander` puesto como meta (símbolo no declarado) | La meta describe un estado: se dejó que el planificador elija remolcar |
+| 2026-12-04 | Alexis | Caso de prueba de la Parte 4 que no usaba la restricción (todos los *waypoints* adecuados) | Solo wp3 adecuado y *lander* en wp2 |
+| 2026-12-04 | Alexis | `camera1-` sin espacio y aviso del editor que no desaparecía | Añadir el espacio y reiniciar VS Code |
 
 ## 9. Registro de uso de IA
 
@@ -426,7 +431,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Recorte de capturas y redacción del apéndice de instalación (1.1); explicación de encadenamiento hacia delante y hacia atrás y de BFWS; redacción de 1.2, 1.3 y 1.4 a partir de borradores; apéndice con la salida del planificador; referencias APA; corrección ortográfica |
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
-| 2026-12-04 | Alexis | Claude Code | Revisión del dominio y del problema de la Parte 4 (errores señalados, corregidos por el grupo); corrección de dos comentarios del dominio; propuesta y aplicación de los cambios del caso de prueba; comprobación de solución con un BFS propio (mínimo 13, sin solución sin `different`); mejora de la redacción de 4.1 y redacción de 4.2, 4.3 y 4.4; actualización de la declaración de IA y de este documento; commit y push |
+| 2026-12-04 | Alexis | Claude Code | Revisión del dominio y del problema de la Parte 4 (errores señalados, corregidos por el grupo); corrección de dos comentarios del dominio; propuesta y aplicación de los cambios del caso de prueba; comprobación de solución con un BFS propio (mínimo 13, sin solución sin `different`); mejora de la redacción de 4.1 y redacción de 4.2, 4.3, 4.4 y dificultades encontradas; corrección de un comentario del problema de la Parte 4; actualización de la declaración de IA y de este documento; commit y push |
 
 ## 10. Bitácora
 
