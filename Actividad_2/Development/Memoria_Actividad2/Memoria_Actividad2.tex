@@ -284,10 +284,49 @@ Se asumió que remolcar gasta un nivel de batería por \textit{rover}, igual que
 \par}
 
 \subsection{Caso de prueba}
-\pendiente
+{\sloppy % nombres de predicados largos sin desbordar el margen
+Partiendo del problema inicial, se creó el fichero \texttt{rovers\_parte4\_problema.pddl}, que usa el nuevo dominio \texttt{Rover-battery-parte4}. Los cambios están señalados con el comentario \texttt{; Parte 4}:
+
+\begin{itemize}
+    \item \textbf{Segundo \textit{rover}.} Se añadió \texttt{rover1}, con su propio almacén (\texttt{rover1store}), cámara (\texttt{camera1}) y batería (\texttt{bat1}, con nivel inicial \texttt{b2}). Empieza en \texttt{waypoint1}, igual que \texttt{rover0}, está disponible, tiene el mismo equipamiento y puede moverse por las mismas conexiones.
+    \item \textbf{\textit{Rovers} diferentes.} Se declaró \texttt{(different rover1 rover0)} para que los dos puedan remolcar juntos el \textit{lander}.
+    \item \textbf{Lugar adecuado.} Solo \texttt{waypoint3} se declaró como lugar adecuado para el \textit{lander}. Como este sigue empezando en \texttt{waypoint2}, al principio no se puede usar para recargar ni para transmitir datos, y hay que remolcarlo.
+    \item \textbf{Conexión para el remolque.} Se añadió la conexión entre \texttt{waypoint2} y \texttt{waypoint3}, en ambos sentidos, para los dos \textit{rovers}, ya que el remolque exige que ambos puedan hacer ese trayecto.
+    \item \textbf{Objetivos.} Se mantuvieron las tres metas del problema inicial. Así, las diferencias con el plan original se deben solo a los cambios del dominio.
+\end{itemize}
+
+Con este diseño, el planificador no puede cumplir ninguna meta de comunicación sin remolcar antes el \textit{lander}. Además, como los dos \textit{rovers} empiezan con poca batería, llegan al final del remolque sin carga y tienen que recargar en \texttt{waypoint3}, de modo que el plan usa todos los elementos nuevos del dominio.
+\par}
 
 \subsection{Ejecución y análisis del resultado}
-\pendiente
+{\sloppy % nombres de predicados largos sin desbordar el margen
+El caso de prueba se ejecutó con los dos planificadores de referencia, en el servicio remoto y sin cambiar ningún parámetro: Dual-BFWS (\texttt{dual-bfws-ffparser}), que lo resolvió en su primera fase (1-BFWS), y LAMA (\texttt{lama-first}), que hace una única búsqueda voraz guiada por dos heurísticas, la de FF y la de \textit{landmarks}. La tabla~\ref{tab:parte4} resume los datos.
+
+\begin{table}[tbp]
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Dual-BFWS & LAMA \\
+\midrule
+Acciones instanciadas & 279 & 246 \\
+Metas & 3 & 3 \\
+Nodos generados & 328 & 149 \\
+Nodos expandidos & 232 & 18 \\
+Tiempo de búsqueda (s) & 0,00100 & 0,00102 \\
+Coste del plan & 14 & 14 \\
+\bottomrule
+\end{tabular}
+\caption{Ejecución del caso de prueba de la Parte 4 (coste mínimo: 13).}
+\label{tab:parte4}
+\end{table}
+
+Los dos planes siguen la misma idea. Al principio el \textit{lander} está en \texttt{waypoint2}, que no es un lugar adecuado, así que no se puede recargar ni transmitir datos. Los dos \textit{rovers} van hasta él y lo remolcan a \texttt{waypoint3}, gastando el último nivel de batería de cada uno. Allí recargan y terminan de recoger y transmitir los datos desde un \textit{waypoint} cercano. Además, ambos planificadores reparten las muestras entre los dos \textit{rovers}. Esto confirma que los cambios funcionan: ningún plan usa el \textit{lander} antes de llevarlo a un lugar adecuado, y el remolque gasta batería de los dos \textit{rovers}. Para comprobar que el remolque es imprescindible, se ejecutó aparte el mismo problema sin el hecho \texttt{different}, y no tiene solución.
+
+Ambos planes tienen 14 acciones, una más que el mínimo, porque recargan los dos \textit{rovers} cuando bastaría con recargar uno y dejarle el resto del trabajo. Como en la Parte 3, los planificadores buscan un plan válido y no el más corto. LAMA llega al plan expandiendo muchos menos nodos, porque sus heurísticas lo orientan mejor en este problema.
+
+Como posibles mejoras del dominio, el remolque podría gastar más batería que un desplazamiento normal, ya que los \textit{rovers} arrastran un peso, y el hecho \texttt{different} tiene que declararse para cada pareja de \textit{rovers}, lo que resulta pesado si hay muchos.
+\par}
 
 % =========================================================================
 % APARTADOS FINALES
@@ -300,8 +339,8 @@ Durante la actividad se utilizó Claude Code (Anthropic), un asistente de IA gen
 
 \begin{itemize}
     \item \textbf{Organización.} Análisis del enunciado y de la rúbrica, reparto de tareas, guía de las clases grabadas elaborada a partir de sus transcripciones y esqueleto de la memoria en \LaTeX.
-    \item \textbf{Código PDDL.} Los problemas 2.1 y 2.2 los implementó el grupo. La IA los revisó, señaló los errores (conexiones en un solo sentido, metas incompletas o imposibles, cámara y batería compartidas entre \textit{rovers}) y comprobó que tuvieran solución; las correcciones las hizo el grupo. En el problema 2.2 la IA reescribió los comentarios y uniformó el formato, sin cambiar el código.
-    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; explicación de conceptos (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y búsqueda de referencias; redacción de los apartados 1.2 a 1.4, 2.1, 2.2 y 3.1 a 3.3 a partir de los borradores, datos e indicaciones del grupo; cálculo de los costes mínimos de los planes; y corrección ortográfica y de formato.
+    \item \textbf{Código PDDL.} Los problemas 2.1 y 2.2 los implementó el grupo. La IA los revisó, señaló los errores (conexiones en un solo sentido, metas incompletas o imposibles, cámara y batería compartidas entre \textit{rovers}) y comprobó que tuvieran solución; las correcciones las hizo el grupo. En el problema 2.2 la IA reescribió los comentarios y uniformó el formato, sin cambiar el código. En la Parte 4 el grupo implementó el dominio y el problema; la IA los revisó, corrigió dos comentarios del dominio, propuso y aplicó los cambios del caso de prueba que obligan a remolcar el \textit{lander} y comprobó que el problema tiene solución.
+    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; explicación de conceptos (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y búsqueda de referencias; redacción de los apartados 1.2 a 1.4, 2.1, 2.2, 3.1 a 3.3, 4.3 y 4.4, y mejora de la redacción del 4.1, a partir de los borradores, datos e indicaciones del grupo; cálculo de los costes mínimos de los planes; y corrección ortográfica y de formato.
 \end{itemize}
 
 El grupo ejecutó el planificador en todos los casos, revisó cada texto y pidió los cambios necesarios, eliminando o reformulando las partes que no consideraba correctas o adecuadas.
