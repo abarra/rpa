@@ -52,20 +52,23 @@
 
 Los números entre paréntesis son la penalización máxima, no puntos que se ganan.
 
-### Pendiente al 2026-12-04 (para continuar en otra máquina)
+### Pendiente al 2026-12-04 (para continuar en otra máquina; ejecutar `git pull` en `main`)
 
 Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex` (XeLaTeX con `latexmk -xelatex`).
 
 - [x] **4.2 en la memoria:** apartado «Nuevo fichero de dominio» redactado. El código del dominio está terminado y validado.
-- [ ] **4.3, `camera1`:** en `rovers_parte4_problema.pddl` solo tiene `on_board`. Completarla (`calibration_target` y `supports`, como en 2.2) o quitarla junto con `equipped_for_imaging rover1` y su mención en la 4.3.
+- [ ] **4.3, `camera1`:** en `rovers_parte4_problema.pddl` solo tiene `on_board`. Completarla (`calibration_target` y `supports`, como en 2.2) o quitarla junto con `equipped_for_imaging rover1` y su mención en la 4.3. Cualquiera de las dos cambia el problema: volver a ejecutarlo con BFWS y LAMA y actualizar la tabla de la 4.4 y la sección 5.2.
 - [x] **4.3, comentario:** corregido el comentario del tramo wp2–wp3 (ahora dice que es necesario para remolcar).
 - [x] **4.4, frase sin `different`:** reformulada como «se comprobó aparte» (la comprobación la hizo la IA con un BFS propio). Opcional: ejecutarla con BFWS o LAMA.
 - [ ] **Ficheros de ejecución de la Parte 4:** `Codigo_base/p4_resuelt0_llama.txt` (cero en lugar de «o», «llama») y `p4_resuelto_bfws.txt`; valorar renombrarlos como `rovers_parte4_ejecucion_*.txt`.
 - [x] **Dificultades encontradas** redactadas en la memoria como borrador; Alexis las reescribirá con sus palabras.
-- [ ] **Reescribir con palabras propias** las secciones redactadas por la IA (ver la declaración de IA de la memoria).
-- [ ] **Longitud:** el cuerpo ocupa unas 10 páginas (de la 2 a la 11, más referencias en la 12); el máximo es 8. Recortar al final.
+- [ ] **Reescribir con palabras propias** las secciones redactadas por la IA: 1.2–1.4, 2.1, 2.2, 3.1–3.3, 4.1–4.4 y dificultades encontradas. Después, ajustar la declaración de IA para que siga describiendo lo que hizo la IA y lo que reescribió el grupo.
+- [ ] **Longitud:** el cuerpo ocupa unas 10 páginas (de la 2 a la 11; declaración de IA en la 12 y referencias en la 13); el máximo es 8 sin portada ni apéndices (−0,5 hasta 12 páginas). Recortar al final, después de reescribir.
 - [ ] **AV:** 2.1 y 2.2 solo constan ejecutados con BFWS; falta `lama-first`.
-- [ ] Apellido de Ignacio en la portada.
+- [ ] Apellido de Ignacio en la portada (`\integrantes` en el preámbulo del `.tex`).
+- [ ] **C3:** revisión cruzada con Ignacio de la memoria y de los PDDL.
+- [ ] **Antes de entregar:** comprobar ASCII en los `.pddl` (`LC_ALL=C grep -nP '[^\x00-\x7F]' Codigo_base/*.pddl`), recompilar el PDF y marcar las casillas de la sección 4.3 de este documento.
+- [ ] **C4:** entrega el **2026-12-07**; los dos suben los mismos 4 ficheros PDDL y el mismo PDF, y la hoja de control.
 
 ---
 
