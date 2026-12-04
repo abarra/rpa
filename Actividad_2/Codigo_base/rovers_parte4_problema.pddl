@@ -93,7 +93,7 @@
 	(can_traverse rover1 waypoint2 waypoint1)
 	(on_board camera1 rover1)
 
-	; Parte 4: estado inicial de desplazo entre waypoint2 y waypoint3 necesario para el goal 
+	; Parte 4: conexion entre waypoint2 y waypoint3 para ambos rovers, necesaria para remolcar el lander
 	(can_traverse rover0 waypoint2 waypoint3)
 	(can_traverse rover0 waypoint3 waypoint2)
 	(can_traverse rover1 waypoint2 waypoint3)
