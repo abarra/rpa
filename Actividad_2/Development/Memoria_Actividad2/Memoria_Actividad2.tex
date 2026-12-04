@@ -269,10 +269,19 @@ Las tres ejecuciones permiten extraer tres conclusiones:
 \section{Modificación del dominio}
 
 \subsection{Descripción de la solución}
-\pendiente
+{\sloppy % nombres de predicados largos sin desbordar el margen
+Se creó el fichero \texttt{rovers\_parte4\_dominio.pddl} con los siguientes cambios en el dominio:
 
-\subsection{Nuevo fichero de dominio}
-\pendiente
+Se creó el predicado \texttt{waypoint\_available\_for\_lander ?w ?l}, que indica si el \textit{waypoint} \texttt{?w} es un lugar adecuado para el \textit{lander} \texttt{?l}. Como recibe el \textit{lander}, cada \textit{lander} puede tener sus propios lugares adecuados.
+
+Se creó el predicado \texttt{different ?r1 ?r2}, que indica que dos \textit{rovers} son distintos. Se usa como precondición en la acción de remolque, para obligar a que la realicen dos \textit{rovers} diferentes. Este hecho se declara en el estado inicial del problema, y basta con hacerlo en un solo sentido, por ejemplo \texttt{(different rover0 rover1)}.
+
+En las acciones \texttt{recharge}, \texttt{communicate\_soil\_data}, \texttt{communicate\_rock\_data} y \texttt{communicate\_image\_data} se agregó la precondición \texttt{waypoint\_available\_for\_lander}, para que el \textit{lander} solo pueda usarse si está en un lugar adecuado.
+
+Se creó la acción \texttt{tow\_lander}, que permite remolcar el \textit{lander} de un \textit{waypoint} a otro. Sus parámetros son el \textit{lander}, los \textit{waypoints} de origen y destino, los dos \textit{rovers} y la batería de cada uno. Sus precondiciones son que los \textit{rovers} sean diferentes y estén disponibles, que el \textit{lander} y los dos \textit{rovers} estén en el origen, que ambos \textit{rovers} puedan desplazarse del origen al destino, que los dos puntos sean visibles entre sí y que a cada batería le quede al menos un nivel por gastar. Al ejecutarla, el \textit{lander} y los dos \textit{rovers} pasan del origen al destino y la batería de cada \textit{rover} baja un nivel. El destino no tiene que ser un lugar adecuado, para que el \textit{lander} pueda pasar por otros \textit{waypoints} antes de llegar a uno que sí lo sea.
+
+Se asumió que remolcar gasta un nivel de batería por \textit{rover}, igual que \texttt{navigate-bat}, y que los \textit{rovers} siguen disponibles después del remolque.
+\par}
 
 \subsection{Caso de prueba}
 \pendiente
