@@ -6,7 +6,7 @@
 | **Integrantes** | Alexis Barra · Ignacio _(apellido por confirmar)_ |
 | **Fecha de entrega** | **2026-12-07** (lunes), según el profesor en clase; hora por confirmar en la plataforma |
 | **Fuentes** | `muinar04_act2.docx` · `Rúbrica_MIA_RYPA_act2.xlsx` · `Actividad2_Grupal_Código_para_estudiantes/` · grabaciones de clase (sección 11) |
-| **Última actualización** | 2026-12-01 |
+| **Última actualización** | 2026-12-04 |
 
 **Estados:** ⬜ pendiente · 🟡 en curso · 🔵 en revisión · ✅ terminado · ⛔ bloqueado
 
@@ -18,39 +18,53 @@
 
 | ID | Tarea | Pts | Depende de (solo tareas propias) | Estado |
 |---|---|---:|---|---|
-| A0 | Entorno propio y ejecución propia del caso base | – | – | 🟡 |
-| 1.1 | Evidencia de instalación | 1,0 | A0 | ⬜ |
-| 2.1 | Problema 2.1: código y comentarios | 1,0 | – | ⬜ |
-| 2.2 | Problema 2.2: código y comentarios | 1,0 | – | ⬜ |
-| 3.1 | Análisis 2.1 frente al caso base | 1,0 | A0, 2.1 | ⬜ |
-| 3.2 | Análisis 2.2 frente al caso base | 0,5 | A0, 2.2 | ⬜ |
-| 3.3 | Conclusiones con fundamentación teórica (solo rúbrica) | 0,5 | 3.1, 3.2 | ⬜ |
-| AV | Validar sus PDDL con los 2 planificadores | (−2) | 2.1, 2.2 | ⬜ |
+| A0 | Entorno propio y ejecución propia del caso base | – | – | ✅ |
+| 1.1 | Evidencia de instalación | 1,0 | A0 | ✅ |
+| 2.1 | Problema 2.1: código y comentarios | 1,0 | – | ✅ |
+| 2.2 | Problema 2.2: código y comentarios | 1,0 | – | ✅ |
+| 3.1 | Análisis 2.1 frente al caso base | 1,0 | A0, 2.1 | ✅ |
+| 3.2 | Análisis 2.2 frente al caso base | 0,5 | A0, 2.2 | ✅ |
+| 3.3 | Conclusiones con fundamentación teórica (solo rúbrica) | 0,5 | 3.1, 3.2 | ✅ |
+| AV | Validar sus PDDL con los 2 planificadores | (−2) | 2.1, 2.2 | 🟡 |
 
 ### Ignacio (5,0 pts)
 
 | ID | Tarea | Pts | Depende de (solo tareas propias) | Estado |
 |---|---|---:|---|---|
 | I0 | Entorno propio y ejecución propia del caso base | – | – | ⬜ |
-| 1.2 | Encadenamiento hacia delante | 1,0 | – | ⬜ |
-| 1.3 | Encadenamiento hacia atrás | 1,0 | – | ⬜ |
-| 1.4 | Ejecución y análisis del caso base | 1,0 | I0 | ⬜ |
-| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | – | ⬜ |
-| 4.1 | Descripción en la memoria (C4.3) | 0,5 | 4.2 | ⬜ |
-| 4.3 | Caso de prueba (C4.2) | 0,5 | 4.2 | ⬜ |
-| 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | I0, 4.2, 4.3 | ⬜ |
-| IV | Validar sus PDDL con los 2 planificadores | (−4) | 4.2, 4.3 | ⬜ |
+| 1.2 | Encadenamiento hacia delante | 1,0 | – | ✅ |
+| 1.3 | Encadenamiento hacia atrás | 1,0 | – | ✅ |
+| 1.4 | Ejecución y análisis del caso base | 1,0 | I0 | ✅ |
+| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | – | 🟡 |
+| 4.1 | Descripción en la memoria (C4.3) | 0,5 | 4.2 | ✅ |
+| 4.3 | Caso de prueba (C4.2) | 0,5 | 4.2 | 🟡 |
+| 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | I0, 4.2, 4.3 | ✅ |
+| IV | Validar sus PDDL con los 2 planificadores | (−4) | 4.2, 4.3 | ✅ |
 
 ### Cierre conjunto (cuando ambos terminan)
 
 | ID | Tarea | Responsable | Estado |
 |---|---|---|---|
-| C1 | Unir las secciones, portada y control de páginas (−3) | Alexis | ⬜ |
-| C2 | Unir referencias APA y dificultades; declaración de IA (−10) | Ignacio | ⬜ |
+| C1 | Unir las secciones, portada y control de páginas (−3) | Alexis | 🟡 |
+| C2 | Unir referencias APA y dificultades; declaración de IA (−10) | Ignacio | 🟡 |
 | C3 | Revisión cruzada de memoria y PDDL | Alexis e Ignacio | ⬜ |
 | C4 | Entrega (cada uno sube el mismo trabajo) | Alexis e Ignacio | ⬜ |
 
 Los números entre paréntesis son la penalización máxima, no puntos que se ganan.
+
+### Pendiente al 2026-12-04 (para continuar en otra máquina)
+
+Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex` (XeLaTeX con `latexmk -xelatex`).
+
+- [ ] **4.2 en la memoria:** apartado «Nuevo fichero de dominio» sigue con `\pendiente`. El código del dominio está terminado y validado.
+- [ ] **4.3, `camera1`:** en `rovers_parte4_problema.pddl` solo tiene `on_board`. Completarla (`calibration_target` y `supports`, como en 2.2) o quitarla junto con `equipped_for_imaging rover1` y su mención en la 4.3.
+- [ ] **4.3, comentario:** la línea 96 del problema dice «necesario para el goal»; ahora el tramo wp2–wp3 es necesario para el remolque.
+- [ ] **4.4, frase sin `different`:** la comprobación de que no hay solución la hizo la IA con un BFS propio. Ejecutarla con BFWS o LAMA, o decir que se calculó aparte.
+- [ ] **Ficheros de ejecución de la Parte 4:** `Codigo_base/p4_resuelt0_llama.txt` (cero en lugar de «o», «llama») y `p4_resuelto_bfws.txt`; valorar renombrarlos como `rovers_parte4_ejecucion_*.txt`.
+- [ ] **Dificultades encontradas** en la memoria (y sección 8 de este documento, vacía).
+- [ ] **Longitud:** el cuerpo ocupa unas 10 páginas (de la 2 a la 11, más referencias en la 12); el máximo es 8. Recortar al final.
+- [ ] **AV:** 2.1 y 2.2 solo constan ejecutados con BFWS; falta `lama-first`.
+- [ ] Apellido de Ignacio en la portada.
 
 ---
 
@@ -287,13 +301,13 @@ El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respond
 - [ ] **1.4** Análisis del plan y de la traza (lista 2.3) con cita del artículo
 
 **Parte 4** (partiendo del código base)
-- [ ] **4.2** Representar qué *waypoints* son adecuados para el *lander*
-- [ ] **4.2** Impedir usar el *lander* fuera de un lugar adecuado
-- [ ] **4.2** Operador de remolque con dos *rovers* diferentes y gasto de ambas baterías
-- [ ] **4.2** Cambios genéricos y comentados
-- [ ] **4.1** Descripción en la memoria de elementos y acciones nuevas
-- [ ] **4.3** Estado inicial (con dos *rovers*) y objetivos donde se note la modificación
-- [ ] **4.4** Ejecución, análisis (lista 2.3) y reflexión crítica sobre mejoras
+- [x] **4.2** Representar qué *waypoints* son adecuados para el *lander*
+- [x] **4.2** Impedir usar el *lander* fuera de un lugar adecuado
+- [x] **4.2** Operador de remolque con dos *rovers* diferentes y gasto de ambas baterías
+- [x] **4.2** Cambios genéricos y comentados
+- [x] **4.1** Descripción en la memoria de elementos y acciones nuevas
+- [x] **4.3** Estado inicial (con dos *rovers*) y objetivos donde se note la modificación
+- [x] **4.4** Ejecución, análisis (lista 2.3) y reflexión crítica sobre mejoras
 - [ ] **4.4** Opcional: mismo caso con y sin el operador nuevo
 
 **IV — Validación propia**
@@ -301,7 +315,7 @@ El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respond
 
 | Ficheros | dual-bfws-ffparser | lama-first |
 |---|:-:|:-:|
-| `rovers_parte4_dominio.pddl` + `rovers_parte4_problema.pddl` | ⬜ | ⬜ |
+| `rovers_parte4_dominio.pddl` + `rovers_parte4_problema.pddl` | ✅ | ✅ |
 
 ### 4.3 Cierre conjunto
 
@@ -330,11 +344,11 @@ Rellenar solo con datos de ejecuciones reales y guardar la traza de cada una.
 
 | Caso | Planificador | Búsqueda(s) | Coste del plan | Generados | Expandidos | Tiempo | Traza |
 |---|---|---|---:|---:|---:|---:|---|
-| Base | dual-bfws-ffparser | | | | | | |
+| Base | dual-bfws-ffparser | 1-BFWS | 12 | 166 | 113 | 0,00046 s | apéndice B de la memoria |
 | Base | lama-first | | | | | | |
-| 2.1 | dual-bfws-ffparser | | | | | | |
+| 2.1 | dual-bfws-ffparser | 1-BFWS | 22 (mín. 19) | 428 | 248 | 0,00153 s | `rovers_parte2.1_ejecucion.txt` |
 | 2.1 | lama-first | | | | | | |
-| 2.2 | dual-bfws-ffparser | | | | | | |
+| 2.2 | dual-bfws-ffparser | 1-BFWS | 45 (mín. 40) | 772 | 399 | 0,00335 s | `rovers_part2.2_ejecucion.txt` |
 | 2.2 | lama-first | | | | | | |
 
 ### 5.2 Ignacio
@@ -343,8 +357,8 @@ Rellenar solo con datos de ejecuciones reales y guardar la traza de cada una.
 |---|---|---|---:|---:|---:|---:|---|
 | Base | dual-bfws-ffparser | | | | | | |
 | Base | lama-first | | | | | | |
-| 4 | dual-bfws-ffparser | | | | | | |
-| 4 | lama-first | | | | | | |
+| 4 | dual-bfws-ffparser | 1-BFWS | 14 (mín. 13) | 328 | 232 | 0,000995 s | `p4_resuelto_bfws.txt` |
+| 4 | lama-first | lazy greedy (FF + *landmarks*) | 14 (mín. 13) | 149 | 18 | 0,001017 s | `p4_resuelt0_llama.txt` |
 
 ---
 
@@ -363,9 +377,9 @@ Cada uno decide lo de su bloque sin esperar al otro y lo anota.
 
 | Fecha | Decisión | Motivo |
 |---|---|---|
-| | Cómo representar los *waypoints* adecuados (4) | |
-| | Cómo garantizar que los *rovers* son diferentes (4) | |
-| | Segundo *rover* del caso de prueba (4.3) | |
+| 2026-12-04 | Cómo representar los *waypoints* adecuados (4): predicado `waypoint_available_for_lander ?w ?l` | Incluir el *lander* permite lugares distintos por *lander* (genérico) |
+| 2026-12-04 | Cómo garantizar que los *rovers* son diferentes (4): predicado estático `different`, declarado en un sentido | Solo STRIPS y tipos; basta un sentido porque el planificador elige el orden |
+| 2026-12-04 | Caso de prueba (4.3): `rover1` igual que `rover0`; solo wp3 adecuado; *lander* empieza en wp2; tramo wp2–wp3 para ambos; metas del caso base | Obliga a remolcar antes de comunicar o recargar; sin `different` no hay solución |
 
 ### 6.3 Comunes
 
@@ -412,6 +426,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Recorte de capturas y redacción del apéndice de instalación (1.1); explicación de encadenamiento hacia delante y hacia atrás y de BFWS; redacción de 1.2, 1.3 y 1.4 a partir de borradores; apéndice con la salida del planificador; referencias APA; corrección ortográfica |
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
+| 2026-12-04 | Alexis | Claude Code | Revisión del dominio y del problema de la Parte 4 (errores señalados, corregidos por el grupo); corrección de dos comentarios del dominio; propuesta y aplicación de los cambios del caso de prueba; comprobación de solución con un BFS propio (mínimo 13, sin solución sin `different`); mejora de la redacción de 4.1 y redacción de 4.3 y 4.4; actualización de la declaración de IA y de este documento; commit y push |
 
 ## 10. Bitácora
 
@@ -424,6 +439,9 @@ Base para la declaración de la memoria.
 | 2026-11-30 | Alexis | Primera prueba con PDDL: plan obtenido para el mundo de bloques |
 | 2026-12-01 | Alexis | Extensión PDDL y planificador remoto configurados; ejemplos de PDDL subidos al repositorio |
 | 2026-12-01 | Alexis | Esqueleto de la memoria en `Development/Memoria_Actividad2/Memoria_Actividad2.tex`; falta el contenido y el apellido de Ignacio |
+| 2026-12-02 | Alexis | Memoria: 1.1 (apéndice de instalación), 1.2, 1.3, 1.4 y apéndice B; problema 2.1 y sección 2.1 |
+| 2026-12-03 | Alexis | Problema 2.2; memoria: 2.2, 3.1, 3.2, 3.3 y declaración de IA; merge y push a `main` |
+| 2026-12-04 | Alexis | Parte 4: dominio y problema terminados y ejecutados con BFWS y LAMA (coste 14, mínimo 13); memoria: 4.1, 4.3 y 4.4. Pendientes en la sección 1 |
 
 ---
 
