@@ -35,7 +35,7 @@
 | 1.2 | Encadenamiento hacia delante | 1,0 | – | ✅ |
 | 1.3 | Encadenamiento hacia atrás | 1,0 | – | ✅ |
 | 1.4 | Ejecución y análisis del caso base | 1,0 | I0 | ✅ |
-| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | – | 🟡 |
+| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | – | ✅ |
 | 4.1 | Descripción en la memoria (C4.3) | 0,5 | 4.2 | ✅ |
 | 4.3 | Caso de prueba (C4.2) | 0,5 | 4.2 | 🟡 |
 | 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | I0, 4.2, 4.3 | ✅ |
@@ -56,7 +56,7 @@ Los números entre paréntesis son la penalización máxima, no puntos que se ga
 
 Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex` (XeLaTeX con `latexmk -xelatex`).
 
-- [ ] **4.2 en la memoria:** apartado «Nuevo fichero de dominio» sigue con `\pendiente`. El código del dominio está terminado y validado.
+- [x] **4.2 en la memoria:** apartado «Nuevo fichero de dominio» redactado. El código del dominio está terminado y validado.
 - [ ] **4.3, `camera1`:** en `rovers_parte4_problema.pddl` solo tiene `on_board`. Completarla (`calibration_target` y `supports`, como en 2.2) o quitarla junto con `equipped_for_imaging rover1` y su mención en la 4.3.
 - [ ] **4.3, comentario:** la línea 96 del problema dice «necesario para el goal»; ahora el tramo wp2–wp3 es necesario para el remolque.
 - [ ] **4.4, frase sin `different`:** la comprobación de que no hay solución la hizo la IA con un BFS propio. Ejecutarla con BFWS o LAMA, o decir que se calculó aparte.
@@ -426,7 +426,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Recorte de capturas y redacción del apéndice de instalación (1.1); explicación de encadenamiento hacia delante y hacia atrás y de BFWS; redacción de 1.2, 1.3 y 1.4 a partir de borradores; apéndice con la salida del planificador; referencias APA; corrección ortográfica |
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
-| 2026-12-04 | Alexis | Claude Code | Revisión del dominio y del problema de la Parte 4 (errores señalados, corregidos por el grupo); corrección de dos comentarios del dominio; propuesta y aplicación de los cambios del caso de prueba; comprobación de solución con un BFS propio (mínimo 13, sin solución sin `different`); mejora de la redacción de 4.1 y redacción de 4.3 y 4.4; actualización de la declaración de IA y de este documento; commit y push |
+| 2026-12-04 | Alexis | Claude Code | Revisión del dominio y del problema de la Parte 4 (errores señalados, corregidos por el grupo); corrección de dos comentarios del dominio; propuesta y aplicación de los cambios del caso de prueba; comprobación de solución con un BFS propio (mínimo 13, sin solución sin `different`); mejora de la redacción de 4.1 y redacción de 4.2, 4.3 y 4.4; actualización de la declaración de IA y de este documento; commit y push |
 
 ## 10. Bitácora
 
