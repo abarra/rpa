@@ -283,6 +283,13 @@ Se creó la acción \texttt{tow\_lander}, que permite remolcar el \textit{lander
 Se asumió que remolcar gasta un nivel de batería por \textit{rover}, igual que \texttt{navigate-bat}, y que los \textit{rovers} siguen disponibles después del remolque.
 \par}
 
+\subsection{Nuevo fichero de dominio}
+{\sloppy % nombres de predicados largos sin desbordar el margen
+El nuevo dominio está en el fichero \texttt{rovers\_parte4\_dominio.pddl} y se llama \texttt{Rover-battery-parte4}. Se creó a partir del dominio base, manteniendo PDDL~1.2 con los mismos requisitos (\texttt{:strips} y \texttt{:typing}), y contiene los cambios descritos en el apartado anterior: dos predicados nuevos, la precondición añadida en cuatro acciones y la nueva acción \texttt{tow\_lander}. Cada cambio está señalado en el código con un comentario que empieza por \texttt{; Parte 4} y explica su propósito.
+
+Los cambios son genéricos: no mencionan ningún \textit{rover}, \textit{lander} ni \textit{waypoint} concreto, de modo que el dominio sirve para cualquier número de ellos. Los datos de cada problema, como qué lugares son adecuados o qué \textit{rovers} son diferentes, se declaran en su estado inicial. El fichero se validó con los dos planificadores de referencia, que lo cargaron sin errores y resolvieron el caso de prueba del apartado siguiente.
+\par}
+
 \subsection{Caso de prueba}
 {\sloppy % nombres de predicados largos sin desbordar el margen
 Partiendo del problema inicial, se creó el fichero \texttt{rovers\_parte4\_problema.pddl}, que usa el nuevo dominio \texttt{Rover-battery-parte4}. Los cambios están señalados con el comentario \texttt{; Parte 4}:
@@ -340,7 +347,7 @@ Durante la actividad se utilizó Claude Code (Anthropic), un asistente de IA gen
 \begin{itemize}
     \item \textbf{Organización.} Análisis del enunciado y de la rúbrica, reparto de tareas, guía de las clases grabadas elaborada a partir de sus transcripciones y esqueleto de la memoria en \LaTeX.
     \item \textbf{Código PDDL.} Los problemas 2.1 y 2.2 los implementó el grupo. La IA los revisó, señaló los errores (conexiones en un solo sentido, metas incompletas o imposibles, cámara y batería compartidas entre \textit{rovers}) y comprobó que tuvieran solución; las correcciones las hizo el grupo. En el problema 2.2 la IA reescribió los comentarios y uniformó el formato, sin cambiar el código. En la Parte 4 el grupo implementó el dominio y el problema; la IA los revisó, corrigió dos comentarios del dominio, propuso y aplicó los cambios del caso de prueba que obligan a remolcar el \textit{lander} y comprobó que el problema tiene solución.
-    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; explicación de conceptos (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y búsqueda de referencias; redacción de los apartados 1.2 a 1.4, 2.1, 2.2, 3.1 a 3.3, 4.3 y 4.4, y mejora de la redacción del 4.1, a partir de los borradores, datos e indicaciones del grupo; cálculo de los costes mínimos de los planes; y corrección ortográfica y de formato.
+    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; explicación de conceptos (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y búsqueda de referencias; redacción de los apartados 1.2 a 1.4, 2.1, 2.2, 3.1 a 3.3 y 4.2 a 4.4, y mejora de la redacción del 4.1, a partir de los borradores, datos e indicaciones del grupo; cálculo de los costes mínimos de los planes; y corrección ortográfica y de formato.
 \end{itemize}
 
 El grupo ejecutó el planificador en todos los casos, revisó cada texto y pidió los cambios necesarios, eliminando o reformulando las partes que no consideraba correctas o adecuadas.
