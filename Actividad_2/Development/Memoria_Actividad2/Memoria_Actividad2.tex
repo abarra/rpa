@@ -62,7 +62,7 @@
 \newcommand{\pendiente}{\leavevmode\par}
 
 % --- Datos de portada ------------------------------------------------------
-\newcommand{\integrantes}{Alexis Barra\\ Ignacio [Apellido]}
+\newcommand{\integrantes}{Alexis Barra\\ Ignacio Azofeifa}
 \newcommand{\asignatura}{Razonamiento y Planificación Automática}
 \newcommand{\titulo}{Actividad 2 (Grupal): Planificación para un \textit{rover} marciano}
 
@@ -108,7 +108,7 @@ Para el entorno de desarrollo se optó por usar Visual Studio Code versión 1.14
 \noindent El detalle de cada paso, con las capturas correspondientes, se recoge en el Apéndice~\ref{app:instalacion}.
 
 \subsection{Encadenamiento hacia delante}
-El Encadenamiento hacia delante significa que el planificador busca un plan partiendo desde el estado inicial y avanzando hacia el objetivo (Russell y Norvig, 2021). En nuestro caso el estado inicial es que el rover0 está en waypoint1, con el almacén vacío y la cámara sin calibrar, y el goal es comunicar la información de la muestra de suelo tomada en el waypoint 2,  comunicar la información de la muestra de roca tomada en el waypoint 3,  comunicar una imagen de alta resolución del objetivo 1. Como posibles primeros pasos de las acciones aplicables en ese estado son:
+El Encadenamiento hacia delante significa que el planificador busca un plan partiendo desde el estado inicial y avanzando hacia el objetivo. En nuestro caso el estado inicial es que el rover0 está en waypoint1, con el almacén vacío y la cámara sin calibrar, y el goal es comunicar la información de la muestra de suelo tomada en el waypoint 2,  comunicar la información de la muestra de roca tomada en el waypoint 3,  comunicar una imagen de alta resolución del objetivo 1. Como posibles primeros pasos de las acciones aplicables en ese estado son:
 
 \begin{enumerate}
 \item calibrate rover0 camera0 objective1 waypoint1, porque objective1 es visible desde waypoint1.
@@ -119,16 +119,16 @@ El Encadenamiento hacia delante significa que el planificador busca un plan part
 
 No hay más acciones aplicables en el estado inicial: \texttt{recharge} exige estar en \texttt{waypoint2}, donde se encuentra el \textit{lander}; \texttt{drop} requiere el almacén lleno, y \texttt{take\_image} y las acciones de comunicación necesitan una calibración o unos datos que todavía no existen.
 
-Para la ejecución se utilizó el planificador BFWS (\textit{Best-First Width Search}) en su variante Dual-BFWS (\texttt{dual-bfws-ffparser}) (Lipovetzky y Geffner, 2017). BFWS realiza una búsqueda \textit{best-first} hacia delante que genera el espacio de estados de forma incremental: expande primero los estados más \textit{novedosos}, es decir, los que hacen verdaderos hechos o combinaciones de hechos no vistos antes en la búsqueda, y desempata por el número de metas pendientes. Si esta fase no encuentra solución, lanza una búsqueda completa guiada por la heurística del plan relajado de FF (Hoffmann y Nebel, 2001). Esta heurística no forma parte del modelo PDDL, que solo describe el dominio y el problema, sino que es interna del planificador. En este caso el plan se encontró en la primera fase (1-BFWS), por lo que no fue necesaria la búsqueda con la heurística de FF.
+Para la ejecución se utilizó el planificador Dual-BFWS (\texttt{dual-bfws-ffparser}) del servicio remoto. Según la traza (Apéndice~\ref{app:salida}), la búsqueda ejecutada fue 1-BFWS y encontró un plan de coste 12.
 
 El plan obtenido comienza con una de las acciones aplicables en el estado inicial:
 \begin{center}
 \texttt{0.00000: (CALIBRATE ROVER0 CAMERA0 OBJECTIVE1 WAYPOINT1)}
 \end{center}
-Tanto \texttt{calibrate} como \texttt{navigate-bat} generan estados novedosos y ninguna cumple todavía una meta, por lo que el orden entre ambas no puede atribuirse con certeza a la heurística. Aun así, empezar por la calibración es coherente: es imprescindible para obtener la imagen de \texttt{objective1}, no elimina ningún hecho ni consume batería, y permite tomar la imagen sin mover el \textit{rover}, como hace la segunda acción del plan (\texttt{take\_image} en \texttt{waypoint1}). En cambio, \texttt{sample\_rock} en \texttt{waypoint1}, aunque es aplicable, no contribuye al objetivo, que exige la roca de \texttt{waypoint3}.
+Empezar por la calibración es coherente con el dominio: es imprescindible para obtener la imagen de \texttt{objective1}, no elimina ningún hecho ni consume batería, y permite tomar la imagen sin mover el \textit{rover}, como hace la segunda acción del plan (\texttt{take\_image} en \texttt{waypoint1}). En cambio, \texttt{sample\_rock} en \texttt{waypoint1}, aunque es aplicable, no contribuye al objetivo, que exige la roca de \texttt{waypoint3}.
 
 \subsection{Encadenamiento hacia atrás}
-El encadenamiento hacia atrás significa que el planificador busca un plan partiendo desde el objetivo y retrocediendo hacia el estado inicial (Russell y Norvig, 2021). El estado inicial y el objetivo son los descritos en el apartado anterior, ya que el dominio y el problema no cambian. Ninguno de los planificadores disponibles en el servicio realiza búsqueda hacia atrás, por lo que este análisis es conceptual y no tiene validación empírica directa. En este caso los candidatos a primer paso no son las acciones aplicables en el estado inicial, sino las acciones \textit{relevantes} para el objetivo, es decir, las que producen alguna de sus metas sin eliminar ninguna otra:
+El encadenamiento hacia atrás significa que el planificador busca un plan partiendo desde el objetivo y retrocediendo hacia el estado inicial. El estado inicial y el objetivo son los descritos en el apartado anterior, ya que el dominio y el problema no cambian. En este caso los candidatos a primer paso no son las acciones aplicables en el estado inicial, sino las que producen alguna de las metas sin eliminar ninguna otra:
 
 {\sloppy
 \begin{enumerate}
@@ -138,9 +138,9 @@ El encadenamiento hacia atrás significa que el planificador busca un plan parti
 \end{enumerate}
 }
 
-En las tres acciones el último parámetro queda fijado en \texttt{waypoint2}, porque la precondición \texttt{at\_lander general ?y} solo se cumple donde está el \textit{lander}, mientras que \texttt{?x}, el \textit{waypoint} desde el que se transmite, puede ser cualquiera de los visibles desde \texttt{waypoint2} por la precondición \texttt{visible ?x ?y}. Cada candidata da lugar así a tres acciones instanciadas, nueve en total. Al elegir una acción, las metas que produce se sustituyen por sus precondiciones, y la búsqueda termina cuando todas las metas pendientes se cumplen en el estado inicial; el plan son las acciones encontradas en orden inverso. A diferencia del encadenamiento hacia delante, acciones aplicables pero irrelevantes, como \texttt{sample\_rock} en \texttt{waypoint1} o \texttt{navigate-bat}, no se consideran en este primer paso porque no producen ninguna meta.
+En las tres acciones el último parámetro queda fijado en \texttt{waypoint2}, porque la precondición \texttt{at\_lander general ?y} solo se cumple donde está el \textit{lander}, mientras que \texttt{?x}, el \textit{waypoint} desde el que se transmite, puede ser cualquiera de los visibles desde \texttt{waypoint2} por la precondición \texttt{visible ?x ?y}. Cada candidata da lugar así a tres acciones instanciadas, nueve en total. A diferencia del encadenamiento hacia delante, acciones aplicables pero irrelevantes, como \texttt{sample\_rock} en \texttt{waypoint1} o \texttt{navigate-bat}, no se consideran en este primer paso porque no producen ninguna meta.
 
-Aunque BFWS busca hacia delante, el plan obtenido leído en orden inverso ilustra este razonamiento. Su última acción es uno de los tres candidatos, con \texttt{?x = waypoint3}:
+El plan obtenido, leído en orden inverso, ilustra este razonamiento. Su última acción es uno de los tres candidatos, con \texttt{?x = waypoint3}:
 \begin{center}
 {\small\texttt{0.01100: (COMMUNICATE\_ROCK\_DATA ROVER0 GENERAL WAYPOINT3 WAYPOINT3 WAYPOINT2)}}
 \end{center}
@@ -149,14 +149,14 @@ Para ejecutarla, el \textit{rover} debe tener el análisis de la roca de \texttt
 \subsection{Ejecución y análisis del caso base}
 El caso base se ejecutó con Dual-BFWS (\texttt{dual-bfws-ffparser}) a través del servicio remoto configurado en el apartado 1.1, sin modificar ningún parámetro del planificador. La tabla~\ref{tab:caso-base} resume los datos de la ejecución.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \small
 \begin{tabularx}{0.9\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
 \toprule
 Planificador & Dual-BFWS (\texttt{dual-bfws-ffparser}) \\
 Problema instanciado & 82 acciones, 40 \textit{fluents} y 3 metas \\
-Búsqueda ejecutada & 1-BFWS (primera fase de Dual-BFWS) \\
+Búsqueda ejecutada & 1-BFWS \\
 Coste del plan & 12 acciones (coste unitario) \\
 Nodos generados / expandidos & 166 / 113 \\
 Tiempo de búsqueda & 0,00046~s (1,966~s con la comunicación remota) \\
@@ -166,9 +166,13 @@ Tiempo de búsqueda & 0,00046~s (1,966~s con la comunicación remota) \\
 \label{tab:caso-base}
 \end{table}
 
-El plan consigue primero la imagen de \texttt{objective1} sin mover el \textit{rover}, ya que puede calibrar, fotografiar y transmitir desde \texttt{waypoint1}. Después se desplaza a \texttt{waypoint2}, donde recarga la batería junto al \textit{lander} y toma la muestra de suelo; vuelve a \texttt{waypoint1}, desde donde la transmite de camino a \texttt{waypoint3}, y allí vacía el almacén (\texttt{drop}), toma la muestra de roca y la transmite. El orden de los desplazamientos viene impuesto por la batería: el \textit{rover} parte con nivel \texttt{b2}, suficiente solo para dos movimientos, y necesita al menos tres porque no hay conexión directa entre \texttt{waypoint2} y \texttt{waypoint3}; visitar primero \texttt{waypoint2} le permite recargar. El plan no contiene acciones innecesarias: las tres metas requieren siete acciones de obtención y transmisión de datos, incluida la calibración, a las que se suman tres desplazamientos, una recarga y un \texttt{drop}, imprescindible porque el \textit{rover} dispone de un único almacén.
+El plan consigue primero la imagen de \texttt{objective1} sin mover el \textit{rover}, ya que puede calibrar, fotografiar y transmitir desde \texttt{waypoint1}. Después se desplaza a \texttt{waypoint2}, donde recarga la batería junto al \textit{lander} y toma la muestra de suelo; vuelve a \texttt{waypoint1}, desde donde la transmite de camino a \texttt{waypoint3}, y allí vacía el almacén (\texttt{drop}), toma la muestra de roca y la transmite. El orden de los desplazamientos viene impuesto por la batería: el \textit{rover} parte con nivel \texttt{b2}, suficiente solo para dos movimientos, y necesita al menos tres porque no hay conexión directa entre \texttt{waypoint2} y \texttt{waypoint3}; visitar primero \texttt{waypoint2} le permite recargar. Las tres metas requieren siete acciones de obtención y transmisión de datos, incluida la calibración, a las que se suman tres desplazamientos, una recarga y un \texttt{drop}, imprescindible porque el \textit{rover} dispone de un único almacén.
 
-La traza confirma que el plan se encontró en la primera fase, 1-BFWS, sin necesidad de la búsqueda completa. El reducido número de nodos expandidos (113) refleja la eficacia de la poda por novedad, que descarta los estados que no aportan hechos nuevos.
+La traza muestra que la búsqueda ejecutada fue 1-BFWS y que el plan se obtuvo con 166 nodos generados y 113 expandidos.
+
+El planificador Dual-BFWS se describe en Lipovetzky y Geffner (2017). Se trata de planificación \textit{satisficing}, que busca planes no necesariamente óptimos. Pertenece a la familia de algoritmos \textit{best-first width search} (BFWS), que combinan una búsqueda dirigida a la meta (explotación) con una búsqueda basada en la anchura (exploración estructural). BFWS es una búsqueda primero el mejor con preferencias lexicográficas: los estados se ordenan primero por su novedad $w(s)$, y las heurísticas se usan solo para desempatar. La novedad de un estado es el tamaño de la tupla de átomos más pequeña que es verdadera en él y falsa en todos los estados generados antes con los mismos valores de las funciones consideradas.
+
+Dual-BFWS realiza dos búsquedas seguidas. La primera es BFWS($f_5$), con $f_5 = \langle w, \#g \rangle$, donde $\#g$ es el número de metas del problema que no se cumplen en el estado. En ella se podan los estados con novedad mayor que 1, lo que la hace incompleta, pero de tiempo polinómico y muy rápida tanto si encuentra un plan como si falla. Si no encuentra solución, se ejecuta una segunda búsqueda, más lenta y completa, que usa como desempate las heurísticas de \textit{landmarks} y de FF.
 
 % =========================================================================
 % PARTE 2
@@ -183,7 +187,7 @@ Partiendo del problema inicial, se añadió un nuevo \textit{waypoint} con muest
     \item \textbf{Nuevo objeto.} Se declaró \texttt{waypoint4} de tipo \texttt{Waypoint}.
     \item \textbf{Conexiones.} \texttt{waypoint4} se conectó con \texttt{waypoint2} y \texttt{waypoint3} mediante los predicados \texttt{visible} y \texttt{can\_traverse}, declarados en ambos sentidos. Ambos son necesarios: \texttt{navigate-bat} exige los dos para desplazarse, y sin el sentido de vuelta el \textit{rover} podría entrar en \texttt{waypoint4} pero no salir. Se eligió \texttt{waypoint2} porque en él se encuentra el \textit{lander}, lo que permite recargar la batería cerca del nuevo punto, y \texttt{waypoint3} porque también contiene una muestra de roca, de modo que el \textit{rover} puede recorrer \texttt{waypoint2}, \texttt{waypoint4} y \texttt{waypoint3} sin retroceder.
     \item \textbf{Muestras.} Se añadieron \texttt{at\_soil\_sample} y \texttt{at\_rock\_sample} en \texttt{waypoint4}.
-    \item \textbf{Visibilidad de objetivos.} Aunque el enunciado no lo exige, se declararon \texttt{objective0} y \texttt{objective1} como visibles desde \texttt{waypoint4}, para que el nuevo punto sea coherente con el resto del mapa, desde el que ambos objetivos son observables.
+    \item \textbf{Visibilidad de objetivos.} Se declararon \texttt{objective0} y \texttt{objective1} como visibles desde \texttt{waypoint4}, para que el nuevo punto sea coherente con el resto del mapa, desde el que ambos objetivos son observables.
     \item \textbf{Objetivos.} Al \textit{goal} se añadieron \texttt{communicated\_soil\_data waypoint4} y \texttt{communicated\_rock\_data waypoint4}, que obligan a recoger y transmitir ambas muestras, y \texttt{at rover0 waypoint1}, para que el \textit{rover} termine la misión en ese punto.
 \end{itemize}
 \par}
@@ -196,7 +200,7 @@ Partiendo de nuevo del problema inicial, se añadió un segundo \textit{rover} c
     \item \textbf{Nuevos objetos.} Se declararon \texttt{rover1} de tipo \texttt{Rover}, su cámara \texttt{camera1} de tipo \texttt{Camera} y su batería \texttt{bat1} de tipo \texttt{Battery}.
     \item \textbf{Estado y capacidades.} \texttt{rover1} empieza en \texttt{waypoint1}, está disponible (\texttt{available}) y solo está equipado para tomar imágenes (\texttt{equipped\_for\_imaging}). Como el enunciado pide únicamente movimiento y fotografías, no se le asignó almacén ni equipo de análisis de suelo o roca.
     \item \textbf{Movimiento.} Se declararon para \texttt{rover1} las mismas conexiones \texttt{can\_traverse} que tiene \texttt{rover0}. Los predicados \texttt{visible} correspondientes ya existían en el problema inicial.
-    \item \textbf{Cámara.} \texttt{camera1} está a bordo de \texttt{rover1}, se calibra con \texttt{objective1} y soporta los tres modos: \texttt{colour}, \texttt{high\_res} y \texttt{low\_res}. Como \texttt{camera0} solo soporta \texttt{colour} y \texttt{high\_res}, las imágenes en \texttt{low\_res} solo pueden obtenerse con \texttt{rover1}.
+    \item \textbf{Cámara.} \texttt{camera1} está a bordo de \texttt{rover1}, se calibra con \texttt{objective1} y soporta los tres modos: \texttt{colour}, \texttt{high\_res} y \texttt{low\_res}.
     \item \textbf{Batería.} \texttt{rover1} tiene su propia batería, \texttt{bat1}, con nivel inicial \texttt{b2} y máximo \texttt{b4}, igual que \texttt{rover0}.
     \item \textbf{Objetivos.} Al \textit{goal} se añadieron los datos de todas las muestras declaradas en el problema (suelo en \texttt{waypoint0}, \texttt{waypoint2} y \texttt{waypoint3}; roca en \texttt{waypoint1}, \texttt{waypoint2} y \texttt{waypoint3}) y las imágenes de \texttt{objective0} y \texttt{objective1} en los tres modos, hasta un total de 12 metas.
 \end{itemize}
@@ -209,9 +213,9 @@ Partiendo de nuevo del problema inicial, se añadió un segundo \textit{rover} c
 
 \subsection{Análisis del caso 2.1 y comparación con el caso base}
 {\sloppy % nombres de predicados largos sin desbordar el margen
-Los problemas 2.1 y 2.2 se ejecutaron con el mismo planificador y la misma configuración que el caso base: Dual-BFWS (\texttt{dual-bfws-ffparser}) en el servicio remoto de \textit{planning.domains}, sin parámetros adicionales. En los tres casos el plan se encontró en la primera fase, 1-BFWS. La tabla~\ref{tab:comparacion} resume los datos de las tres ejecuciones; la última fila indica el coste mínimo de cada problema, calculado aparte para valorar la calidad de los planes.
+Los problemas 2.1 y 2.2 se ejecutaron con el mismo planificador y la misma configuración que el caso base: Dual-BFWS (\texttt{dual-bfws-ffparser}) en el servicio remoto de \textit{planning.domains}, sin parámetros adicionales. En las tres trazas la búsqueda ejecutada es 1-BFWS. La tabla~\ref{tab:comparacion} resume los datos de las tres ejecuciones.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \small
 \begin{tabular}{@{}lrrr@{}}
@@ -225,19 +229,17 @@ Nodos generados & 166 & 428 & 772 \\
 Nodos expandidos & 113 & 248 & 399 \\
 Tiempo de búsqueda (s) & 0,00046 & 0,00153 & 0,00335 \\
 Coste del plan & 12 & 22 & 45 \\
-Coste mínimo & 12 & 19 & 40 \\
 \bottomrule
 \end{tabular}
 \caption{Comparación de las ejecuciones de Dual-BFWS (1-BFWS en los tres casos).}
 \label{tab:comparacion}
 \end{table}
 
-Añadir \texttt{waypoint4} aumenta el problema instanciado de 82 a 123 acciones y de 40 a 47 \textit{fluents}, y las metas pasan de 3 a 6. El esfuerzo de búsqueda crece en la misma proporción: los nodos generados pasan de 166 a 428 y los expandidos de 113 a 248, y el tiempo de búsqueda se triplica, aunque sigue siendo del orden de milisegundos.
+Añadir \texttt{waypoint4} aumenta el problema instanciado de 82 a 123 acciones y de 40 a 47 \textit{fluents}, y las metas pasan de 3 a 6. Los nodos generados pasan de 166 a 428 y los expandidos de 113 a 248, y el tiempo de búsqueda se triplica, aunque sigue siendo del orden de milisegundos.
 
 El plan tiene 22 acciones, frente a las 12 del caso base. Empieza igual, obteniendo y transmitiendo la imagen desde \texttt{waypoint1}. Después recoge el suelo de \texttt{waypoint2}, recarga y vuelve a \texttt{waypoint1} para transmitirlo; continúa hacia \texttt{waypoint3} (roca) y \texttt{waypoint4} (roca y suelo), y finalmente regresa a \texttt{waypoint1} pasando por \texttt{waypoint2}, donde necesita una segunda recarga porque llega con la batería en \texttt{b0}.
 
-El \textit{rover} sí realiza movimientos innecesarios. Recorre los \textit{waypoints} 1, 2, 1, 3, 4, 2 y 1, con seis desplazamientos y dos recargas, cuando el recorrido 1, 2, 4, 3 y 1 visita los mismos puntos con cuatro desplazamientos y una sola recarga; el plan mínimo tiene 19 acciones. El motivo es que BFWS es un planificador \textit{satisficing} que prioriza los estados que reducen el número de metas pendientes, por lo que transmite cada muestra en cuanto la obtiene: tras recoger el suelo de \texttt{waypoint2} vuelve a \texttt{waypoint1} para transmitirlo, en lugar de aprovechar que los datos se conservan y pueden enviarse más tarde desde \texttt{waypoint4} o \texttt{waypoint3}. Además, la meta de terminar en \texttt{waypoint1} ya se cumple en el estado inicial; el planificador la deja para el final y el \textit{rover} debe volver desde \texttt{waypoint4}, lo que le obliga a pasar por \texttt{waypoint2} y recargar.
-\par}
+El \textit{rover} sí realiza movimientos innecesarios. Recorre los \textit{waypoints} 1, 2, 1, 3, 4, 2 y 1, con seis desplazamientos y dos recargas. Con las conexiones declaradas en el problema, el recorrido 1, 2, 4, 3 y 1 visita los mismos puntos con cuatro desplazamientos y una sola recarga en \texttt{waypoint2}. En el plan, el \textit{rover} transmite cada muestra en cuanto la obtiene: tras recoger el suelo de \texttt{waypoint2} vuelve a \texttt{waypoint1} para transmitirlo, aunque los datos se conservan (\texttt{drop} vacía el almacén pero no elimina \texttt{have\_soil\_analysis}) y podrían enviarse más tarde desde \texttt{waypoint4} o \texttt{waypoint3}, que también son visibles desde \texttt{waypoint2}. Además, la meta de terminar en \texttt{waypoint1} ya se cumple en el estado inicial; el plan la deja para el final y el \textit{rover} debe volver desde \texttt{waypoint4} con la batería en \texttt{b1}, lo que le obliga a pasar por \texttt{waypoint2} y recargar.\par}
 
 \subsection{Análisis del caso 2.2 y comparación con el caso base}
 {\sloppy % nombres de predicados largos sin desbordar el margen
@@ -247,20 +249,17 @@ El plan tiene 45 acciones y sí utiliza \texttt{rover1}, que ejecuta 12 de ellas
 
 Sin embargo, los \textit{rovers} no se aprovechan de la mejor forma posible:
 \begin{itemize}
-    \item \textbf{Reparto de las imágenes.} \texttt{rover0} toma dos imágenes que \texttt{rover1} podría haber tomado sin moverse. En número de acciones el reparto es indiferente, porque cada imagen cuesta tres acciones con cualquiera de los dos; pero \texttt{rover0} ya soporta toda la carga de las muestras, y en una misión real lo eficiente sería que \texttt{rover1} hiciera todas las fotografías mientras \texttt{rover0} recoge muestras. El planificador no lo tiene en cuenta porque el plan es una secuencia de acciones y su coste es su número, sin noción de tiempo ni de ejecución en paralelo.
-    \item \textbf{Desplazamientos de \texttt{rover0}.} Realiza ocho desplazamientos y dos recargas, cuando bastan cuatro desplazamientos y una recarga: va y vuelve tres veces entre \texttt{waypoint1} y \texttt{waypoint2}. Al igual que en el caso 2.1, transmite cada muestra en cuanto la obtiene, y como desde \texttt{waypoint2} no puede comunicar con el \textit{lander}, cada transmisión le obliga a volver a \texttt{waypoint1}. Recogiendo el suelo y la roca de \texttt{waypoint2} en la misma visita, el plan mínimo tiene 40 acciones.
-\end{itemize}
-
-Estos efectos se deben a que BFWS busca un plan válido, no el óptimo: avanza meta a meta y no reorganiza el recorrido global ni el reparto del trabajo entre los \textit{rovers}.
-\par}
+    \item \textbf{Reparto de las imágenes.} \texttt{rover0} toma dos imágenes que \texttt{rover1} podría haber tomado sin moverse. En número de acciones el reparto es indiferente, porque cada imagen cuesta tres acciones con cualquiera de los dos, pero \texttt{rover0} ya se encarga de todas las muestras.
+    \item \textbf{Desplazamientos de \texttt{rover0}.} Realiza ocho desplazamientos y dos recargas: va y vuelve tres veces entre \texttt{waypoint1} y \texttt{waypoint2}. Al igual que en el caso 2.1, transmite cada muestra en cuanto la obtiene, y como desde \texttt{waypoint2} no puede comunicar con el \textit{lander} (el problema no declara \texttt{visible waypoint2 waypoint2}), cada transmisión le obliga a volver a \texttt{waypoint1}. Con las conexiones del problema, el recorrido 1, 2, 1, 3 y 0 visita los mismos puntos con cuatro desplazamientos y una recarga, recogiendo el suelo y la roca de \texttt{waypoint2} en la misma visita.
+\end{itemize}\par}
 
 \subsection{Conclusiones}
-Las tres ejecuciones permiten extraer tres conclusiones:
+Las tres ejecuciones, interpretadas con el funcionamiento de Dual-BFWS descrito en el apartado 1.4 (Lipovetzky y Geffner, 2017), permiten extraer las siguientes conclusiones:
 
 \begin{itemize}
-    \item \textbf{Escalabilidad.} Cada objeto nuevo aumenta las acciones instanciadas, porque el planificador genera una acción por cada combinación válida de parámetros: de 82 en el caso base a 152 en el 2.2. Aun así, el tiempo de búsqueda se mantiene en milisegundos y los nodos expandidos crecen de forma moderada. Esto es coherente con el planteamiento de BFWS: la poda por novedad descarta los estados que no aportan hechos nuevos, y en problemas como este, cuyas metas pueden alcanzarse de una en una, basta explorar una parte pequeña del espacio de estados (Lipovetzky y Geffner, 2017).
-    \item \textbf{Calidad de los planes.} BFWS es un planificador \textit{satisficing}: devuelve el primer plan válido que encuentra, no el de menor coste. El plan del caso base es óptimo, pero los de los casos 2.1 y 2.2 tienen 3 y 5 acciones más que el mínimo. La causa es que su función de evaluación avanza meta a meta y no garantiza la optimalidad, que en una búsqueda \textit{best-first} solo se obtiene con una heurística admisible, como en A* (Russell y Norvig, 2021). Si la calidad del plan fuera prioritaria, habría que recurrir a un planificador óptimo, a costa de un tiempo de búsqueda mucho mayor.
-    \item \textbf{Influencia del modelo.} El plan depende tanto del planificador como del modelo. En PDDL 1.2 el plan es una secuencia de acciones y su coste es su número, por lo que el planificador no puede valorar que los dos \textit{rovers} trabajen en paralelo; para ello haría falta un modelo temporal con acciones de duración, que queda fuera de esta versión del lenguaje. Del mismo modo, detalles del problema, como que no se pueda transmitir desde \texttt{waypoint2} o el nivel inicial de batería, determinan los desplazamientos y las recargas del plan.
+    \item \textbf{Escalabilidad.} Cada objeto nuevo aumenta las acciones instanciadas: de 82 en el caso base a 123 en el 2.1 y 152 en el 2.2. Aun así, en las tres trazas el tiempo de búsqueda se mantiene en milisegundos, y los nodos expandidos pasan de 113 a 399. En las tres trazas solo aparece una búsqueda, 1-BFWS, cuyo nombre coincide con la primera búsqueda descrita en el artículo, la que poda los estados con novedad mayor que 1. Según el artículo, el número de estados de novedad 1 no puede superar $|F|^2 \cdot |G|$, donde $F$ es el conjunto de átomos del problema y $G$ el de metas; es decir, la cota depende de los átomos y de las metas, no del tamaño del espacio de estados. Tomando como $|F|$ los \textit{fluents} de la traza, la cota es de 4.800, 13.254 y 41.772 estados en los tres casos, muy por encima de los 113, 248 y 399 nodos expandidos.
+    \item \textbf{Calidad de los planes.} Dual-BFWS busca planes no necesariamente óptimos y, si su primera búsqueda encuentra un plan, no ejecuta la segunda (Lipovetzky y Geffner, 2017). Por eso los planes de los casos 2.1 y 2.2 contienen desplazamientos y recargas que no son necesarios con las conexiones declaradas. Además, según el artículo, entre los estados de novedad 1 la búsqueda prefiere los más cercanos a la meta, medidos por el número de metas cumplidas ($\#g$). Esto es coherente con lo observado: el \textit{rover} vuelve a \texttt{waypoint1} para transmitir cada muestra en cuanto la obtiene, porque cada transmisión cumple una meta.
+    \item \textbf{Influencia del modelo.} Detalles del problema, como que no se pueda transmitir desde \texttt{waypoint2} o el nivel inicial de batería, determinan los desplazamientos y las recargas del plan.
 \end{itemize}
 
 % =========================================================================
@@ -287,7 +286,7 @@ Se asumió que remolcar gasta un nivel de batería por \textit{rover}, igual que
 {\sloppy % nombres de predicados largos sin desbordar el margen
 El nuevo dominio está en el fichero \texttt{rovers\_parte4\_dominio.pddl} y se llama \texttt{Rover-battery-parte4}. Se creó a partir del dominio base, manteniendo PDDL~1.2 con los mismos requisitos (\texttt{:strips} y \texttt{:typing}), y contiene los cambios descritos en el apartado anterior: dos predicados nuevos, la precondición añadida en cuatro acciones y la nueva acción \texttt{tow\_lander}. Cada cambio está señalado en el código con un comentario que empieza por \texttt{; Parte 4} y explica su propósito.
 
-Los cambios son genéricos: no mencionan ningún \textit{rover}, \textit{lander} ni \textit{waypoint} concreto, de modo que el dominio sirve para cualquier número de ellos. Los datos de cada problema, como qué lugares son adecuados o qué \textit{rovers} son diferentes, se declaran en su estado inicial. El fichero se validó con los dos planificadores de referencia, que lo cargaron sin errores y resolvieron el caso de prueba del apartado siguiente.
+Los cambios son genéricos: no mencionan ningún \textit{rover}, \textit{lander} ni \textit{waypoint} concreto, de modo que el dominio sirve para cualquier número de ellos. Los datos de cada problema, como qué lugares son adecuados o qué \textit{rovers} son diferentes, se declaran en su estado inicial. El fichero se validó con Dual-BFWS, que lo cargó sin errores y resolvió el caso de prueba del apartado siguiente.
 \par}
 
 \subsection{Caso de prueba}
@@ -302,35 +301,38 @@ Partiendo del problema inicial, se creó el fichero \texttt{rovers\_parte4\_prob
     \item \textbf{Objetivos.} Se mantuvieron las tres metas del problema inicial. Así, las diferencias con el plan original se deben solo a los cambios del dominio.
 \end{itemize}
 
-Con este diseño, el planificador no puede cumplir ninguna meta de comunicación sin remolcar antes el \textit{lander}. Además, como los dos \textit{rovers} empiezan con poca batería, llegan al final del remolque sin carga y tienen que recargar en \texttt{waypoint3}, de modo que el plan usa todos los elementos nuevos del dominio.
+Con este diseño, el planificador no puede cumplir ninguna meta de comunicación sin remolcar antes el \textit{lander}. Además, como los dos \textit{rovers} empiezan con poca batería, llegan al final del remolque sin carga, y para seguir trabajando hay que recargar en \texttt{waypoint3}, de modo que el plan usa todos los elementos nuevos del dominio.
 \par}
 
 \subsection{Ejecución y análisis del resultado}
 {\sloppy % nombres de predicados largos sin desbordar el margen
-El caso de prueba se ejecutó con los dos planificadores de referencia, en el servicio remoto y sin cambiar ningún parámetro: Dual-BFWS (\texttt{dual-bfws-ffparser}), que lo resolvió en su primera fase (1-BFWS), y LAMA (\texttt{lama-first}), que hace una única búsqueda voraz guiada por dos heurísticas, la de FF y la de \textit{landmarks}. La tabla~\ref{tab:parte4} resume los datos.
+El caso de prueba se ejecutó con Dual-BFWS (\texttt{dual-bfws-ffparser}), con la misma configuración que en las partes 1 y 3: servicio remoto y sin parámetros adicionales. Según la traza, la búsqueda ejecutada fue 1-BFWS. La tabla~\ref{tab:parte4} compara los datos con los del caso base.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \small
 \begin{tabular}{@{}lrr@{}}
 \toprule
- & Dual-BFWS & LAMA \\
+ & Caso base & Parte 4 \\
 \midrule
-Acciones instanciadas & 279 & 246 \\
+Acciones instanciadas & 82 & 308 \\
+\textit{Fluents} & 40 & 67 \\
 Metas & 3 & 3 \\
-Nodos generados & 328 & 149 \\
-Nodos expandidos & 232 & 18 \\
-Tiempo de búsqueda (s) & 0,00100 & 0,00102 \\
-Coste del plan & 14 & 14 \\
+Nodos generados & 166 & 345 \\
+Nodos expandidos & 113 & 249 \\
+Tiempo de búsqueda (s) & 0,00046 & 0,00114 \\
+Coste del plan & 12 & 13 \\
 \bottomrule
 \end{tabular}
-\caption{Ejecución del caso de prueba de la Parte 4 (coste mínimo: 13).}
+\caption{Ejecución de Dual-BFWS en el caso base y en el caso de prueba de la Parte 4 (1-BFWS en ambos).}
 \label{tab:parte4}
 \end{table}
 
-Los dos planes siguen la misma idea. Al principio el \textit{lander} está en \texttt{waypoint2}, que no es un lugar adecuado, así que no se puede recargar ni transmitir datos. Los dos \textit{rovers} van hasta él y lo remolcan a \texttt{waypoint3}, gastando el último nivel de batería de cada uno. Allí recargan y terminan de recoger y transmitir los datos desde un \textit{waypoint} cercano. Además, ambos planificadores reparten las muestras entre los dos \textit{rovers}. Esto confirma que los cambios funcionan: ningún plan usa el \textit{lander} antes de llevarlo a un lugar adecuado, y el remolque gasta batería de los dos \textit{rovers}. Además, se comprobó aparte que el mismo problema sin el hecho \texttt{different} no tiene solución, lo que confirma que el remolque es imprescindible.
+Con el segundo \textit{rover} y la acción \texttt{tow\_lander}, el problema instanciado pasa de 82 a 308 acciones y de 40 a 67 \textit{fluents}, con las mismas tres metas. Los nodos generados pasan de 166 a 345 y los expandidos de 113 a 249, y el tiempo de búsqueda sigue siendo del orden de milisegundos.
 
-Ambos planes tienen 14 acciones, una más que el mínimo, porque recargan los dos \textit{rovers} cuando bastaría con recargar uno y dejarle el resto del trabajo. Como en la Parte 3, los planificadores buscan un plan válido y no el más corto. LAMA llega al plan expandiendo muchos menos nodos, porque sus heurísticas lo orientan mejor en este problema.
+El plan tiene 13 acciones. Al principio el \textit{lander} está en \texttt{waypoint2}, que no es un lugar adecuado, así que no se puede recargar ni transmitir datos. Los dos \textit{rovers} van hasta él y lo remolcan a \texttt{waypoint3}, gastando el último nivel de batería de cada uno. A partir de ahí todo el trabajo lo hace \texttt{rover1}: recarga en \texttt{waypoint3} y toma allí la muestra de roca; vuelve a \texttt{waypoint2}, desde donde transmite la roca; calibra \texttt{camera1} y toma y transmite la imagen de \texttt{objective1} en \texttt{high\_res}; por último vacía el almacén y toma y transmite la muestra de suelo. \texttt{rover0} se queda en \texttt{waypoint3} con la batería en \texttt{b0} y no vuelve a actuar. Esto confirma que los cambios funcionan: el plan no usa el \textit{lander} hasta llevarlo a \texttt{waypoint3}, el único lugar adecuado, y el remolque gasta batería de los dos \textit{rovers}.
+
+Frente a las 12 acciones del caso base, la diferencia es la acción \texttt{tow\_lander}. El resto del plan tiene los mismos tipos de acciones: tres desplazamientos, una recarga, un \texttt{drop} y siete de obtención y transmisión de datos.
 
 Como posibles mejoras del dominio, el remolque podría gastar más batería que un desplazamiento normal, ya que los \textit{rovers} arrastran un peso, y el hecho \texttt{different} tiene que declararse para cada pareja de \textit{rovers}, lo que resulta pesado si hay muchos.
 \par}
@@ -345,9 +347,7 @@ Como posibles mejoras del dominio, el remolque podría gastar más batería que 
     \item \textbf{Errores de modelado difíciles de ver.} En los problemas de la Parte 2, declarar una conexión en un solo sentido o una meta imposible no produce ningún error de sintaxis: el planificador simplemente no encuentra plan. Hubo que revisar cada hecho del estado inicial para encontrar la causa.
     \item \textbf{Metas y acciones.} En el caso de prueba de la Parte 4 se intentó primero poner la acción \texttt{tow\_lander} como meta, lo que el editor marcó como símbolo no declarado. Se resolvió entendiendo que la meta solo puede describir un estado, y que el planificador decide qué acciones usar para alcanzarlo.
     \item \textbf{Diseñar un caso de prueba útil.} La primera versión del problema de la Parte 4 declaraba todos los \textit{waypoints} como adecuados, así que la nueva restricción no se notaba, y al segundo \textit{rover} le faltaban hechos para poder remolcar. Hubo que rediseñarlo para que el remolque fuera imprescindible.
-    \item \textbf{Detalles de sintaxis y del editor.} Un guion pegado a un nombre (\texttt{camera1-}) hacía que el objeto no se reconociera, y la extensión de PDDL siguió mostrando el aviso hasta reiniciar Visual Studio Code. Además, los ficheros no pueden contener tildes, ni siquiera en los comentarios.
-    \item \textbf{Interpretar la salida del planificador.} La heurística de BFWS es interna y la traza solo muestra números, por lo que fue necesario consultar el artículo del planificador para entender qué representaban.
-\end{itemize}
+    \item \textbf{Detalles de sintaxis y del editor.} Un guion pegado a un nombre (\texttt{camera1-}) hacía que el objeto no se reconociera, y la extensión de PDDL siguió mostrando el aviso hasta reiniciar Visual Studio Code. Además, los ficheros no pueden contener tildes, ni siquiera en los comentarios.\end{itemize}
 \par}
 
 \section*{Declaración de uso de IA}
@@ -366,11 +366,7 @@ El grupo ejecutó el planificador en todos los casos, revisó cada texto y pidi�
 \begingroup
 \setlength{\parindent}{0pt}
 \everypar{\hangindent=1.27cm \hangafter=1}
-Hoffmann, J. y Nebel, B. (2001). The FF planning system: Fast plan generation through heuristic search. \textit{Journal of Artificial Intelligence Research, 14}, 253--302. \url{https://doi.org/10.1613/jair.855}
-
-Lipovetzky, N. y Geffner, H. (2017). Best-first width search: Exploration and exploitation in classical planning. En \textit{Proceedings of the Thirty-First AAAI Conference on Artificial Intelligence} (pp. 3590--3596). AAAI Press. \url{https://doi.org/10.1609/aaai.v31i1.11027}
-
-Russell, S. y Norvig, P. (2021). \textit{Artificial intelligence: A modern approach} (4.ª ed.). Pearson.
+Lipovetzky, N. y Geffner, H. (2017). Best-first width search: Exploration and exploitation in classical planning. \textit{Proceedings of the AAAI Conference on Artificial Intelligence, 31}(1), 3590--3596. \url{https://doi.org/10.1609/aaai.v31i1.11027}
 \par
 \endgroup
 
