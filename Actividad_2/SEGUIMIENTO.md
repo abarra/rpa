@@ -18,30 +18,32 @@
 
 ### Estado por apartado
 
-| ID | Tarea | Pts | Reparto | Versión del repositorio | Versión de Ignacio |
-|---|---|---:|---|:-:|:-:|
-| 1.1 | Evidencia de instalación | 1,0 | Alexis | ✅ | – |
-| 1.2 | Encadenamiento hacia delante | 1,0 | Ignacio | ✅ | ⬜ |
-| 1.3 | Encadenamiento hacia atrás | 1,0 | Ignacio | ✅ | ⬜ |
-| 1.4 | Ejecución y análisis del caso base | 1,0 | Ignacio | ✅ | ⬜ |
-| 2.1 | Problema 2.1: código y comentarios | 1,0 | Alexis | ✅ | – |
-| 2.2 | Problema 2.2: código y comentarios | 1,0 | Alexis | ✅ | – |
-| 3.1 | Análisis 2.1 frente al caso base | 1,0 | Alexis | ✅ | – |
-| 3.2 | Análisis 2.2 frente al caso base | 0,5 | Alexis | ✅ | – |
-| 3.3 | Conclusiones con fundamentación teórica (solo rúbrica) | 0,5 | Alexis | ✅ | – |
-| 4.1 | Descripción en la memoria (C4.3) | 0,5 | Ignacio | ✅ | ⬜ |
-| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | Ignacio | ✅ | ⬜ |
-| 4.3 | Caso de prueba (C4.2) | 0,5 | Ignacio | ✅ | ⬜ |
-| 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | Ignacio | ✅ | ⬜ |
-| V | Validación de los PDDL con los planificadores de referencia | (−6) | cada uno los suyos | ✅ | ⬜ |
+El 2026-12-04 se unieron las dos versiones (C1). La columna «En la memoria» indica de qué versión sale cada apartado.
 
-✅ en la versión del repositorio significa redactado; falta reescribirlo con palabras propias (pendiente 4). «–» indica que el apartado no es del reparto de Ignacio.
+| ID | Tarea | Pts | Reparto | Versión de Alexis | Versión de Ignacio | En la memoria |
+|---|---|---:|---|:-:|:-:|---|
+| 1.1 | Evidencia de instalación | 1,0 | Alexis | ✅ | – | Alexis |
+| 1.2 | Encadenamiento hacia delante | 1,0 | Ignacio | ✅ | ✅ | Ignacio (tabla), más la frase de Alexis sobre la primera acción del plan |
+| 1.3 | Encadenamiento hacia atrás | 1,0 | Ignacio | ✅ | ✅ | Ignacio (tabla), más una frase de Alexis sobre el plan |
+| 1.4 | Ejecución y análisis del caso base | 1,0 | Ignacio | ✅ | ✅ | Alexis (solo BFWS y artículo), más la lectura de la traza `[#g / #r]` de Ignacio, apoyada en el artículo |
+| 2.1 | Problema 2.1: código y comentarios | 1,0 | Alexis | ✅ | – | Alexis |
+| 2.2 | Problema 2.2: código y comentarios | 1,0 | Alexis | ✅ | – | Alexis |
+| 3.1 | Análisis 2.1 frente al caso base | 1,0 | Alexis | ✅ | – | Alexis |
+| 3.2 | Análisis 2.2 frente al caso base | 0,5 | Alexis | ✅ | – | Alexis |
+| 3.3 | Conclusiones con fundamentación teórica (solo rúbrica) | 0,5 | Alexis | ✅ | – | Alexis |
+| 4.1 | Descripción en la memoria (C4.3) | 0,5 | Ignacio | ✅ | ✅ | Ignacio |
+| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | Ignacio | ✅ | ✅ | Ignacio (código con `:equality`) |
+| 4.3 | Caso de prueba (C4.2) | 0,5 | Ignacio | ✅ | ✅ | Ignacio |
+| 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | Ignacio | ✅ | ✅ | Ignacio (variantes A–D), solo con las trazas de BFWS |
+| V | Validación de los PDDL con los planificadores de referencia | (−6) | cada uno los suyos | ✅ | ✅ | La Parte 4 de Ignacio está probada con los dos planificadores |
+
+Todo el texto de la memoria sigue siendo un borrador redactado con IA; falta reescribirlo con palabras propias (pendiente 4). La versión de Alexis de la Parte 4 y la memoria anterior al merge están en `Respaldo_version_Alexis/` y en la etiqueta de git `respaldo-version-alexis`. La entrega de Ignacio está en `Parte Ignacio/`.
 
 ### Cierre
 
 | ID | Tarea | Estado |
 |---|---|---|
-| C1 | Comparar las dos versiones y quedarse con la mejor de cada apartado | ⬜ (esperando la versión de Ignacio) |
+| C1 | Comparar las dos versiones y quedarse con la mejor de cada apartado | ✅ (2026-12-04) |
 | C2 | Memoria final: portada, formato, máximo 8 páginas (−3), referencias APA, dificultades y declaración de IA (−10) | 🟡 |
 | C3 | Revisión final de la memoria y los PDDL | ⬜ |
 | C4 | Entrega: los dos suben el mismo trabajo | ⬜ |
@@ -66,12 +68,12 @@ Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex`
   - [x] 3.3 (C3.3): conclusiones fundamentadas solo con el artículo de BFWS: cota de estados de novedad 1 (p. 3593), planes no necesariamente óptimos y Dual-BFWS (pp. 3591 y 3594), y preferencia por #g (p. 3593).
   - [x] 4.4: ya no hace falta; la 4.4 solo usa Dual-BFWS.
   - Copia de la versión anterior: `C:\Users\alexi\AppData\Local\Temp\claude\s\688693045284\scratchpad\Memoria_Actividad2_antes_de_limpiar.tex`, o `git show HEAD:Actividad_2/Development/Memoria_Actividad2/Memoria_Actividad2.tex`.
-- [ ] **6. Recortar a 8 páginas.** Con el resumen de la 1.4 el cuerpo ocupa 10 (de la 2 a la 11, con dificultades; declaración de IA y referencias en la 12); el máximo es 8 sin portada ni apéndices (−0,5 hasta 12). Hacerlo después de reescribir.
+- [ ] **6. Recortar a 8 páginas.** Tras el merge el cuerpo ocupa 10 (de la 2 a la 11, con dificultades; declaración de IA en la 12 y referencias en la 13); el máximo es 8 sin portada ni apéndices (−0,5 hasta 12). Hacerlo después de reescribir.
 - [x] **7. Apellido de Ignacio en la portada** (`\integrantes`, línea 65 del `.tex`).
 - [ ] **8. Recompilar el PDF** después del último cambio y revisarlo entero.
 
 **Antes de entregar**
-- [ ] **9. Comparar con la versión de Ignacio** cuando llegue y quedarse con la mejor de cada apartado (C1).
+- [x] **9. Comparar con la versión de Ignacio** y quedarse con la mejor de cada apartado (C1). Hecho el 2026-12-04: ver la columna «En la memoria» de la tabla de estado.
 - [ ] **10. Revisión final:** nombres exactos de los `.pddl`, sin caracteres fuera de ASCII (comprobado el 2026-12-04, repetir si cambian) y métricas iguales en las tablas y en el texto.
 - [ ] **11. Hoja de control:** localizarla en la plataforma y rellenarla.
 - [ ] **12. Entrega el 2026-12-07:** los dos suben los mismos 4 `.pddl` y el mismo PDF, con los dos nombres en la portada.
@@ -335,8 +337,8 @@ El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respond
 
 Comprobación de caracteres (no debe devolver nada): `LC_ALL=C grep -nP '[^\x00-\x7F]' *.pddl`
 
-- [ ] **C1** Versión de Ignacio recibida y comparada apartado por apartado
-- [ ] **C1** Elegida la mejor versión de cada apartado y de cada `.pddl`
+- [x] **C1** Versión de Ignacio recibida y comparada apartado por apartado
+- [x] **C1** Elegida la mejor versión de cada apartado y de cada `.pddl`
 - [x] **C2** Portada con los dos nombres completos
 - [x] **C2** Calibri o similar, 12 pt e interlineado 1,5
 - [ ] **C2** Máximo 8 páginas sin portada ni apéndices
@@ -372,8 +374,8 @@ Rellenar solo con datos de ejecuciones reales y guardar la traza de cada una.
 |---|---|---|---:|---:|---:|---:|---|
 | Base | dual-bfws-ffparser | | | | | | |
 | Base | lama-first | | | | | | |
-| 4 | dual-bfws-ffparser | 1-BFWS | 13 | 345 | 249 | 0,001143 s | `rovers_parte4_ejecucion_bfws.txt` (con `camera1` completa) |
-| 4 | lama-first | – | – | – | – | – | `rovers_parte4_ejecucion_lama.txt` (traza actualizada; no se usa en la memoria) |
+| 4 | dual-bfws-ffparser | 1-BFWS | 17 | 349 | 255 | 0,001349 s | `rovers_parte4_ejecucion_bfws.txt` (versión de Ignacio; variantes A–D en `Codigo_base/pruebas_parte4/`) |
+| 4 | lama-first | lazy greedy | 16 | 461 | 42 | 0,001604 s | `rovers_parte4_ejecucion_lama.txt` (versión de Ignacio; no se usa en la memoria) |
 
 ---
 
@@ -403,6 +405,7 @@ Cada uno decide lo de su bloque sin esperar al otro y lo anota.
 | 2026-11-29 | Reparto por bloques sin dependencias entre personas | propuesto; falta confirmación de Ignacio |
 | 2026-11-29 | Ejecutar todo con los dos planificadores de referencia | propuesto; falta confirmación de Ignacio |
 | 2026-12-04 | La validación con el segundo planificador de referencia pasa a ser opcional: el enunciado pide ejecutar «el planificador» y la corrección usa BFWS «y/o» `lama-first` | Alexis |
+| 2026-12-04 | Merge: se entrega la Parte 4 de Ignacio (`:equality`, variantes A–D), y todo el análisis de la memoria usa solo Dual-BFWS | Alexis |
 | 2026-12-04 | Se mantiene el reparto, pero Alexis desarrolla todas las partes para aprender; al recibir la versión de Ignacio se comparan y se queda la mejor de cada apartado | Alexis |
 
 ## 7. Dudas para el profesor
@@ -448,6 +451,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de si hace falta ejecutar con dos planificadores; reorganización de los pendientes de este documento |
+| 2026-12-04 | Alexis | Claude Code | Análisis de las dos versiones y merge: código de la Parte 4 de Ignacio en `Codigo_base`, 1.2–1.4 y 4.1–4.4 combinadas en la memoria solo con BFWS, dificultades, declaración de IA y referencias unidas (Dolejsi y la IPC 2006 verificadas en la web); respaldo de la versión de Alexis |
 | 2026-12-04 | Alexis | Claude Code | Actualización de la declaración de uso de IA de la memoria |
 | 2026-12-04 | Alexis | Claude Code | Redacción de la fundamentación de la 3.3 solo con el artículo de BFWS y los datos de las trazas |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de que la 4.4 no pide comparar planificadores; reescritura de la 4.4 solo con la traza actualizada de Dual-BFWS y ajuste de la 4.2 y la 4.3 |
@@ -471,6 +475,7 @@ Base para la declaración de la memoria.
 | 2026-12-04 | Alexis | Parte 4: dominio y problema terminados y ejecutados con BFWS y LAMA (coste 14, mínimo 13); memoria: 4.1, 4.3 y 4.4. Pendientes en la sección 1 |
 | 2026-12-04 | Alexis | Memoria limpiada: solo queda lo que se apoya en el código y en las trazas; huecos marcados con `% PENDIENTE` |
 | 2026-12-04 | Alexis | Sección 1 reorganizada: estado por apartado con columna para la versión de Ignacio, cierre con comparación de versiones y lista única de pendientes; validación con `lama-first` marcada como opcional |
+| 2026-12-04 | Alexis | Merge con la versión de Ignacio; respaldo en `Respaldo_version_Alexis/` y en la etiqueta `respaldo-version-alexis` |
 
 ---
 
