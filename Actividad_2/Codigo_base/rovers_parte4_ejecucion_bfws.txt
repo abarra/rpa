@@ -1,23 +1,5 @@
-PLAN (17 acciones):
-(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b2 b1)
-(tow_lander rover1 rover0 general waypoint2 waypoint3 bat1 b4 b2 b1 bat0 b4 b1 b0)
-(sample_rock rover0 rover0store waypoint3)
-(navigate-bat rover1 waypoint3 waypoint2 bat1 b4 b1 b0)
-(calibrate rover1 camera1 objective0 waypoint2)
-(take_image rover1 waypoint2 objective0 camera1 low_res)
-(communicate_image_data rover1 general objective0 low_res waypoint2 waypoint3)
-(recharge rover0 general waypoint3 bat0 b4 b0)
-(navigate-bat rover0 waypoint3 waypoint1 bat0 b4 b4 b3)
-(communicate_rock_data rover0 general waypoint3 waypoint1 waypoint3)
-(calibrate rover0 camera0 objective1 waypoint1)
-(take_image rover0 waypoint1 objective1 camera0 high_res)
-(communicate_image_data rover0 general objective1 high_res waypoint1 waypoint3)
-(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b3 b2)
-(drop rover0 rover0store)
-(sample_soil rover0 rover0store waypoint2)
-(communicate_soil_data rover0 general waypoint2 waypoint2 waypoint3)
-
-TRAZA:
+Planning service: https://solver.planning.domains:5001/package/dual-bfws-ffparser/solve
+Domain: Rover-battery-tow, Problem: roverprob_parte4
  --- OK.
  Match tree built with 399 nodes.
 
@@ -49,8 +31,32 @@ Starting search with 1-BFWS...
 --[1 / 5]--
 --[0 / 0]--
 --[0 / 6]--
-Total time: 0.001349
+Total time: 0.001198
 Nodes generated during search: 349
 Nodes expanded during search: 255
 Plan found with cost: 17
-Fast-BFS search completed in 0.001349 secs
+Fast-BFS search completed in 0.001198 secs
+
+
+Plan found:
+0.00000: (NAVIGATE-BAT ROVER0 WAYPOINT1 WAYPOINT2 BAT0 B4 B2 B1)
+0.00100: (TOW_LANDER ROVER1 ROVER0 GENERAL WAYPOINT2 WAYPOINT3 BAT1 B4 B2 B1 BAT0 B4 B1 B0)
+0.00200: (SAMPLE_ROCK ROVER0 ROVER0STORE WAYPOINT3)
+0.00300: (NAVIGATE-BAT ROVER1 WAYPOINT3 WAYPOINT2 BAT1 B4 B1 B0)
+0.00400: (CALIBRATE ROVER1 CAMERA1 OBJECTIVE0 WAYPOINT2)
+0.00500: (TAKE_IMAGE ROVER1 WAYPOINT2 OBJECTIVE0 CAMERA1 LOW_RES)
+0.00600: (COMMUNICATE_IMAGE_DATA ROVER1 GENERAL OBJECTIVE0 LOW_RES WAYPOINT2 WAYPOINT3)
+0.00700: (RECHARGE ROVER0 GENERAL WAYPOINT3 BAT0 B4 B0)
+0.00800: (NAVIGATE-BAT ROVER0 WAYPOINT3 WAYPOINT1 BAT0 B4 B4 B3)
+0.00900: (COMMUNICATE_ROCK_DATA ROVER0 GENERAL WAYPOINT3 WAYPOINT1 WAYPOINT3)
+0.01000: (CALIBRATE ROVER0 CAMERA0 OBJECTIVE1 WAYPOINT1)
+0.01100: (TAKE_IMAGE ROVER0 WAYPOINT1 OBJECTIVE1 CAMERA0 HIGH_RES)
+0.01200: (COMMUNICATE_IMAGE_DATA ROVER0 GENERAL OBJECTIVE1 HIGH_RES WAYPOINT1 WAYPOINT3)
+0.01300: (NAVIGATE-BAT ROVER0 WAYPOINT1 WAYPOINT2 BAT0 B4 B3 B2)
+0.01400: (DROP ROVER0 ROVER0STORE)
+0.01500: (SAMPLE_SOIL ROVER0 ROVER0STORE WAYPOINT2)
+0.01600: (COMMUNICATE_SOIL_DATA ROVER0 GENERAL WAYPOINT2 WAYPOINT2 WAYPOINT3)
+Metric: 0.016000000000000007
+Makespan: 0.016000000000000007
+States evaluated: undefined
+Planner found 1 plan(s) in 1.996secs.

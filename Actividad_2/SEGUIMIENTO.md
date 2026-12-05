@@ -374,8 +374,8 @@ Rellenar solo con datos de ejecuciones reales y guardar la traza de cada una.
 |---|---|---|---:|---:|---:|---:|---|
 | Base | dual-bfws-ffparser | | | | | | |
 | Base | lama-first | | | | | | |
-| 4 | dual-bfws-ffparser | 1-BFWS | 17 | 349 | 255 | 0,001349 s | `rovers_parte4_ejecucion_bfws.txt` (versión de Ignacio; variantes A–D en `Codigo_base/pruebas_parte4/`) |
-| 4 | lama-first | lazy greedy | 16 | 461 | 42 | 0,001604 s | `rovers_parte4_ejecucion_lama.txt` (versión de Ignacio; no se usa en la memoria) |
+| 4 | dual-bfws-ffparser | 1-BFWS | 17 | 349 | 255 | 0,001198 s | `rovers_parte4_ejecucion_bfws.txt` (versión de Ignacio, ejecutada de nuevo por Alexis el 2026-12-04 con el mismo resultado; variantes A–D en `Codigo_base/pruebas_parte4/`) |
+| 4 | lama-first | lazy greedy | 16 | 461 | 42 | 0,001615 s | `rovers_parte4_ejecucion_lama.txt` (ejecutada de nuevo el 2026-12-04 con el mismo resultado; no se usa en la memoria, pero confirma que `:equality` funciona con los dos planificadores) |
 
 ---
 
@@ -476,6 +476,7 @@ Base para la declaración de la memoria.
 | 2026-12-04 | Alexis | Memoria limpiada: solo queda lo que se apoya en el código y en las trazas; huecos marcados con `% PENDIENTE` |
 | 2026-12-04 | Alexis | Sección 1 reorganizada: estado por apartado con columna para la versión de Ignacio, cierre con comparación de versiones y lista única de pendientes; validación con `lama-first` marcada como opcional |
 | 2026-12-04 | Alexis | Merge con la versión de Ignacio; respaldo en `Respaldo_version_Alexis/` y en la etiqueta `respaldo-version-alexis` |
+| 2026-12-04 | Alexis | Parte 4 de Ignacio ejecutada de nuevo con BFWS y LAMA desde `Codigo_base`: mismos resultados que sus trazas |
 
 ---
 
