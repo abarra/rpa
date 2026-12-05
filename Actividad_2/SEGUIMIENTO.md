@@ -451,6 +451,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de si hace falta ejecutar con dos planificadores; reorganización de los pendientes de este documento |
+| 2026-12-04 | Alexis | Claude Code | Comparación de la versión de Alexis con la memoria actual: detectado análisis propio perdido en el merge y en los recortes por propuestas erróneas de la IA; restaurado con aprobación de Alexis y compensado sin quitar texto suyo. Corregida además una afirmación de la 3.3 que había perdido la formulación prudente |
 | 2026-12-04 | Alexis | Claude Code | Declaración de uso de IA reducida a un párrafo, como pide el enunciado; sección 4.2 eliminada y fichero de dominio nombrado en la 4.1 con la cita de la IPC 2006 |
 | 2026-12-04 | Alexis | Claude Code | Revisión de repeticiones en el cuerpo y eliminación de las aprobadas por Alexis (cifras repetidas de las tablas, explicaciones duplicadas en 1.2, 1.3, 3.1–3.3 y 4.4, y dos puntos de dificultades unidos); después, frase de `calibrate` en 1.2 y dos frases de relleno en 1.1 y 1.4 |
 | 2026-12-04 | Alexis | Claude Code | Recorte de la memoria a 8 páginas: listas convertidas en párrafos, tabla del caso base integrada en el texto y en la tabla de la Parte 3, 1.1 remitida al apéndice A y frases redundantes eliminadas, sin quitar datos ni citas |
@@ -483,6 +484,7 @@ Base para la declaración de la memoria.
 | 2026-12-04 | Alexis | Memoria recortada a 8 páginas de cuerpo (de 21 a 19 páginas en total) |
 | 2026-12-04 | Alexis | Tabla 3 traspuesta y repeticiones eliminadas: el cuerpo termina hacia la mitad de la página 9, con margen para la reescritura |
 | 2026-12-04 | Alexis | Declaración de IA reducida a un párrafo y sección 4.2 eliminada: el cuerpo, la declaración y las referencias caben en las páginas 2 a 9 |
+| 2026-12-04 | Alexis | Recuperado el análisis propio perdido en el merge y en los recortes (1.2, 1.3, 3.1, 3.2, 3.3, suposiciones de la 4.1, dificultades); compensado con recortes de texto de Ignacio y del resumen del artículo y con un formato más compacto de listas y tablas. Todo cabe en las páginas 2 a 9; la memoria tiene 16 páginas |
 
 ---
 
