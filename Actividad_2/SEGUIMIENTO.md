@@ -412,7 +412,7 @@ Cada uno decide lo de su bloque sin esperar al otro y lo anota.
 
 - [ ] ¿A qué hora y en qué zona horaria cierra la entrega?
 - [ ] ¿C3.2 vale 0,5 o 1 punto? (la rúbrica dice 1 entre paréntesis)
-- [ ] ¿Las referencias cuentan dentro de las 8 páginas?
+- [x] ¿Las referencias cuentan dentro de las 8 páginas? Según el grupo, no; la declaración de IA sí. Además, desde el 2026-12-04 el cuerpo, la declaración y las referencias caben en las páginas 2 a 9, así que no afecta.
 - [x] ¿Entrega una sola persona o las dos? Las dos, el mismo trabajo y con todos los nombres en la portada (semana 9, min 35–36)
 - [ ] ¿Se entrega en un ZIP o en ficheros sueltos?
 - [ ] ¿Dónde está la hoja de control?
