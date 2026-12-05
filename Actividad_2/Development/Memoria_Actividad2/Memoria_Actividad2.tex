@@ -144,7 +144,7 @@ Al elegir una, sus precondiciones que ya se cumplen quedan cerradas y las demás
 \par}
 
 \subsection{Ejecución y análisis del caso base}
-El caso base se ejecutó con Dual-BFWS (\texttt{dual-bfws-ffparser}) en el servicio remoto, sin modificar ningún parámetro. Según la traza (Apéndice~\ref{app:salida}), el problema instanciado tiene 82 acciones, 40 \textit{fluents} y 3 metas; la búsqueda ejecutada fue 1-BFWS, que generó 166 nodos, expandió 113 y encontró un plan de coste 12 en 0,00046~s (1,966~s con la comunicación remota). La primera columna de la tabla~\ref{tab:comparacion} recoge estos datos.
+El caso base se ejecutó con Dual-BFWS (\texttt{dual-bfws-ffparser}) en el servicio remoto, sin modificar ningún parámetro. Según la traza (Apéndice~\ref{app:salida}), el problema instanciado tiene 82 acciones, 40 \textit{fluents} y 3 metas; la búsqueda ejecutada fue 1-BFWS, que generó 166 nodos, expandió 113 y encontró un plan de coste 12 en 0,00046~s (1,966~s con la comunicación remota). La primera fila de la tabla~\ref{tab:comparacion} recoge estos datos.
 
 El plan consigue primero la imagen de \texttt{objective1} sin mover el \textit{rover}: calibra, fotografía y transmite desde \texttt{waypoint1}. Después va a \texttt{waypoint2}, donde recarga junto al \textit{lander} y toma el suelo; vuelve a \texttt{waypoint1}, desde donde lo transmite, y en \texttt{waypoint3} vacía el almacén (\texttt{drop}), toma la roca y la transmite. El orden lo impone la batería: \texttt{b2} solo da para dos desplazamientos, hacen falta tres porque no hay conexión entre \texttt{waypoint2} y \texttt{waypoint3}, y visitar antes \texttt{waypoint2} permite recargar. Las 12 acciones son siete de obtención y transmisión de datos, tres desplazamientos, una recarga y un \texttt{drop}, necesario porque el \textit{rover} tiene un único almacén.
 
@@ -179,17 +179,13 @@ Los problemas 2.1 y 2.2 se ejecutaron con el mismo planificador y configuración
 \begin{table}[H]
 \centering
 \small
-\begin{tabular}{@{}lrrr@{}}
+\begin{tabular}{@{}lrrrrrrr@{}}
 \toprule
- & Caso base & Caso 2.1 & Caso 2.2 \\
+Caso & Acciones inst. & \textit{Fluents} & Metas & Generados & Expandidos & Tiempo (s) & Coste \\
 \midrule
-Acciones instanciadas & 82 & 123 & 152 \\
-\textit{Fluents} & 40 & 47 & 59 \\
-Metas & 3 & 6 & 12 \\
-Nodos generados & 166 & 428 & 772 \\
-Nodos expandidos & 113 & 248 & 399 \\
-Tiempo de búsqueda (s) & 0,00046 & 0,00153 & 0,00335 \\
-Coste del plan & 12 & 22 & 45 \\
+Base & 82 & 40 & 3 & 166 & 113 & 0,00046 & 12 \\
+2.1 & 123 & 47 & 6 & 428 & 248 & 0,00153 & 22 \\
+2.2 & 152 & 59 & 12 & 772 & 399 & 0,00335 & 45 \\
 \bottomrule
 \end{tabular}
 \caption{Comparación de las ejecuciones de Dual-BFWS (1-BFWS en los tres casos).}
