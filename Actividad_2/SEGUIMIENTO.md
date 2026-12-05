@@ -68,7 +68,7 @@ Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex`
   - [x] 3.3 (C3.3): conclusiones fundamentadas solo con el artículo de BFWS: cota de estados de novedad 1 (p. 3593), planes no necesariamente óptimos y Dual-BFWS (pp. 3591 y 3594), y preferencia por #g (p. 3593).
   - [x] 4.4: ya no hace falta; la 4.4 solo usa Dual-BFWS.
   - Copia de la versión anterior: `C:\Users\alexi\AppData\Local\Temp\claude\s\688693045284\scratchpad\Memoria_Actividad2_antes_de_limpiar.tex`, o `git show HEAD:Actividad_2/Development/Memoria_Actividad2/Memoria_Actividad2.tex`.
-- [ ] **6. Recortar a 8 páginas.** Tras el merge el cuerpo ocupa 10 (de la 2 a la 11, con dificultades; declaración de IA en la 12 y referencias en la 13); el máximo es 8 sin portada ni apéndices (−0,5 hasta 12). Hacerlo después de reescribir.
+- [x] **6. Recortar a 8 páginas.** Hecho el 2026-12-04: las Partes 1–4 y las dificultades ocupan de la página 2 a la 9. La declaración de IA empieza en la 9 y las referencias están en la 10. Si estas dos cuentan para el límite, se pasaría a unas 9,5 páginas (ver dudas, sección 7). Si la reescritura con palabras propias alarga el texto, hay que volver a comprobarlo.
 - [x] **7. Apellido de Ignacio en la portada** (`\integrantes`, línea 65 del `.tex`).
 - [ ] **8. Recompilar el PDF** después del último cambio y revisarlo entero.
 
@@ -341,7 +341,7 @@ Comprobación de caracteres (no debe devolver nada): `LC_ALL=C grep -nP '[^\x00-
 - [x] **C1** Elegida la mejor versión de cada apartado y de cada `.pddl`
 - [x] **C2** Portada con los dos nombres completos
 - [x] **C2** Calibri o similar, 12 pt e interlineado 1,5
-- [ ] **C2** Máximo 8 páginas sin portada ni apéndices
+- [x] **C2** Máximo 8 páginas sin portada ni apéndices
 - [x] **C2** Apéndice con al menos una captura de la salida del planificador
 - [ ] **C2** Dificultades encontradas (borrador redactado; falta reescribirlo)
 - [x] **C2** Referencias APA: planificadores, dominio IPC 2006, PDDL 1.2 y herramientas
@@ -451,6 +451,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de si hace falta ejecutar con dos planificadores; reorganización de los pendientes de este documento |
+| 2026-12-04 | Alexis | Claude Code | Recorte de la memoria a 8 páginas: listas convertidas en párrafos, tabla del caso base integrada en el texto y en la tabla de la Parte 3, 1.1 remitida al apéndice A y frases redundantes eliminadas, sin quitar datos ni citas |
 | 2026-12-04 | Alexis | Claude Code | Análisis de las dos versiones y merge: código de la Parte 4 de Ignacio en `Codigo_base`, 1.2–1.4 y 4.1–4.4 combinadas en la memoria solo con BFWS, dificultades, declaración de IA y referencias unidas (Dolejsi y la IPC 2006 verificadas en la web); respaldo de la versión de Alexis |
 | 2026-12-04 | Alexis | Claude Code | Actualización de la declaración de uso de IA de la memoria |
 | 2026-12-04 | Alexis | Claude Code | Redacción de la fundamentación de la 3.3 solo con el artículo de BFWS y los datos de las trazas |
@@ -477,6 +478,7 @@ Base para la declaración de la memoria.
 | 2026-12-04 | Alexis | Sección 1 reorganizada: estado por apartado con columna para la versión de Ignacio, cierre con comparación de versiones y lista única de pendientes; validación con `lama-first` marcada como opcional |
 | 2026-12-04 | Alexis | Merge con la versión de Ignacio; respaldo en `Respaldo_version_Alexis/` y en la etiqueta `respaldo-version-alexis` |
 | 2026-12-04 | Alexis | Parte 4 de Ignacio ejecutada de nuevo con BFWS y LAMA desde `Codigo_base`: mismos resultados que sus trazas |
+| 2026-12-04 | Alexis | Memoria recortada a 8 páginas de cuerpo (de 21 a 19 páginas en total) |
 
 ---
 
