@@ -92,6 +92,9 @@
 	(can_traverse rover1 waypoint1 waypoint2)
 	(can_traverse rover1 waypoint2 waypoint1)
 	(on_board camera1 rover1)
+	(calibration_target camera1 objective1)
+	(supports camera1 colour)
+	(supports camera1 high_res)
 
 	; Parte 4: conexion entre waypoint2 y waypoint3 para ambos rovers, necesaria para remolcar el lander
 	(can_traverse rover0 waypoint2 waypoint3)
