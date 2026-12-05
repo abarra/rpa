@@ -1,55 +1,56 @@
-Planning service: https://solver.planning.domains:5001/package/dual-bfws-ffparser/solve
-Domain: Rover-battery-parte4, Problem: roverprob25262-part4
+PLAN (17 acciones):
+(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b2 b1)
+(tow_lander rover1 rover0 general waypoint2 waypoint3 bat1 b4 b2 b1 bat0 b4 b1 b0)
+(sample_rock rover0 rover0store waypoint3)
+(navigate-bat rover1 waypoint3 waypoint2 bat1 b4 b1 b0)
+(calibrate rover1 camera1 objective0 waypoint2)
+(take_image rover1 waypoint2 objective0 camera1 low_res)
+(communicate_image_data rover1 general objective0 low_res waypoint2 waypoint3)
+(recharge rover0 general waypoint3 bat0 b4 b0)
+(navigate-bat rover0 waypoint3 waypoint1 bat0 b4 b4 b3)
+(communicate_rock_data rover0 general waypoint3 waypoint1 waypoint3)
+(calibrate rover0 camera0 objective1 waypoint1)
+(take_image rover0 waypoint1 objective1 camera0 high_res)
+(communicate_image_data rover0 general objective1 high_res waypoint1 waypoint3)
+(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b3 b2)
+(drop rover0 rover0store)
+(sample_soil rover0 rover0store waypoint2)
+(communicate_soil_data rover0 general waypoint2 waypoint2 waypoint3)
+
+TRAZA:
  --- OK.
- Match tree built with 308 nodes.
+ Match tree built with 399 nodes.
 
 PDDL problem description loaded: 
-	Domain: ROVER-BATTERY-PARTE4
-	Problem: ROVERPROB25262-PART4
-	#Actions: 308
-	#Fluents: 67
-Goals found: 3
-Goals_Edges found: 3
+	Domain: ROVER-BATTERY-TOW
+	Problem: ROVERPROB_PARTE4
+	#Actions: 399
+	#Fluents: 59
+Goals found: 4
+Goals_Edges found: 4
 Starting search with 1-BFWS...
+--[4 / 0]--
+--[4 / 2]--
+--[4 / 3]--
+--[4 / 6]--
+--[4 / 7]--
+--[4 / 8]--
+--[4 / 9]--
+--[4 / 10]--
+--[4 / 11]--
+--[4 / 12]--
 --[3 / 0]--
---[3 / 2]--
---[3 / 3]--
---[3 / 4]--
---[3 / 5]--
---[3 / 6]--
---[3 / 7]--
---[3 / 8]--
---[3 / 9]--
---[3 / 10]--
 --[3 / 11]--
 --[2 / 0]--
---[2 / 10]--
+--[2 / 4]--
 --[1 / 0]--
 --[1 / 3]--
+--[1 / 4]--
+--[1 / 5]--
 --[0 / 0]--
---[0 / 4]--
-Total time: 0.001143
-Nodes generated during search: 345
-Nodes expanded during search: 249
-Plan found with cost: 13
-Fast-BFS search completed in 0.001143 secs
-
-
-Plan found:
-0.00000: (NAVIGATE-BAT ROVER0 WAYPOINT1 WAYPOINT2 BAT0 B4 B2 B1)
-0.00100: (NAVIGATE-BAT ROVER1 WAYPOINT1 WAYPOINT2 BAT1 B4 B2 B1)
-0.00200: (TOW_LANDER GENERAL WAYPOINT2 WAYPOINT3 ROVER1 ROVER0 BAT1 B4 B1 B0 BAT0 B4 B1 B0)
-0.00300: (RECHARGE ROVER1 GENERAL WAYPOINT3 BAT1 B4 B0)
-0.00400: (SAMPLE_ROCK ROVER1 ROVER1STORE WAYPOINT3)
-0.00500: (NAVIGATE-BAT ROVER1 WAYPOINT3 WAYPOINT2 BAT1 B4 B4 B3)
-0.00600: (COMMUNICATE_ROCK_DATA ROVER1 GENERAL WAYPOINT3 WAYPOINT2 WAYPOINT3)
-0.00700: (CALIBRATE ROVER1 CAMERA1 OBJECTIVE1 WAYPOINT2)
-0.00800: (TAKE_IMAGE ROVER1 WAYPOINT2 OBJECTIVE1 CAMERA1 HIGH_RES)
-0.00900: (COMMUNICATE_IMAGE_DATA ROVER1 GENERAL OBJECTIVE1 HIGH_RES WAYPOINT2 WAYPOINT3)
-0.01000: (DROP ROVER1 ROVER1STORE)
-0.01100: (SAMPLE_SOIL ROVER1 ROVER1STORE WAYPOINT2)
-0.01200: (COMMUNICATE_SOIL_DATA ROVER1 GENERAL WAYPOINT2 WAYPOINT2 WAYPOINT3)
-Metric: 0.012000000000000004
-Makespan: 0.012000000000000004
-States evaluated: undefined
-Planner found 1 plan(s) in 2.071secs.
+--[0 / 6]--
+Total time: 0.001349
+Nodes generated during search: 349
+Nodes expanded during search: 255
+Plan found with cost: 17
+Fast-BFS search completed in 0.001349 secs

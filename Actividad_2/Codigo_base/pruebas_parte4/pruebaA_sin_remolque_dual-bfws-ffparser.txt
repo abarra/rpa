@@ -1,0 +1,7 @@
+PLAN (0 acciones):
+
+
+TRAZA:
+
+ff: goal can be simplified to FALSE. No plan will solve it
+

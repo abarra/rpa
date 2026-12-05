@@ -1,0 +1,55 @@
+PLAN (17 acciones):
+(navigate-bat rover0 waypoint1 waypoint3 bat0 b4 b2 b1)
+(sample_rock rover0 rover0store waypoint3)
+(communicate_rock_data rover0 general waypoint3 waypoint3 waypoint2)
+(calibrate rover1 camera1 objective0 waypoint2)
+(drop rover0 rover0store)
+(navigate-bat rover1 waypoint2 waypoint1 bat1 b4 b2 b1)
+(navigate-bat rover0 waypoint3 waypoint2 bat0 b4 b1 b0)
+(take_image rover1 waypoint1 objective0 camera1 low_res)
+(communicate_image_data rover1 general objective0 low_res waypoint1 waypoint2)
+(sample_soil rover0 rover0store waypoint2)
+(recharge rover0 general waypoint2 bat0 b4 b0)
+(navigate-bat rover0 waypoint2 waypoint3 bat0 b4 b4 b3)
+(communicate_soil_data rover0 general waypoint2 waypoint3 waypoint2)
+(navigate-bat rover0 waypoint3 waypoint0 bat0 b4 b3 b2)
+(calibrate rover0 camera0 objective1 waypoint0)
+(take_image rover0 waypoint0 objective1 camera0 high_res)
+(communicate_image_data rover0 general objective1 high_res waypoint0 waypoint2)
+
+TRAZA:
+ --- OK.
+ Match tree built with 143 nodes.
+
+PDDL problem description loaded: 
+	Domain: ROVER-BATTERY
+	Problem: ROVERPROB_PRUEBAC
+	#Actions: 143
+	#Fluents: 55
+Goals found: 4
+Goals_Edges found: 4
+Starting search with 1-BFWS...
+--[4 / 0]--
+--[4 / 2]--
+--[4 / 3]--
+--[4 / 4]--
+--[4 / 5]--
+--[4 / 6]--
+--[3 / 0]--
+--[3 / 5]--
+--[3 / 6]--
+--[2 / 0]--
+--[2 / 5]--
+--[2 / 6]--
+--[2 / 7]--
+--[2 / 8]--
+--[2 / 9]--
+--[1 / 0]--
+--[1 / 5]--
+--[0 / 0]--
+--[0 / 5]--
+Total time: 0.001129
+Nodes generated during search: 392
+Nodes expanded during search: 228
+Plan found with cost: 17
+Fast-BFS search completed in 0.001129 secs
