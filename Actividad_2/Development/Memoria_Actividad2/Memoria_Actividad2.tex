@@ -222,7 +222,7 @@ Interpretadas con el funcionamiento de Dual-BFWS del apartado 1.4 (Lipovetzky y 
 
 \subsection{Descripción de la solución}
 {\sloppy % nombres de predicados largos sin desbordar el margen
-Se hicieron tres cambios genéricos, que no nombran ningún \textit{rover}, \textit{lander} ni \textit{waypoint} concreto:
+Los cambios están en el fichero \texttt{rovers\_parte4\_dominio.pddl}, que parte del dominio base de la actividad (Gerevini et al., 2006). Son tres cambios genéricos, que no nombran ningún \textit{rover}, \textit{lander} ni \textit{waypoint} concreto:
 
 \begin{itemize}
     \item \textbf{Lugares adecuados.} Nuevo predicado estático \texttt{suitable\_for\_lander ?w}, que marca los \textit{waypoints} aptos para usar un \textit{lander} (radiación solar y enlace con la Tierra) y se declara en el problema.
@@ -231,11 +231,6 @@ Se hicieron tres cambios genéricos, que no nombran ningún \textit{rover}, \tex
 \end{itemize}
 
 Para que los dos \textit{rovers} sean distintos se añadió el requisito \texttt{:equality} y la precondición \texttt{(not (= ?r1 ?r2))}; sin ella, un \textit{rover} podría remolcar el \textit{lander} solo. Se descartó un predicado \texttt{different ?r1 ?r2}, que obligaría a declarar cada pareja de \textit{rovers} en el problema.
-\par}
-
-\subsection{Nuevo fichero de dominio}
-{\sloppy % nombres de predicados largos sin desbordar el margen
-El dominio \texttt{Rover-battery-tow}, en \texttt{rovers\_parte4\_dominio.pddl}, parte del dominio base de la actividad, una versión con batería del dominio Rovers de la competición internacional de planificación (Gerevini et al., 2006), y solo añade el requisito \texttt{:equality}. Cada cambio lleva un comentario \texttt{PARTE 4} que explica su propósito, el fichero solo contiene caracteres ASCII y Dual-BFWS lo cargó sin errores y resolvió el caso de prueba.
 \par}
 
 \subsection{Caso de prueba}
@@ -279,6 +274,7 @@ Como mejoras, \texttt{tow\_lander} tiene 13 parámetros y cada pareja de \textit
 {\sloppy % nombres de predicados largos sin desbordar el margen
 \begin{itemize}
     \item \textbf{Entorno.} Configurar la extensión llevó más de lo esperado, y el servicio de \textit{planning.domains} no siempre respondía, lo que obligó a repetir ejecuciones.
+    \item \textbf{Tamaño del problema.} El dominio y el problema tienen muchos más predicados y acciones que los ejemplos vistos en clase, lo que hace complejo trazarlos a mano.
     \item \textbf{Errores de modelado silenciosos.} En la Parte 2, una conexión en un solo sentido o una meta imposible no dan error de sintaxis: el planificador solo no encuentra plan, y hubo que revisar hecho por hecho el estado inicial.
     \item \textbf{Un caso de prueba útil.} Con todos los \textit{waypoints} adecuados la restricción no se notaba; hubo que diseñar un caso en el que el remolque fuera imprescindible, sabiendo que no se puede comunicar desde el \textit{waypoint} del \textit{lander}. Las variantes A y B confirmaron que sin remolque o con un solo \textit{rover} no hay solución.
     \item \textbf{Sintaxis y traza.} Poner la acción \texttt{tow\_lander} como meta, un guion pegado a un nombre (\texttt{camera1-}) o una tilde en un comentario dan errores poco claros, y la traza de Dual-BFWS solo muestra pares de números, que hubo que interpretar con el artículo del planificador.
@@ -286,17 +282,7 @@ Como mejoras, \texttt{tow\_lander} tiene 13 parámetros y cada pareja de \textit
 \par}
 
 \section*{Declaración de uso de IA}
-Durante la actividad se utilizó Claude Code, con el modelo Claude Opus 5.5 (Anthropic, 2026), un asistente de IA generativa integrado en Visual Studio Code. Cada integrante preparó su propia versión del trabajo con su ayuda, y esta memoria combina las dos. Se usó para las siguientes tareas:
-
-\begin{itemize}
-    \item \textbf{Organización.} Análisis del enunciado y de la rúbrica, reparto de tareas, guía de las clases grabadas elaborada a partir de sus transcripciones, esqueleto de la memoria en \LaTeX{} y mantenimiento del documento de seguimiento del trabajo.
-    \item \textbf{Código PDDL de la Parte 2.} Los problemas 2.1 y 2.2 los implementó el grupo. La IA los revisó, señaló los errores (conexiones en un solo sentido, metas incompletas o imposibles, cámara y batería compartidas entre \textit{rovers}) y comprobó con una búsqueda propia que tuvieran solución; las correcciones las hizo el grupo. En el problema 2.2 la IA reescribió los comentarios y uniformó el formato, sin cambiar el código.
-    \item \textbf{Código PDDL de la Parte 4.} Se entrega la versión de Ignacio, en la que la IA diseñó y escribió el dominio, el caso de prueba y sus cuatro variantes, propuso decisiones de diseño (usar \texttt{:equality} o un caso con un único lugar adecuado) y ejecutó los planificadores en el servicio remoto para verificar los resultados. En la versión de Alexis, que no se entrega, el grupo implementó el dominio y el problema y la IA los revisó.
-    \item \textbf{Memoria.} Recorte de las capturas y redacción del apéndice de instalación; borradores de los apartados 1.2 a 1.4, 2.1, 2.2, 3.1 a 3.3, 4.1 a 4.4 y dificultades encontradas, a partir de los datos, trazas e indicaciones del grupo; obtención del texto del artículo de Lipovetzky y Geffner (2017), a partir del cual redactó el resumen del planificador del apartado 1.4, la lectura de la traza y la fundamentación de las conclusiones del 3.3; búsqueda y comprobación de las referencias; unión de las dos versiones del trabajo en esta memoria, y corrección ortográfica y de formato.
-    \item \textbf{Contenido descartado.} La IA también explicó conceptos al grupo (encadenamiento hacia delante y hacia atrás, funcionamiento de BFWS) y calculó los costes mínimos de los planes. El grupo decidió eliminar de la memoria todo lo que procedía de esas explicaciones o cálculos, de modo que cada afirmación se apoya en el código PDDL, en las trazas de ejecución o en las fuentes citadas.
-\end{itemize}
-
-El grupo ejecutó el planificador en todos los casos, revisó cada texto y pidió los cambios necesarios, eliminando o reformulando las partes que no consideraba correctas o adecuadas. El uso de la IA facilitó la configuración y la ejecución, pero siempre fue necesario verificar los datos y los documentos que generaba.
+Durante la actividad se utilizó Claude Code con el modelo Claude Opus 5.5 (Anthropic, 2026), integrado en Visual Studio Code. Cada integrante preparó su versión del trabajo con su ayuda, y esta memoria combina las dos. La IA se usó para organizar el trabajo a partir del enunciado, la rúbrica y las clases grabadas; revisar los problemas 2.1 y 2.2, que el grupo implementó y corrigió, y comprobar que tenían solución; diseñar y escribir el dominio, el caso de prueba y las variantes de la Parte 4 (versión de Ignacio) y ejecutarlos en el servicio remoto; redactar los borradores de la memoria a partir de los datos y las trazas del grupo y del artículo de Lipovetzky y Geffner (2017); buscar y comprobar las referencias; unir las dos versiones, y corregir la ortografía y el formato. Se eliminó de la memoria todo lo que no se apoyaba en el código, en las trazas o en las fuentes citadas, como las explicaciones teóricas y los costes mínimos que había calculado la IA. El grupo ejecutó el planificador en todos los casos y revisó cada texto, eliminando o reformulando lo que no consideraba correcto.
 
 % Normas APA: orden alfabético y sangría francesa.
 \section*{Referencias}
