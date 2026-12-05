@@ -52,7 +52,7 @@ Los números entre paréntesis son la penalización máxima, no puntos que se ga
 
 ### Pendientes (actualizado el 2026-12-04)
 
-Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex` (XeLaTeX con `latexmk -xelatex`). Para continuar en otra máquina, ejecutar `git pull` en `main`.
+Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2_rpa.tex` (XeLaTeX con `latexmk -xelatex`), que genera `Memoria_Actividad2_rpa.pdf`. Para continuar en otra máquina, ejecutar `git pull` en `main`.
 
 **Código PDDL**
 - [x] **1. Volver a ejecutar la Parte 4.** `camera1` completa y trazas actualizadas el 2026-12-04. La 4.4 usa solo Dual-BFWS, porque el enunciado pide ejecutar «el planificador» y no comparar planificadores: coste 13, 345 nodos generados y 249 expandidos. Comparada con el caso base. La 4.2 y la 4.3 se ajustaron a la traza nueva.
