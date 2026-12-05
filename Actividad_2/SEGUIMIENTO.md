@@ -451,6 +451,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de si hace falta ejecutar con dos planificadores; reorganización de los pendientes de este documento |
+| 2026-12-04 | Alexis | Claude Code | Revisión de repeticiones en el cuerpo y eliminación de las aprobadas por Alexis (cifras repetidas de las tablas, explicaciones duplicadas en 1.2, 1.3, 3.1–3.3 y 4.4, y dos puntos de dificultades unidos) |
 | 2026-12-04 | Alexis | Claude Code | Recorte de la memoria a 8 páginas: listas convertidas en párrafos, tabla del caso base integrada en el texto y en la tabla de la Parte 3, 1.1 remitida al apéndice A y frases redundantes eliminadas, sin quitar datos ni citas |
 | 2026-12-04 | Alexis | Claude Code | Análisis de las dos versiones y merge: código de la Parte 4 de Ignacio en `Codigo_base`, 1.2–1.4 y 4.1–4.4 combinadas en la memoria solo con BFWS, dificultades, declaración de IA y referencias unidas (Dolejsi y la IPC 2006 verificadas en la web); respaldo de la versión de Alexis |
 | 2026-12-04 | Alexis | Claude Code | Actualización de la declaración de uso de IA de la memoria |
@@ -479,6 +480,7 @@ Base para la declaración de la memoria.
 | 2026-12-04 | Alexis | Merge con la versión de Ignacio; respaldo en `Respaldo_version_Alexis/` y en la etiqueta `respaldo-version-alexis` |
 | 2026-12-04 | Alexis | Parte 4 de Ignacio ejecutada de nuevo con BFWS y LAMA desde `Codigo_base`: mismos resultados que sus trazas |
 | 2026-12-04 | Alexis | Memoria recortada a 8 páginas de cuerpo (de 21 a 19 páginas en total) |
+| 2026-12-04 | Alexis | Tabla 3 traspuesta y repeticiones eliminadas: el cuerpo termina hacia la mitad de la página 9, con margen para la reescritura |
 
 ---
 
