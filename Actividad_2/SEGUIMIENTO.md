@@ -59,7 +59,7 @@ Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex`
 
 **Memoria**
 - [ ] **4. Reescribir con palabras propias** las secciones redactadas por la IA: 1.2–1.4, 2.1, 2.2, 3.1–3.3, 4.1–4.4 y dificultades encontradas.
-- [ ] **5. Ajustar la declaración de uso de IA** a lo que quede tras la reescritura. Ahora menciona la explicación de conceptos, la búsqueda de referencias y el cálculo de costes mínimos, que ya no están en la memoria.
+- [ ] **5. Ajustar la declaración de uso de IA.** Actualizada el 2026-12-04 con el estado actual: artículo de BFWS para la 1.4 y la 3.3, búsquedas propias de la IA usadas solo para detectar errores, y un punto «Contenido descartado» con las explicaciones y los costes mínimos eliminados. Falta volver a ajustarla cuando se reescriban las secciones con palabras propias (pendiente 4), para indicar qué partes reescribió el grupo.
 - [x] **4b. Rellenar los huecos que dejó la limpieza del 2026-12-04.** Se quitó de la memoria todo lo que venía del conocimiento de la IA o de cálculos propios de la IA: teoría de BFWS, FF y LAMA, citas, costes mínimos y la comprobación sin `different`. Ya no queda ningún `% PENDIENTE` en el `.tex`. Los que exigían el enunciado o la rúbrica:
   - [x] 1.4: resumen de Dual-BFWS sacado del artículo (Lipovetzky y Geffner, 2017, pp. 3590–3596; leído el texto completo del PDF de AAAI) y referencia APA añadida. Páginas: *satisficing* en la 3591, *Definition 1* en la 3592, f5 y #g en la 3593, Dual-BFWS en la 3594.
   - [x] 3.1 y 3.2: no hace falta explicar a fondo el porqué; la 1.4 ya dice, citando el artículo, que el planificador busca planes no necesariamente óptimos.
@@ -448,6 +448,7 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de si hace falta ejecutar con dos planificadores; reorganización de los pendientes de este documento |
+| 2026-12-04 | Alexis | Claude Code | Actualización de la declaración de uso de IA de la memoria |
 | 2026-12-04 | Alexis | Claude Code | Redacción de la fundamentación de la 3.3 solo con el artículo de BFWS y los datos de las trazas |
 | 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de que la 4.4 no pide comparar planificadores; reescritura de la 4.4 solo con la traza actualizada de Dual-BFWS y ajuste de la 4.2 y la 4.3 |
 | 2026-12-04 | Alexis | Claude Code | Descarga y lectura del artículo de BFWS (Lipovetzky y Geffner, 2017); resumen de Dual-BFWS para la 1.4 hecho solo con el contenido del artículo; referencia APA |
