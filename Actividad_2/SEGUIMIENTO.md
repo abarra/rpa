@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Asignatura** | Razonamiento y Planificación Automática (UNIR) |
-| **Integrantes** | Alexis Barra · Ignacio _(apellido por confirmar)_ |
+| **Integrantes** | Alexis Barra · Ignacio Azofeifa |
 | **Fecha de entrega** | **2026-12-07** (lunes), según el profesor en clase; hora por confirmar en la plataforma |
 | **Fuentes** | `muinar04_act2.docx` · `Rúbrica_MIA_RYPA_act2.xlsx` · `Actividad2_Grupal_Código_para_estudiantes/` · grabaciones de clase (sección 11) |
 | **Última actualización** | 2026-12-04 |
@@ -14,61 +14,69 @@
 
 ## 1. Resumen de estado
 
-### Alexis (5,0 pts)
+**Cómo se trabaja.** Se mantiene el reparto de la sección 3, pero Alexis desarrolla el proyecto completo para aprender, así que este repositorio contiene una versión de todas las partes. Cuando Ignacio envíe la suya, se compararán apartado por apartado y se quedará la mejor versión de cada uno (ver C1).
 
-| ID | Tarea | Pts | Depende de (solo tareas propias) | Estado |
-|---|---|---:|---|---|
-| A0 | Entorno propio y ejecución propia del caso base | – | – | ✅ |
-| 1.1 | Evidencia de instalación | 1,0 | A0 | ✅ |
-| 2.1 | Problema 2.1: código y comentarios | 1,0 | – | ✅ |
-| 2.2 | Problema 2.2: código y comentarios | 1,0 | – | ✅ |
-| 3.1 | Análisis 2.1 frente al caso base | 1,0 | A0, 2.1 | ✅ |
-| 3.2 | Análisis 2.2 frente al caso base | 0,5 | A0, 2.2 | ✅ |
-| 3.3 | Conclusiones con fundamentación teórica (solo rúbrica) | 0,5 | 3.1, 3.2 | ✅ |
-| AV | Validar sus PDDL con los 2 planificadores | (−2) | 2.1, 2.2 | 🟡 |
+### Estado por apartado
 
-### Ignacio (5,0 pts)
+| ID | Tarea | Pts | Reparto | Versión del repositorio | Versión de Ignacio |
+|---|---|---:|---|:-:|:-:|
+| 1.1 | Evidencia de instalación | 1,0 | Alexis | ✅ | – |
+| 1.2 | Encadenamiento hacia delante | 1,0 | Ignacio | ✅ | ⬜ |
+| 1.3 | Encadenamiento hacia atrás | 1,0 | Ignacio | ✅ | ⬜ |
+| 1.4 | Ejecución y análisis del caso base | 1,0 | Ignacio | ✅ | ⬜ |
+| 2.1 | Problema 2.1: código y comentarios | 1,0 | Alexis | ✅ | – |
+| 2.2 | Problema 2.2: código y comentarios | 1,0 | Alexis | ✅ | – |
+| 3.1 | Análisis 2.1 frente al caso base | 1,0 | Alexis | ✅ | – |
+| 3.2 | Análisis 2.2 frente al caso base | 0,5 | Alexis | ✅ | – |
+| 3.3 | Conclusiones con fundamentación teórica (solo rúbrica) | 0,5 | Alexis | ✅ | – |
+| 4.1 | Descripción en la memoria (C4.3) | 0,5 | Ignacio | ✅ | ⬜ |
+| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | Ignacio | ✅ | ⬜ |
+| 4.3 | Caso de prueba (C4.2) | 0,5 | Ignacio | ✅ | ⬜ |
+| 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | Ignacio | ✅ | ⬜ |
+| V | Validación de los PDDL con los planificadores de referencia | (−6) | cada uno los suyos | ✅ | ⬜ |
 
-| ID | Tarea | Pts | Depende de (solo tareas propias) | Estado |
-|---|---|---:|---|---|
-| I0 | Entorno propio y ejecución propia del caso base | – | – | ⬜ |
-| 1.2 | Encadenamiento hacia delante | 1,0 | – | ✅ |
-| 1.3 | Encadenamiento hacia atrás | 1,0 | – | ✅ |
-| 1.4 | Ejecución y análisis del caso base | 1,0 | I0 | ✅ |
-| 4.2 | Nuevo dominio comentado (C4.1) | 0,5 | – | ✅ |
-| 4.1 | Descripción en la memoria (C4.3) | 0,5 | 4.2 | ✅ |
-| 4.3 | Caso de prueba (C4.2) | 0,5 | 4.2 | 🟡 |
-| 4.4 | Ejecución y análisis del nuevo dominio (C4.4) | 0,5 | I0, 4.2, 4.3 | ✅ |
-| IV | Validar sus PDDL con los 2 planificadores | (−4) | 4.2, 4.3 | ✅ |
+✅ en la versión del repositorio significa redactado; falta reescribirlo con palabras propias (pendiente 4). «–» indica que el apartado no es del reparto de Ignacio.
 
-### Cierre conjunto (cuando ambos terminan)
+### Cierre
 
-| ID | Tarea | Responsable | Estado |
-|---|---|---|---|
-| C1 | Unir las secciones, portada y control de páginas (−3) | Alexis | 🟡 |
-| C2 | Unir referencias APA y dificultades; declaración de IA (−10) | Ignacio | 🟡 |
-| C3 | Revisión cruzada de memoria y PDDL | Alexis e Ignacio | ⬜ |
-| C4 | Entrega (cada uno sube el mismo trabajo) | Alexis e Ignacio | ⬜ |
+| ID | Tarea | Estado |
+|---|---|---|
+| C1 | Comparar las dos versiones y quedarse con la mejor de cada apartado | ⬜ (esperando la versión de Ignacio) |
+| C2 | Memoria final: portada, formato, máximo 8 páginas (−3), referencias APA, dificultades y declaración de IA (−10) | 🟡 |
+| C3 | Revisión final de la memoria y los PDDL | ⬜ |
+| C4 | Entrega: los dos suben el mismo trabajo | ⬜ |
 
 Los números entre paréntesis son la penalización máxima, no puntos que se ganan.
 
-### Pendiente al 2026-12-04 (para continuar en otra máquina; ejecutar `git pull` en `main`)
+### Pendientes (actualizado el 2026-12-04)
 
-Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex` (XeLaTeX con `latexmk -xelatex`).
+Toda la memoria está en `Development/Memoria_Actividad2/Memoria_Actividad2.tex` (XeLaTeX con `latexmk -xelatex`). Para continuar en otra máquina, ejecutar `git pull` en `main`.
 
-- [x] **4.2 en la memoria:** apartado «Nuevo fichero de dominio» redactado. El código del dominio está terminado y validado.
-- [ ] **4.3, `camera1`:** en `rovers_parte4_problema.pddl` solo tiene `on_board`. Completarla (`calibration_target` y `supports`, como en 2.2) o quitarla junto con `equipped_for_imaging rover1` y su mención en la 4.3. Cualquiera de las dos cambia el problema: volver a ejecutarlo con BFWS y LAMA y actualizar la tabla de la 4.4 y la sección 5.2.
-- [x] **4.3, comentario:** corregido el comentario del tramo wp2–wp3 (ahora dice que es necesario para remolcar).
-- [x] **4.4, frase sin `different`:** reformulada como «se comprobó aparte» (la comprobación la hizo la IA con un BFS propio). Opcional: ejecutarla con BFWS o LAMA.
-- [ ] **Ficheros de ejecución de la Parte 4:** `Codigo_base/p4_resuelt0_llama.txt` (cero en lugar de «o», «llama») y `p4_resuelto_bfws.txt`; valorar renombrarlos como `rovers_parte4_ejecucion_*.txt`.
-- [x] **Dificultades encontradas** redactadas en la memoria como borrador; Alexis las reescribirá con sus palabras.
-- [ ] **Reescribir con palabras propias** las secciones redactadas por la IA: 1.2–1.4, 2.1, 2.2, 3.1–3.3, 4.1–4.4 y dificultades encontradas. Después, ajustar la declaración de IA para que siga describiendo lo que hizo la IA y lo que reescribió el grupo.
-- [ ] **Longitud:** el cuerpo ocupa unas 10 páginas (de la 2 a la 11; declaración de IA en la 12 y referencias en la 13); el máximo es 8 sin portada ni apéndices (−0,5 hasta 12 páginas). Recortar al final, después de reescribir.
-- [ ] **AV:** 2.1 y 2.2 solo constan ejecutados con BFWS; falta `lama-first`.
-- [ ] Apellido de Ignacio en la portada (`\integrantes` en el preámbulo del `.tex`).
-- [ ] **C3:** revisión cruzada con Ignacio de la memoria y de los PDDL.
-- [ ] **Antes de entregar:** comprobar ASCII en los `.pddl` (`LC_ALL=C grep -nP '[^\x00-\x7F]' Codigo_base/*.pddl`), recompilar el PDF y marcar las casillas de la sección 4.3 de este documento.
-- [ ] **C4:** entrega el **2026-12-07**; los dos suben los mismos 4 ficheros PDDL y el mismo PDF, y la hoja de control.
+**Código PDDL**
+- [x] **1. Volver a ejecutar la Parte 4.** `camera1` completa y trazas actualizadas el 2026-12-04. La 4.4 usa solo Dual-BFWS, porque el enunciado pide ejecutar «el planificador» y no comparar planificadores: coste 13, 345 nodos generados y 249 expandidos. Comparada con el caso base. La 4.2 y la 4.3 se ajustaron a la traza nueva.
+- [x] **2. Nombres de los ficheros de ejecución.** Renombrados con `git mv` el 2026-12-04: `rovers_parte2.2_ejecucion.txt`, `rovers_parte4_ejecucion_bfws.txt` y `rovers_parte4_ejecucion_lama.txt`.
+- [ ] **3. *(Opcional)* Pasar 2.1 y 2.2 por `lama-first`.** Solo constan ejecutados con BFWS. El enunciado pide ejecutar «el planificador» y el profesor prueba el código con BFWS «y/o» `lama-first`, así que basta como comprobación y no hace falta documentarlo en la memoria.
+
+**Memoria**
+- [ ] **4. Reescribir con palabras propias** las secciones redactadas por la IA: 1.2–1.4, 2.1, 2.2, 3.1–3.3, 4.1–4.4 y dificultades encontradas.
+- [ ] **5. Ajustar la declaración de uso de IA** a lo que quede tras la reescritura. Ahora menciona la explicación de conceptos, la búsqueda de referencias y el cálculo de costes mínimos, que ya no están en la memoria.
+- [ ] **4b. Rellenar los huecos que dejó la limpieza del 2026-12-04.** Se quitó de la memoria todo lo que venía del conocimiento de la IA o de cálculos propios de la IA: teoría de BFWS, FF y LAMA, citas, costes mínimos y la comprobación sin `different`. Cada hueco está marcado en el `.tex` con un comentario `% PENDIENTE` (no sale en el PDF). Los que exige el enunciado o la rúbrica:
+  - [x] 1.4: resumen de Dual-BFWS sacado del artículo (Lipovetzky y Geffner, 2017, pp. 3590–3596; leído el texto completo del PDF de AAAI) y referencia APA añadida. Páginas: *satisficing* en la 3591, *Definition 1* en la 3592, f5 y #g en la 3593, Dual-BFWS en la 3594.
+  - [x] 3.1 y 3.2: no hace falta explicar a fondo el porqué; la 1.4 ya dice, citando el artículo, que el planificador busca planes no necesariamente óptimos.
+  - [x] 3.3 (C3.3): conclusiones fundamentadas solo con el artículo de BFWS: cota de estados de novedad 1 (p. 3593), planes no necesariamente óptimos y Dual-BFWS (pp. 3591 y 3594), y preferencia por #g (p. 3593).
+  - [x] 4.4: ya no hace falta; la 4.4 solo usa Dual-BFWS.
+  - Copia de la versión anterior: `C:\Users\alexi\AppData\Local\Temp\claude\s\688693045284\scratchpad\Memoria_Actividad2_antes_de_limpiar.tex`, o `git show HEAD:Actividad_2/Development/Memoria_Actividad2/Memoria_Actividad2.tex`.
+- [ ] **6. Recortar a 8 páginas.** Con el resumen de la 1.4 el cuerpo ocupa 10 (de la 2 a la 11, con dificultades; declaración de IA y referencias en la 12); el máximo es 8 sin portada ni apéndices (−0,5 hasta 12). Hacerlo después de reescribir.
+- [x] **7. Apellido de Ignacio en la portada** (`\integrantes`, línea 65 del `.tex`).
+- [ ] **8. Recompilar el PDF** después del último cambio y revisarlo entero.
+
+**Antes de entregar**
+- [ ] **9. Comparar con la versión de Ignacio** cuando llegue y quedarse con la mejor de cada apartado (C1).
+- [ ] **10. Revisión final:** nombres exactos de los `.pddl`, sin caracteres fuera de ASCII (comprobado el 2026-12-04, repetir si cambian) y métricas iguales en las tablas y en el texto.
+- [ ] **11. Hoja de control:** localizarla en la plataforma y rellenarla.
+- [ ] **12. Entrega el 2026-12-07:** los dos suben los mismos 4 `.pddl` y el mismo PDF, con los dos nombres en la portada.
+
+Las dudas por resolver están en la sección 7.
 
 ---
 
@@ -188,7 +196,7 @@ Formato de la memoria: Calibri o similar, 12 pt, interlineado 1,5, solo PDF.
 | Posible bloqueo | Cómo se evita |
 |---|---|
 | 3.1 y 3.2 necesitan los datos del caso base (1.4) | Alexis ejecuta el caso base por su cuenta (A0) |
-| Elegir un planificador común | Ambos ejecutan todo con los **dos** de referencia |
+| Elegir un planificador común | Cada análisis usa un planificador; probar también con el otro de referencia es opcional |
 | La Parte 4 necesita dos *rovers*, como 2.2 | Ignacio parte del **código base** y define el segundo *rover* en 4.3; no usa 2.2 |
 | El dominio y su prueba dependen entre sí | Toda la Parte 4 es de Ignacio |
 | 3.3 necesita 3.1 y 3.2 | Las tres son de Alexis |
@@ -235,6 +243,8 @@ Quedan 0,5 páginas para dificultades, declaración de IA y referencias. Las cap
 
 ## 4. Checklist por persona
 
+Las casillas de 4.1 y 4.2 se rellenaron al principio y no están al día. El estado real está en la sección 1. La sección 4.3 sí está actualizada.
+
 El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respondió y listaba `dual-bfws-ffparser` y `lama-first`. El 2026-11-30 se obtuvo un plan de 4 acciones para el mundo de bloques (`PDDL/Mundo_de_bloques_PDDL/problem.plan`, que no indica el planificador usado). El caso base del *rover* sigue sin ejecutarse. Alternativa en línea: editor.planning.domains. El servicio falló durante el laboratorio de clase; ver el plan alternativo en 11.5.
 
 ### 4.1 Alexis
@@ -272,7 +282,7 @@ El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respond
 - [ ] **3.2** ¿Se usa `rover1`? ¿De la mejor forma? ¿Por qué?
 - [ ] **3.3** Conclusiones con fundamentación teórica
 
-**AV — Validación propia**
+**AV — Validación propia** (la columna de `lama-first` es opcional)
 - [ ] Nombres exactos y sin caracteres no ASCII (ver 4.3)
 - [ ] Probados con el dominio **original**
 
@@ -325,18 +335,19 @@ El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respond
 
 Comprobación de caracteres (no debe devolver nada): `LC_ALL=C grep -nP '[^\x00-\x7F]' *.pddl`
 
-- [ ] **C1 (Alexis)** Secciones unidas y portada con los dos nombres completos
-- [ ] **C1 (Alexis)** Calibri o similar, 12 pt, interlineado 1,5 y máximo 8 páginas
-- [ ] **C1 (Alexis)** Apéndice con al menos una captura de la salida del planificador
-- [ ] **C2 (Ignacio)** Dificultades encontradas
-- [ ] **C2 (Ignacio)** Referencias APA: planificadores, dominio IPC 2006, PDDL 1.2 y herramientas
-- [ ] **C2 (Ignacio)** Declaración de uso de IA acordada entre ambos
-- [ ] **C3** Alexis revisa 1.2, 1.3, 1.4 y la Parte 4, y ejecuta sus PDDL
-- [ ] **C3** Ignacio revisa 1.1, las Partes 2 y 3, y ejecuta sus PDDL
+- [ ] **C1** Versión de Ignacio recibida y comparada apartado por apartado
+- [ ] **C1** Elegida la mejor versión de cada apartado y de cada `.pddl`
+- [x] **C2** Portada con los dos nombres completos
+- [x] **C2** Calibri o similar, 12 pt e interlineado 1,5
+- [ ] **C2** Máximo 8 páginas sin portada ni apéndices
+- [x] **C2** Apéndice con al menos una captura de la salida del planificador
+- [ ] **C2** Dificultades encontradas (borrador redactado; falta reescribirlo)
+- [x] **C2** Referencias APA: planificadores, dominio IPC 2006, PDDL 1.2 y herramientas
+- [ ] **C2** Declaración de uso de IA acordada entre ambos
+- [ ] **C3** Cada `.pddl` final ejecutado con al menos uno de los planificadores de referencia
 - [ ] **C3** Las métricas del caso base de 1.4 y de la Parte 3 coinciden
 - [ ] **C4** Hoja de control enviada
-- [ ] **C4** Alexis entrega los 4 ficheros y el PDF
-- [ ] **C4** Ignacio entrega **los mismos** 4 ficheros y el mismo PDF
+- [ ] **C4** Los dos suben **los mismos** 4 ficheros y el mismo PDF
 
 ---
 
@@ -350,9 +361,9 @@ Rellenar solo con datos de ejecuciones reales y guardar la traza de cada una.
 |---|---|---|---:|---:|---:|---:|---|
 | Base | dual-bfws-ffparser | 1-BFWS | 12 | 166 | 113 | 0,00046 s | apéndice B de la memoria |
 | Base | lama-first | | | | | | |
-| 2.1 | dual-bfws-ffparser | 1-BFWS | 22 (mín. 19) | 428 | 248 | 0,00153 s | `rovers_parte2.1_ejecucion.txt` |
+| 2.1 | dual-bfws-ffparser | 1-BFWS | 22 | 428 | 248 | 0,00153 s | `rovers_parte2.1_ejecucion.txt` |
 | 2.1 | lama-first | | | | | | |
-| 2.2 | dual-bfws-ffparser | 1-BFWS | 45 (mín. 40) | 772 | 399 | 0,00335 s | `rovers_part2.2_ejecucion.txt` |
+| 2.2 | dual-bfws-ffparser | 1-BFWS | 45 | 772 | 399 | 0,00335 s | `rovers_parte2.2_ejecucion.txt` |
 | 2.2 | lama-first | | | | | | |
 
 ### 5.2 Ignacio
@@ -361,8 +372,8 @@ Rellenar solo con datos de ejecuciones reales y guardar la traza de cada una.
 |---|---|---|---:|---:|---:|---:|---|
 | Base | dual-bfws-ffparser | | | | | | |
 | Base | lama-first | | | | | | |
-| 4 | dual-bfws-ffparser | 1-BFWS | 14 (mín. 13) | 328 | 232 | 0,000995 s | `p4_resuelto_bfws.txt` |
-| 4 | lama-first | lazy greedy (FF + *landmarks*) | 14 (mín. 13) | 149 | 18 | 0,001017 s | `p4_resuelt0_llama.txt` |
+| 4 | dual-bfws-ffparser | 1-BFWS | 13 | 345 | 249 | 0,001143 s | `rovers_parte4_ejecucion_bfws.txt` (con `camera1` completa) |
+| 4 | lama-first | – | – | – | – | – | `rovers_parte4_ejecucion_lama.txt` (traza actualizada; no se usa en la memoria) |
 
 ---
 
@@ -391,10 +402,13 @@ Cada uno decide lo de su bloque sin esperar al otro y lo anota.
 |---|---|---|
 | 2026-11-29 | Reparto por bloques sin dependencias entre personas | propuesto; falta confirmación de Ignacio |
 | 2026-11-29 | Ejecutar todo con los dos planificadores de referencia | propuesto; falta confirmación de Ignacio |
+| 2026-12-04 | La validación con el segundo planificador de referencia pasa a ser opcional: el enunciado pide ejecutar «el planificador» y la corrección usa BFWS «y/o» `lama-first` | Alexis |
+| 2026-12-04 | Se mantiene el reparto, pero Alexis desarrolla todas las partes para aprender; al recibir la versión de Ignacio se comparan y se queda la mejor de cada apartado | Alexis |
 
 ## 7. Dudas para el profesor
 
-- [ ] ¿C3.2 vale 0,5 o 1 punto?
+- [ ] ¿A qué hora y en qué zona horaria cierra la entrega?
+- [ ] ¿C3.2 vale 0,5 o 1 punto? (la rúbrica dice 1 entre paréntesis)
 - [ ] ¿Las referencias cuentan dentro de las 8 páginas?
 - [x] ¿Entrega una sola persona o las dos? Las dos, el mismo trabajo y con todos los nombres en la portada (semana 9, min 35–36)
 - [ ] ¿Se entrega en un ZIP o en ficheros sueltos?
@@ -402,9 +416,8 @@ Cada uno decide lo de su bloque sin esperar al otro y lo anota.
 
 ### Pendiente de confirmar en el grupo
 
-- [ ] Apellido de Ignacio (portada)
+- [x] Apellido de Ignacio (portada): Azofeifa
 - [x] Fecha de entrega: 2026-12-07
-- [ ] Hora límite y zona horaria
 - [ ] Ignacio está en uno de los grupos del profesor (22, 23, 27 o 42)
 - [ ] Los dos están inscritos en el mismo equipo en la plataforma
 - [ ] Acceso de Ignacio al repositorio
@@ -434,6 +447,11 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Claude Code | Recorte de capturas y redacción del apéndice de instalación (1.1); explicación de encadenamiento hacia delante y hacia atrás y de BFWS; redacción de 1.2, 1.3 y 1.4 a partir de borradores; apéndice con la salida del planificador; referencias APA; corrección ortográfica |
 | 2026-12-02 | Alexis | Claude Code | Revisión del problema 2.1 (errores señalados, corregidos por Alexis), comprobación de que tiene solución y plan mínimo (19 acciones); redacción de 2.1 a partir del borrador; commits |
 | 2026-12-03 | Alexis | Claude Code | Revisión del problema 2.2 (errores señalados, corregidos por Alexis); comentarios y formato del fichero; redacción de 2.2, 3.1, 3.2 y 3.3 con los datos de las ejecuciones; coste mínimo del 2.2 (40); declaración de uso de IA; commits |
+| 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de si hace falta ejecutar con dos planificadores; reorganización de los pendientes de este documento |
+| 2026-12-04 | Alexis | Claude Code | Redacción de la fundamentación de la 3.3 solo con el artículo de BFWS y los datos de las trazas |
+| 2026-12-04 | Alexis | Claude Code | Comprobación en el enunciado y la rúbrica de que la 4.4 no pide comparar planificadores; reescritura de la 4.4 solo con la traza actualizada de Dual-BFWS y ajuste de la 4.2 y la 4.3 |
+| 2026-12-04 | Alexis | Claude Code | Descarga y lectura del artículo de BFWS (Lipovetzky y Geffner, 2017); resumen de Dual-BFWS para la 1.4 hecho solo con el contenido del artículo; referencia APA |
+| 2026-12-04 | Alexis | Claude Code | Limpieza de la memoria: eliminado todo contenido basado en conocimiento propio de la IA o en sus cálculos (teoría, citas, costes mínimos, comprobación sin `different`); se dejó solo lo que se apoya en el código y en las trazas de ejecución |
 | 2026-12-04 | Alexis | Claude Code | Revisión del dominio y del problema de la Parte 4 (errores señalados, corregidos por el grupo); corrección de dos comentarios del dominio; propuesta y aplicación de los cambios del caso de prueba; comprobación de solución con un BFS propio (mínimo 13, sin solución sin `different`); mejora de la redacción de 4.1 y redacción de 4.2, 4.3, 4.4 y dificultades encontradas; corrección de un comentario del problema de la Parte 4; actualización de la declaración de IA y de este documento; commit y push |
 
 ## 10. Bitácora
@@ -450,6 +468,8 @@ Base para la declaración de la memoria.
 | 2026-12-02 | Alexis | Memoria: 1.1 (apéndice de instalación), 1.2, 1.3, 1.4 y apéndice B; problema 2.1 y sección 2.1 |
 | 2026-12-03 | Alexis | Problema 2.2; memoria: 2.2, 3.1, 3.2, 3.3 y declaración de IA; merge y push a `main` |
 | 2026-12-04 | Alexis | Parte 4: dominio y problema terminados y ejecutados con BFWS y LAMA (coste 14, mínimo 13); memoria: 4.1, 4.3 y 4.4. Pendientes en la sección 1 |
+| 2026-12-04 | Alexis | Memoria limpiada: solo queda lo que se apoya en el código y en las trazas; huecos marcados con `% PENDIENTE` |
+| 2026-12-04 | Alexis | Sección 1 reorganizada: estado por apartado con columna para la versión de Ignacio, cierre con comparación de versiones y lista única de pendientes; validación con `lama-first` marcada como opcional |
 
 ---
 
