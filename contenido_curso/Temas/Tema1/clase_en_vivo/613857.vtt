@@ -1,0 +1,3906 @@
+WEBVTT
+
+1
+00:00:02.020 --> 00:00:04.050
+EFREN JUAREZ CASTILLO: Okay, estamos grabando.
+
+2
+00:00:04.760 --> 00:00:14.640
+EFREN JUAREZ CASTILLO: Bien, pues bienvenidos a todos. Este Esta es nuestra primera sesión
+
+3
+00:00:14.880 --> 00:00:18.859
+EFREN JUAREZ CASTILLO: de este máster universitario en inteligencia artificial vale
+
+4
+00:00:19.190 --> 00:00:25.490
+EFREN JUAREZ CASTILLO: este máster que se coordina desde España y este
+
+5
+00:00:25.810 --> 00:00:32.600
+EFREN JUAREZ CASTILLO: y que tienen la intención, pues, de prepararlos en las áreas relacionadas con la inteligencia artificial
+
+6
+00:00:32.810 --> 00:00:36.660
+EFREN JUAREZ CASTILLO: y en esta sesión. Bueno, en esta materia realmente.
+
+7
+00:00:37.660 --> 00:00:45.540
+EFREN JUAREZ CASTILLO: pues, vamos a trabajar. La asignatura de razonamiento y planificación automática. Vale, yo soy Efrén Juarez Castillo.
+
+8
+00:00:46.350 --> 00:00:49.069
+EFREN JUAREZ CASTILLO: Soy doctor en inteligencia artificial.
+
+9
+00:00:49.380 --> 00:00:55.390
+EFREN JUAREZ CASTILLO: Este cuento con 3 maestrías, una de ellas en inteligencia artificial.
+
+10
+00:00:55.540 --> 00:01:02.920
+EFREN JUAREZ CASTILLO: y voy a ser quien los va a estar acompañando en esta actividad. Vale, bueno.
+
+11
+00:01:03.110 --> 00:01:15.209
+EFREN JUAREZ CASTILLO: este vamos a ir avanzando un poquito para conocer la plataforma para conocer la las características de esta materia
+
+12
+00:01:15.970 --> 00:01:19.190
+EFREN JUAREZ CASTILLO: y vamos a ir dando un poquito de tiempo también
+
+13
+00:01:19.700 --> 00:01:25.069
+EFREN JUAREZ CASTILLO: para que los compañeros que se están conectando todavía.
+
+14
+00:01:25.410 --> 00:01:29.129
+EFREN JUAREZ CASTILLO: pues pueden llegar porque ya tengo 43.
+
+15
+00:01:30.080 --> 00:01:40.839
+EFREN JUAREZ CASTILLO: 43 personas. Tengo ya en en línea, vale este, pero quizá seguramente faltan muchos, No.
+
+16
+00:01:41.180 --> 00:01:49.710
+EFREN JUAREZ CASTILLO: seguramente falta mucho este máster es un máster que tiene muy buena acogida.
+
+17
+00:01:50.260 --> 00:01:55.340
+EFREN JUAREZ CASTILLO: Hay bastantes alumnos. Creo, sí, tenemos bastantes alumnos.
+
+18
+00:01:56.400 --> 00:02:00.919
+EFREN JUAREZ CASTILLO: Y pues ya ustedes tendrán su
+
+19
+00:02:01.800 --> 00:02:06.230
+EFREN JUAREZ CASTILLO: su motivo. Seguramente que a mí me gustaría conocer
+
+20
+00:02:07.040 --> 00:02:11.349
+EFREN JUAREZ CASTILLO: por qué, ¿Por qué se se inscribieron en este máster ¿no?
+
+21
+00:02:11.610 --> 00:02:13.480
+EFREN JUAREZ CASTILLO: ¿qué les llama la atención?
+
+22
+00:02:14.160 --> 00:02:23.030
+EFREN JUAREZ CASTILLO: Te digo porque seguramente habrán tenido otras opciones más y nos han elegido a nosotros, lo cual nos
+
+23
+00:02:23.300 --> 00:02:26.620
+EFREN JUAREZ CASTILLO: nos da bastante gusto por esa confianza.
+
+24
+00:02:26.820 --> 00:02:37.429
+EFREN JUAREZ CASTILLO: pero sí nos gustaría también conocer este, porque porque nos han elegido ¿verdad? Este entonces para que vayan pensando, vamos a ir avanzando un poco.
+
+25
+00:02:38.450 --> 00:02:39.240
+EFREN JUAREZ CASTILLO: Sí, Sí,
+
+26
+00:02:40.210 --> 00:02:47.810
+EFREN JUAREZ CASTILLO: en este máster, Entonces este la materia de razonamiento y planificación automática ya le decía: yo soy Efren Juarez.
+
+27
+00:02:48.040 --> 00:02:50.109
+EFREN JUAREZ CASTILLO: y este es nuestro calendario. Vale
+
+28
+00:02:50.720 --> 00:02:57.160
+EFREN JUAREZ CASTILLO: que, según el Foro Económico Mundial, la proyección de trabajo en los próximos años es de
+
+29
+00:02:58.550 --> 00:03:01.450
+EFREN JUAREZ CASTILLO: de inteligencia artificial como primer trabajo, ¿sí?
+
+30
+00:03:01.650 --> 00:03:05.800
+EFREN JUAREZ CASTILLO: Y este sí, efectivamente se se abren muchas.
+
+31
+00:03:06.460 --> 00:03:13.070
+EFREN JUAREZ CASTILLO: muchas oportunidades en el área de la guía. No, Claro, ese es un motivo muy válido.
+
+32
+00:03:13.640 --> 00:03:21.880
+EFREN JUAREZ CASTILLO: perfecto, pero seguramente que había otras opciones de alguna maestría en inteligencia artificial vale.
+
+33
+00:03:23.380 --> 00:03:30.149
+EFREN JUAREZ CASTILLO: pero tal vez entre algunas o varias, Seguramente alguien lo lo comparó. Y dijo, bueno.
+
+34
+00:03:30.290 --> 00:03:34.479
+EFREN JUAREZ CASTILLO: yo creo que este me llama la atención, porque, ¿verdad? Bueno.
+
+35
+00:03:35.290 --> 00:03:43.920
+EFREN JUAREZ CASTILLO: bien, es este es el calendario. ¿vale? Este es el calendario. Yo creo que aquí resume todo nuestro curso. ¿vale? Entonces.
+
+36
+00:03:44.390 --> 00:03:50.170
+EFREN JUAREZ CASTILLO: Y parte de esto, para que tengas en claro.
+
+37
+00:03:50.810 --> 00:03:57.450
+EFREN JUAREZ CASTILLO: pues desde hoy, que es nuestra primer semana y que hoy estamos a primeros de de octubre.
+
+38
+00:03:58.180 --> 00:04:02.739
+EFREN JUAREZ CASTILLO: Este las semanas tienen aquí inicio en lunes
+
+39
+00:04:02.970 --> 00:04:05.779
+EFREN JUAREZ CASTILLO: y tiene nuestro fin en viernes, ¿verdad?
+
+40
+00:04:06.340 --> 00:04:11.500
+EFREN JUAREZ CASTILLO: Y déjeme ver, y
+
+41
+00:04:12.450 --> 00:04:19.570
+EFREN JUAREZ CASTILLO: para que se den cuenta. Entonces aquí marcamos 28 de septiembre, como el inicio de esta semana, que fue el lunes
+
+42
+00:04:19.790 --> 00:04:24.280
+EFREN JUAREZ CASTILLO: pasado, y el fin lo marca en viernes. ¿verdad?
+
+43
+00:04:24.990 --> 00:04:33.849
+EFREN JUAREZ CASTILLO: Esta es la semana Uno la semana que va del 28 de septiembre al 2 de octubre. ¿vale?
+
+44
+00:04:34.350 --> 00:04:37.069
+EFREN JUAREZ CASTILLO: Y aquí tenemos que esta es una sesión.
+
+45
+00:04:37.270 --> 00:04:45.399
+EFREN JUAREZ CASTILLO: No le puse aquí fecha, luego lo voy llenando, pero luego se me pasa, pero lo importante es que tengas en claro qué hay en cada semana.
+
+46
+00:04:45.970 --> 00:04:47.809
+EFREN JUAREZ CASTILLO: Y este
+
+47
+00:04:48.360 --> 00:04:54.289
+EFREN JUAREZ CASTILLO: esta es una sesión de 2 h, porque es esta sesión de 2 h. Las clases normales son de una hora. Vale.
+
+48
+00:04:54.640 --> 00:05:01.779
+EFREN JUAREZ CASTILLO: Sin embargo, hay ciertas semanas que vamos a tener sesiones de 2 h. Creo que hay una semana. No tenemos 3 h
+
+49
+00:05:02.570 --> 00:05:07.550
+EFREN JUAREZ CASTILLO: porque ahora estaban sirviendo. ¿por qué no? Claro, cuando son 3 h, si lo voy a separar
+
+50
+00:05:07.690 --> 00:05:10.040
+EFREN JUAREZ CASTILLO: una hora, un día y 2 h otro día.
+
+51
+00:05:10.770 --> 00:05:11.580
+EFREN JUAREZ CASTILLO: Vale.
+
+52
+00:05:12.010 --> 00:05:19.940
+EFREN JUAREZ CASTILLO: Aquí viene la semana, 2, pues tenemos la semana 3, y en la semana 3 se presenta la actividad. Uno.
+
+53
+00:05:20.200 --> 00:05:24.269
+EFREN JUAREZ CASTILLO: Cuántas actividades hay en este curso? Hay 3 actividades? ¿vale?
+
+54
+00:05:24.510 --> 00:05:28.639
+EFREN JUAREZ CASTILLO: Entonces, digamos que en la semana 3 se presenta la actividad 1
+
+55
+00:05:28.840 --> 00:05:34.329
+EFREN JUAREZ CASTILLO: y se entrega la actividad 1 en semana. Seis vale
+
+56
+00:05:34.820 --> 00:05:40.039
+EFREN JUAREZ CASTILLO: y se resuelve la actividad 1 en semana, Siete.
+
+57
+00:05:40.330 --> 00:05:46.190
+EFREN JUAREZ CASTILLO: Bueno, aquí aprovechamos. Por eso son 2 h, porque es la hora de clase más la hora de
+
+58
+00:05:46.310 --> 00:05:47.930
+EFREN JUAREZ CASTILLO: resolver la actividad
+
+59
+00:05:48.250 --> 00:06:08.199
+EFREN JUAREZ CASTILLO: que también la ocupamos, no tan solo en resolver la actividad, sino más bien en aprovechar en algún repaso o recuperarnos, si es que vamos un poco atrasados. Sé yo, no podemos ir un poquito de pasados porque hay temas, luego que se requiere que le prestemos un poquito más de atención, y todo eso sale
+
+60
+00:06:08.470 --> 00:06:11.599
+EFREN JUAREZ CASTILLO: en la semana, 8 se presenta la actividad 2
+
+61
+00:06:12.230 --> 00:06:15.310
+EFREN JUAREZ CASTILLO: y la actividad 2 se entrega en semana. Once
+
+62
+00:06:15.550 --> 00:06:18.279
+EFREN JUAREZ CASTILLO: semana. Once se entrega la actividad 2
+
+63
+00:06:19.370 --> 00:06:30.049
+EFREN JUAREZ CASTILLO: y se resuelve la actividad 2 a en semana. Este 13 vale de semana 13 y luego
+
+64
+00:06:30.170 --> 00:06:35.280
+EFREN JUAREZ CASTILLO: la actividad 3 se presenta en la semana 10
+
+65
+00:06:36.000 --> 00:06:38.910
+EFREN JUAREZ CASTILLO: se entrega en la semana 13
+
+66
+00:06:39.190 --> 00:06:45.300
+EFREN JUAREZ CASTILLO: y se resuelve en la semana 15. Ahí vemos las 3 actividades sale
+
+67
+00:06:46.170 --> 00:06:53.989
+EFREN JUAREZ CASTILLO: luego este. Cuan. Bueno, cuando se resuelve una actividad en esa semana, es una clase de 2 h. Sale
+
+68
+00:06:54.760 --> 00:06:59.810
+EFREN JUAREZ CASTILLO: y dice aquí este.
+
+69
+00:07:00.550 --> 00:07:05.690
+EFREN JUAREZ CASTILLO: Aquí tenemos en el foro dice Jorge Buenas, noches. ¿qué diferencia hay
+
+70
+00:07:05.860 --> 00:07:17.240
+EFREN JUAREZ CASTILLO: entre que se presente y se entregue presentar es que se abre No, este bueno presentar es
+
+71
+00:07:18.100 --> 00:07:24.789
+EFREN JUAREZ CASTILLO: la parte de presentar. Me refiero a que en esa semana, durante la clase, les voy a explicar la tarea
+
+72
+00:07:25.360 --> 00:07:28.569
+EFREN JUAREZ CASTILLO: que realmente ya está colgada en plataforma
+
+73
+00:07:28.800 --> 00:07:40.050
+EFREN JUAREZ CASTILLO: y en estricto sentido, ya está abierta, pero yo no les recomiendo que lo hagan ya, por favor, no se adelanten. Esperemos esté a la semana, Donde yo explico la tarea A
+
+74
+00:07:40.590 --> 00:07:45.520
+EFREN JUAREZ CASTILLO: Vale, y ya de ahí, pues este tendrán para realizarla vale
+
+75
+00:07:45.940 --> 00:07:54.729
+EFREN JUAREZ CASTILLO: porque este sí es muy importante. Es muy, muy, muy importante la semana donde explico la tarea, entonces a eso me refiero no
+
+76
+00:07:54.850 --> 00:07:56.690
+EFREN JUAREZ CASTILLO: presentar la actividad
+
+77
+00:07:56.890 --> 00:08:04.309
+EFREN JUAREZ CASTILLO: que sería la primera actividad, la presentar la actividad o no. En esa semana. Te voy a explicar en qué consiste esa actividad
+
+78
+00:08:04.440 --> 00:08:11.930
+EFREN JUAREZ CASTILLO: y vamos a dejar claras algunas características. Este, como se va a evaluar, y todo eso para que lo tengan bien bien presente. ¿vale?
+
+79
+00:08:13.520 --> 00:08:17.680
+EFREN JUAREZ CASTILLO: Entonces entonces decíamos en las semanas de resolución que son las 7,
+
+80
+00:08:18.250 --> 00:08:26.270
+EFREN JUAREZ CASTILLO: vale resolución de actividad, 1 luego en la 13 por aquí
+
+81
+00:08:26.820 --> 00:08:28.970
+EFREN JUAREZ CASTILLO: y en la 15 por acá
+
+82
+00:08:29.180 --> 00:08:31.730
+EFREN JUAREZ CASTILLO: son 2 h. Por ese motivo.
+
+83
+00:08:32.419 --> 00:08:36.549
+EFREN JUAREZ CASTILLO: Luego fíjense que en semana 9
+
+84
+00:08:37.549 --> 00:08:47.859
+EFREN JUAREZ CASTILLO: tenemos un laboratorio. O sea, aquí hay 3 h porque hay una sesión de 2 h de un laboratorio más. Una hora de clase. Esto es en semana 9
+
+85
+00:08:48.010 --> 00:08:48.760
+EFREN JUAREZ CASTILLO: Vale.
+
+86
+00:08:49.870 --> 00:09:01.350
+EFREN JUAREZ CASTILLO: Pdl. Es un lenguaje que vamos a utilizar en esta materia. Es un lenguaje de planeación de planificación. Vale
+
+87
+00:09:02.500 --> 00:09:09.219
+EFREN JUAREZ CASTILLO: entonces, como se requiere dentro de las actividades se requiere y en los exámenes viene.
+
+88
+00:09:09.870 --> 00:09:16.019
+EFREN JUAREZ CASTILLO: pues está el el laboratorio específicamente va a tratar del lenguaje, no la parte de
+
+89
+00:09:16.200 --> 00:09:21.929
+EFREN JUAREZ CASTILLO: este, la instalación, aprender a usarlo, hacer un programita de ejemplo o cosas así. ¿no?
+
+90
+00:09:22.550 --> 00:09:24.039
+EFREN JUAREZ CASTILLO: Entonces eso está acá.
+
+91
+00:09:24.320 --> 00:09:30.290
+EFREN JUAREZ CASTILLO: Luego en semana, 10. También hay 2 h por acá digamos aquí. Son 3 h.
+
+92
+00:09:30.440 --> 00:09:34.119
+EFREN JUAREZ CASTILLO: Acaso 2 h, Acaso en 2 h, acaso en 2 h, ¿no?
+
+93
+00:09:34.640 --> 00:09:43.689
+EFREN JUAREZ CASTILLO: Y acá también son 2 h. Y el motivo de esta de estas 2 h es que aquí hay una sesión de examen vale.
+
+94
+00:09:43.920 --> 00:09:48.589
+EFREN JUAREZ CASTILLO: Es decir, en esa semana vamos a platicar sobre el examen
+
+95
+00:09:49.440 --> 00:10:06.920
+EFREN JUAREZ CASTILLO: cómo viene el examen, dudas y todo eso. De todas maneras. Yo ya tengo foro para el examen, pero aguanten, no, no pongan todavía dudas. El examen viene hasta Acá mire cuando es el examen en febrero sale hasta acá. Viene el examen Vale, entonces no hay necesidad de preocuparnos. Ahorita por el examen, pero
+
+96
+00:10:07.060 --> 00:10:22.340
+EFREN JUAREZ CASTILLO: pero yo, este a medida que vamos llevando los temas. Les voy a decir: oigan aquí. Hay que poner atención en esto. Esto Puede venir en el examen y puede venir de esta manera. Por eso es importante que entren a clases. Me da gusto que ya son 59 participantes Vale.
+
+97
+00:10:22.480 --> 00:10:26.919
+EFREN JUAREZ CASTILLO: Lo más importante de este curso es que entres a clases en vivo.
+
+98
+00:10:27.740 --> 00:10:32.520
+EFREN JUAREZ CASTILLO: Sí, si yo sé que las puedes ver, puedes ver las clases grabadas y todo ese rollo.
+
+99
+00:10:32.920 --> 00:10:43.039
+EFREN JUAREZ CASTILLO: Pero es muy importante que entren en las clases en vivo bastante bastante bastante, no tienes idea, mi mi recomendación y luego, con la mejor intención
+
+100
+00:10:43.200 --> 00:10:45.839
+EFREN JUAREZ CASTILLO: de tener muchos aprobados.
+
+101
+00:10:46.420 --> 00:10:50.560
+EFREN JUAREZ CASTILLO: Bueno, luego tenemos aquí 3 semanas en amarillo.
+
+102
+00:10:51.390 --> 00:11:04.450
+EFREN JUAREZ CASTILLO: Son semanas en donde no hay actividad, no hay, no hay clase semanal, digamos, pensémoslo así, es un receso vacaciones, lo que veas que sería la del del 21 de diciembre, no
+
+103
+00:11:04.930 --> 00:11:16.609
+EFREN JUAREZ CASTILLO: al al primero de enero, prácticamente de desde el 18 de de diciembre. Si vemos aquí estos viernes 18 de diciembre al 4 de enero, pues está ese
+
+104
+00:11:16.890 --> 00:11:27.599
+EFREN JUAREZ CASTILLO: ese paréntesis de descanso porque son fiestas de fin de año y todo desarrollo. Entonces ahí ponemos y hacemos una pausa, y es un buen momento para que ustedes ahí
+
+105
+00:11:27.930 --> 00:11:31.510
+EFREN JUAREZ CASTILLO: pongan a repasar ahí lo lo lo importante, ¿verdad?
+
+106
+00:11:32.010 --> 00:11:40.500
+EFREN JUAREZ CASTILLO: Ojalá sea en la noche, porque en el día es muy difícil por el trabajo, pues esta hora, bueno, lo que les comentaba en cuanto a la hora es
+
+107
+00:11:41.320 --> 00:11:47.710
+EFREN JUAREZ CASTILLO: y este normalmente se trata de que estas clases sean
+
+108
+00:11:48.060 --> 00:11:52.630
+EFREN JUAREZ CASTILLO: en horario des de las 5 de la tarde en adelante.
+
+109
+00:11:52.990 --> 00:11:56.180
+EFREN JUAREZ CASTILLO: El problema es que son las 5 de la tarde para mí
+
+110
+00:11:56.610 --> 00:12:09.299
+EFREN JUAREZ CASTILLO: acá en México, que son las 5 de la tarde allá en España. Son 8 h adelante, sale ahorita. Yo creo que son las las 0 h allá en España o que algo así no
+
+111
+00:12:09.530 --> 00:12:16.980
+EFREN JUAREZ CASTILLO: este. Y obviamente, en Argentina tenemos alumnos de Argentina, pues en Argentina, a ver alguien del de Argentina.
+
+112
+00:12:17.220 --> 00:12:23.690
+EFREN JUAREZ CASTILLO: de Argentina y tenemos alguien de Argentina que nos pueda decir a qué hora son allá, ¿vale?
+
+113
+00:12:24.580 --> 00:12:37.020
+EFREN JUAREZ CASTILLO: Pero bueno, aquí son las 6 de la tarde. Este Ecuador son las 7. Bueno, me voy a cerrado. Obviamente, 7 16 Acá son las 6, 16. Ecuador va a una hora adelantado, ¿no?
+
+114
+00:12:37.650 --> 00:12:39.170
+EFREN JUAREZ CASTILLO: Este
+
+115
+00:12:39.380 --> 00:12:47.330
+EFREN JUAREZ CASTILLO: Argentina son las 9 de la noche. Perú son las 7, sale en República Dominicana. Son las 8, sale. Entonces
+
+116
+00:12:47.520 --> 00:12:55.960
+EFREN JUAREZ CASTILLO: las horas. Es difícil movernos porque, digamos nuestro rango horario. Son de las 6 de la tarde que son para mí,
+
+117
+00:12:56.260 --> 00:13:01.060
+EFREN JUAREZ CASTILLO: a las 9 de la noche que son en Argentina. Creo que es el
+
+118
+00:13:01.320 --> 00:13:03.800
+EFREN JUAREZ CASTILLO: para nosotros que estamos de este lado del mundo.
+
+119
+00:13:03.940 --> 00:13:08.279
+EFREN JUAREZ CASTILLO: Digamos que nuestro rango horario va entre 6 y 9,
+
+120
+00:13:08.610 --> 00:13:11.849
+EFREN JUAREZ CASTILLO: para mí, son las 6 para Argentina. Son las 9. Entonces
+
+121
+00:13:12.340 --> 00:13:24.399
+EFREN JUAREZ CASTILLO: tratamos de movernos en este espacio. Si me voy más tarde allá en Argentina, los afecto. ¿por qué? Porque ya estaría empezando a las 10 de la noche o a las 11 de la noche, entonces ya es algo complicado, no
+
+122
+00:13:24.880 --> 00:13:31.629
+EFREN JUAREZ CASTILLO: hacia atrás. Casi no me voy. Es decir, esta sería más o menos la hora de inicio.
+
+123
+00:13:31.930 --> 00:13:36.210
+EFREN JUAREZ CASTILLO: Quizá una hora antes. Vale, 5 de la tarde para mí acá en México.
+
+124
+00:13:36.350 --> 00:13:41.860
+EFREN JUAREZ CASTILLO: pero en esos serían los tiempos. Vale, bueno, regreso acá a a estas franjas amarillas, que son
+
+125
+00:13:42.030 --> 00:13:54.999
+EFREN JUAREZ CASTILLO: espacios en donde no tenemos actividad, ¿verdad? Y hay un espacio por acá del 25 de enero al 29 de enero, digamos, esta esta semana está libre.
+
+126
+00:13:55.900 --> 00:14:03.260
+EFREN JUAREZ CASTILLO: Entonces para que lo tengamos presente en nuestro calendario ya tenemos 62 personas conectadas. Me da gusto.
+
+127
+00:14:03.900 --> 00:14:13.730
+EFREN JUAREZ CASTILLO: Bueno, lo primero que les voy a pedir, por favor, en la plataforma, configuren su zona horaria, ya
+
+128
+00:14:14.550 --> 00:14:19.140
+EFREN JUAREZ CASTILLO: o sea, ya, por favor, no lo dejen para mañana
+
+129
+00:14:19.290 --> 00:14:26.270
+EFREN JUAREZ CASTILLO: donde se va a configurar esa zona. Me parece que está aquí. No me acuerdo si está en perfil o en preferencias.
+
+130
+00:14:26.820 --> 00:14:30.050
+EFREN JUAREZ CASTILLO: Mhm Sí, está en perfil. Creo.
+
+131
+00:14:30.380 --> 00:14:34.220
+EFREN JUAREZ CASTILLO: Creo que le dan aquí editar perfil. Si no me equivoco.
+
+132
+00:14:34.470 --> 00:14:43.730
+EFREN JUAREZ CASTILLO: y Aq: Aquí, ustedes eligen su es ahí. Déjame. Estuvimos ahí en el
+
+133
+00:14:45.030 --> 00:14:53.060
+EFREN JUAREZ CASTILLO: sexta zona horaria. ¿no? Aquí lo eligen. Vale, yo aquí, digo, América, México? D. F: Me parece que ahí está el asunto.
+
+134
+00:14:53.520 --> 00:14:54.360
+EFREN JUAREZ CASTILLO: ¿vale?
+
+135
+00:14:55.270 --> 00:15:02.290
+EFREN JUAREZ CASTILLO: Entonces este tienen que configurar la la zona horaria. Si ustedes no la configuran.
+
+136
+00:15:02.970 --> 00:15:09.059
+EFREN JUAREZ CASTILLO: ¿qué va a pasar, Pues que las actividades cierran en el horario de España?
+
+137
+00:15:09.300 --> 00:15:23.840
+EFREN JUAREZ CASTILLO: Si se dan cuenta tal vez en nosotros el horario, pues son variación de 3 h, no México, 6, Argentina, 9, y creo que nadie está fuera de ese horario. Tenemos una variación entre nosotros que estamos acá en en América
+
+138
+00:15:23.940 --> 00:15:30.249
+EFREN JUAREZ CASTILLO: de 3 h, No. Pero si ya nos comparamos con España, pues hay una variación, al menos en México son 8 h.
+
+139
+00:15:30.470 --> 00:15:36.049
+EFREN JUAREZ CASTILLO: Entonces, ¿qué pasa, Pues que normalmente las actividades me parece que cierran en hora de España.
+
+140
+00:15:36.320 --> 00:15:42.050
+EFREN JUAREZ CASTILLO: Entonces, si tú no configuras tu zona horaria, pues te puede afectar mucho. Vale.
+
+141
+00:15:42.170 --> 00:15:48.880
+EFREN JUAREZ CASTILLO: ¿vale? Entonces, es importante configurar su zona horaria. Es importantísimo. Lo primero, sale
+
+142
+00:15:49.750 --> 00:15:56.700
+EFREN JUAREZ CASTILLO: esa otra entra zoom con tu cuenta de unir. Por favor, este evítense problemas.
+
+143
+00:15:56.970 --> 00:16:01.859
+EFREN JUAREZ CASTILLO: ¿vale? Entonces a ver acá el salón, las 6
+
+144
+00:16:02.100 --> 00:16:06.329
+EFREN JUAREZ CASTILLO: debajo de país dice son ahora, sí, ya. Gracias. Jesús Vale.
+
+145
+00:16:06.800 --> 00:16:11.000
+EFREN JUAREZ CASTILLO: Otra cuestión. Ustedes pertenecen a un grupo
+
+146
+00:16:11.300 --> 00:16:18.459
+EFREN JUAREZ CASTILLO: y yo puedo ver aquí a los te Tengo mi lista de aquí de participantes, por ejemplo.
+
+147
+00:16:18.920 --> 00:16:21.659
+EFREN JUAREZ CASTILLO: y yo puedo verlos a ustedes por ahí
+
+148
+00:16:21.930 --> 00:16:26.000
+EFREN JUAREZ CASTILLO: por aquí. Están en las listas, pero ustedes tienen un grupo.
+
+149
+00:16:26.120 --> 00:16:32.800
+EFREN JUAREZ CASTILLO: ¿vale? Entonces cada quien, por favor, sea consciente de qué grupo está, qué grupo pertenece? ¿vale?
+
+150
+00:16:33.040 --> 00:16:35.040
+EFREN JUAREZ CASTILLO: Y yo tengo alumnos
+
+151
+00:16:35.420 --> 00:16:45.280
+EFREN JUAREZ CASTILLO: de los grupos, 22 23 27 y 42. Vale, Estos son los grupos que yo atiendo, Entonces es muy importante.
+
+152
+00:16:45.460 --> 00:16:49.809
+EFREN JUAREZ CASTILLO: 22 23 27 y 42. Estos son mis grupos.
+
+153
+00:16:50.340 --> 00:16:57.839
+EFREN JUAREZ CASTILLO: Vale, y y es importante que ustedes sepan de qué grupos son
+
+154
+00:16:58.300 --> 00:17:02.629
+EFREN JUAREZ CASTILLO: y les menciono a qué grupos este están conmigo?
+
+155
+00:17:02.780 --> 00:17:06.179
+EFREN JUAREZ CASTILLO: Porque hay actividad Este.
+
+156
+00:17:06.430 --> 00:17:15.599
+EFREN JUAREZ CASTILLO: ¿Cómo puedes saber este? Esos grupos son siempre el mismo para todos los cursos. Sí, tengo entendido que es el mismo grupo para todos los cursos.
+
+157
+00:17:16.270 --> 00:17:18.890
+EFREN JUAREZ CASTILLO: Mhm: Este
+
+158
+00:17:19.520 --> 00:17:36.600
+EFREN JUAREZ CASTILLO: les les menciono este: cuáles son los Grupos que yo atiendo, porque porque hay actividades en donde puedes, Bueno, tienen que hacer equipo, hay una actividad que es en equipo, ¿no? Entonces en esa actividad en equipo. Ustedes tienen que identificar con quién van a hacer equipo.
+
+159
+00:17:37.070 --> 00:17:37.920
+EFREN JUAREZ CASTILLO: y
+
+160
+00:17:38.180 --> 00:17:54.689
+EFREN JUAREZ CASTILLO: tienes que ser equipo con alguien o de tu grupo o de 1 de estos 4 grupos. Tienes esa libertad. Vale, pero no vaya a ser que que hagan equipo con alguien de del grupo. No sé, 29, por ejemplo, no que no lo atiendo yo.
+
+161
+00:17:55.270 --> 00:17:57.080
+EFREN JUAREZ CASTILLO: Entonces eso no lo puedes hacer.
+
+162
+00:17:58.290 --> 00:18:00.500
+EFREN JUAREZ CASTILLO: Entonces, cuando
+
+163
+00:18:00.740 --> 00:18:12.740
+EFREN JUAREZ CASTILLO: cuando tengan que hacer el equipo, Tienes que ver preguntarle a la persona con la que vas el equipo oye de qué equipo de que grupo eres, ¿vale? Y asegúrense que sea de estos de estos grupos. Por favor.
+
+164
+00:18:12.910 --> 00:18:19.319
+EFREN JUAREZ CASTILLO: vale entonces, pues, para que lo tengamos presente, vale
+
+165
+00:18:19.550 --> 00:18:35.370
+EFREN JUAREZ CASTILLO: la Mi, mi. Normalmente les comparto un drive. Digo, las diapositivas. Yo las voy a subir en plataforma, siempre van a estar ahí. Pero adicionalmente me gusta compartir un drive. Mi link ahorita es diferente y a cambio, por eso no se los paso.
+
+166
+00:18:35.490 --> 00:18:43.449
+EFREN JUAREZ CASTILLO: Este se los voy a actualizar y se los voy a dejar en las diapositivas. Ya ahorita. Todavía no subo estas diapositivas, las subo a plataforma y actualizo este link
+
+167
+00:18:43.730 --> 00:18:49.319
+EFREN JUAREZ CASTILLO: porque este hice una carpeta especial para ustedes. Dale, Entonces ese es el detalle.
+
+168
+00:18:50.870 --> 00:18:58.000
+EFREN JUAREZ CASTILLO: Nos puede mostrar quien está en los grupos. Este va a ser un show, No, ni ni me los ordena por grupos, ni este.
+
+169
+00:18:58.200 --> 00:19:07.669
+EFREN JUAREZ CASTILLO: si quieren, les compartiría una lista después. Si me permiten, descargo un un excel y se los pego por ahí En un like vale ahorita, no se preocupe.
+
+170
+00:19:08.000 --> 00:19:21.500
+EFREN JUAREZ CASTILLO: pero sí me parece una buena una buena opción y yo descargo un excel. Pongo todos los nombres y pongo a qué grupo pertenecen. Y ya para que lo tengan todos ahí este presente ¿vale?
+
+171
+00:19:22.170 --> 00:19:23.010
+EFREN JUAREZ CASTILLO: Bien.
+
+172
+00:19:23.510 --> 00:19:31.700
+EFREN JUAREZ CASTILLO: digo, en plataforma. Está la sección de documentación y ahí voy a subir estas diapositivas y ya una vez que las suba, va a haber un link ahí
+
+173
+00:19:31.850 --> 00:19:43.169
+EFREN JUAREZ CASTILLO: con ese drive. Y en ese drive también van a poder acceder a esas diapositivas y archivos adicionales que luego pongo como esa lista, que me están pidiendo de los de los integrantes de los Grupos para que lo tengan. ¿vale?
+
+174
+00:19:44.210 --> 00:19:49.529
+EFREN JUAREZ CASTILLO: Bueno, otra cosa importante: Cuando ustedes desarrollan una actividad
+
+175
+00:19:51.660 --> 00:19:54.630
+EFREN JUAREZ CASTILLO: o cuando desarrollen un el examen final.
+
+176
+00:19:55.320 --> 00:20:01.229
+EFREN JUAREZ CASTILLO: siempre deben de seguir exactamente el orden de lo que se pide y cómo se pide.
+
+177
+00:20:01.610 --> 00:20:07.009
+EFREN JUAREZ CASTILLO: Si tu actividad dice en esta actividad hay 5 secciones, o bueno, hay 3 secciones.
+
+178
+00:20:07.120 --> 00:20:14.970
+EFREN JUAREZ CASTILLO: Entonces tienes que poner sección. Uno, sección, 2, sección, 3.
+
+179
+00:20:15.300 --> 00:20:23.740
+EFREN JUAREZ CASTILLO: Y si en la sección 1 te dice: primero, contesta la pregunta, 1 pospones. Pregunta 1, respuesta, pregunta 2 respuesta
+
+180
+00:20:24.050 --> 00:20:32.020
+EFREN JUAREZ CASTILLO: ordenado. Por favor, todo como se está pidiendo, sale y este entonces
+
+181
+00:20:32.600 --> 00:20:38.859
+EFREN JUAREZ CASTILLO: ahí les pido de favor, que siempre sean ordenados porque
+
+182
+00:20:39.540 --> 00:20:53.989
+EFREN JUAREZ CASTILLO: a la a la hora de evaluar las actividades, pues se dan cuenta ahorita. Somos 66 en línea, pero son más, entonces el valor, una actividad este para todos implica mucho esfuerzo.
+
+183
+00:20:54.210 --> 00:21:02.470
+EFREN JUAREZ CASTILLO: Y realmente, si luego te entregan algo, este completamente revuelto.
+
+184
+00:21:02.680 --> 00:21:10.300
+EFREN JUAREZ CASTILLO: Este lo más seguro es que haya una falla por ahí y que tal vez la la capitalización registrada no refleje lo que es.
+
+185
+00:21:10.580 --> 00:21:29.370
+EFREN JUAREZ CASTILLO: pero de todas maneras, la rúbrica es clara en que debe haber una orden, entonces yo siempre les pido orden orden en las actividades orden en el examen y siempre indicar esa es la pregunta. Perdón. Esa es la respuesta de tal pregunta. Siempre Ténganlo este: déjenlo presente, Claro.
+
+186
+00:21:30.110 --> 00:21:34.809
+EFREN JUAREZ CASTILLO: Bien, el y aquí vamos a ver cómo accesan las actividades.
+
+187
+00:21:36.040 --> 00:21:55.189
+EFREN JUAREZ CASTILLO: cuántas actividades hay? Tres actividades. Aquí están las fechas de entrega actividad. Uno vale, es búsqueda de rutas en empresa de paquetería. Se entrega el 2 de noviembre. Las Las actividades se entregan en lunes. Vale, Entonces, hay que checar eso, nada más. La cuestión de las zonas horarias.
+
+188
+00:21:55.530 --> 00:22:08.259
+EFREN JUAREZ CASTILLO: Este, la actividad, 2, es una actividad grupal a que esta indicado es una actividad grupal para esta silla, necesitamos equipos. La primera es individual.
+
+189
+00:22:08.420 --> 00:22:12.489
+EFREN JUAREZ CASTILLO: Aquí no hay problema. Es individual. La primera en la segunda
+
+190
+00:22:12.730 --> 00:22:21.310
+EFREN JUAREZ CASTILLO: ya ya es en equipo, ¿no? Entonces como es el equipo, tienes que formar antes tu equipo, ¿no? Y Y cuando digo antes es.
+
+191
+00:22:21.540 --> 00:22:34.379
+EFREN JUAREZ CASTILLO: pues, si se entrega el 7 de diciembre y y más o menos cuando la voy a explicar, pues hay que ir formando el equipo, no este, pues no sé. Tienes a finales. Yo creo, de de octubre, vete formar tu equipo.
+
+192
+00:22:34.890 --> 00:22:38.509
+EFREN JUAREZ CASTILLO: Vale y se entrega el 7 de diciembre
+
+193
+00:22:39.080 --> 00:22:43.869
+EFREN JUAREZ CASTILLO: y la actividad. Tres. Esta actividad se supone que es individual, pero
+
+194
+00:22:43.990 --> 00:23:00.390
+EFREN JUAREZ CASTILLO: luego les damos la oportunidad de que la hagan en equipo. Vale, Entonces si te funcionó en la actividad, 2 tu equipo te lo puedes llevar a la actividad 3, y lo puedes entregar un equipo también. No este, cuando se entrega, pues el 4 de enero. Vale Ahora, ¿cuánto vale cada actividad.
+
+195
+00:23:00.560 --> 00:23:08.560
+EFREN JUAREZ CASTILLO: pues la actividad. Uno vale 5 puntos: la actividad, 2, vale 5 puntos. La actividad 3, vale 4, 5,
+
+196
+00:23:08.930 --> 00:23:18.189
+EFREN JUAREZ CASTILLO: vale, y la asistencia debes registrar al menos 2 asistencias a clases en vivo.
+
+197
+00:23:18.420 --> 00:23:26.109
+EFREN JUAREZ CASTILLO: Y esas 2 asistencias te dan 0, 5, o sea, cada 1 de ellas 0. 25.
+
+198
+00:23:26.280 --> 00:23:33.700
+EFREN JUAREZ CASTILLO: Sí, este 0, 25. Cada una de ellas sale entonces entre las 2, pues ya te dan 0 5.
+
+199
+00:23:34.020 --> 00:23:39.679
+EFREN JUAREZ CASTILLO: Si te das cuenta, esto sumado da 15 puntos. Vale, 15 puntos.
+
+200
+00:23:40.500 --> 00:23:45.369
+EFREN JUAREZ CASTILLO: Pero esta es la evaluación continua.
+
+201
+00:23:45.980 --> 00:23:54.010
+EFREN JUAREZ CASTILLO: ¿es esto más el examen. Ahí está todo a ver si lo vas a dejar bien claro cómo es tu evaluación. Esto más el examen.
+
+202
+00:23:55.190 --> 00:24:09.310
+EFREN JUAREZ CASTILLO: Y en estos 15 puntos estos 15 puntos son los fáciles. Yo te lo digo porque he excitado la materia en varias ocasiones y estos son los puntos fáciles. Por favor, no los desperdicies.
+
+203
+00:24:09.930 --> 00:24:11.629
+EFREN JUAREZ CASTILLO: O sea, esto es lo fácil.
+
+204
+00:24:12.990 --> 00:24:14.230
+EFREN JUAREZ CASTILLO: ¿por qué?
+
+205
+00:24:14.700 --> 00:24:20.170
+EFREN JUAREZ CASTILLO: Porque haz de cuenta que lo máximo que puedes hacer es, o sea.
+
+206
+00:24:20.480 --> 00:24:25.359
+EFREN JUAREZ CASTILLO: con 10 puntos, tú ya tienes el máximo que 7.
+
+207
+00:24:26.680 --> 00:24:29.670
+EFREN JUAREZ CASTILLO: ¿qué pasa si sacas 11 puntos, También tienes 7.
+
+208
+00:24:30.390 --> 00:24:32.939
+EFREN JUAREZ CASTILLO: Si sacas 15 puntos, también tienes. ¿cierto?
+
+209
+00:24:33.470 --> 00:24:37.090
+EFREN JUAREZ CASTILLO: Creo que sí es 7. Si no, Si no me estoy equivocando ahí en el punto, ¿vale?
+
+210
+00:24:37.530 --> 00:24:42.249
+EFREN JUAREZ CASTILLO: Eso quiere decir que realmente tú tienes 5 puntos extras
+
+211
+00:24:43.000 --> 00:24:50.510
+EFREN JUAREZ CASTILLO: porque como extras. Pues sí. Porque si con 10 con 10 puntos de éstos, tú ya sacas lo máximo que son los 7, pues de ahí para arriba son extras, ¿no?
+
+212
+00:24:51.420 --> 00:24:55.180
+EFREN JUAREZ CASTILLO: Entonces, ¿qué pasa si en una actividad perdiste un punto, Pues no pasa nada
+
+213
+00:24:55.510 --> 00:24:57.690
+EFREN JUAREZ CASTILLO: porque de los 15. Puedes sacar 14.
+
+214
+00:24:58.140 --> 00:25:06.199
+EFREN JUAREZ CASTILLO: Y si en otra actividad pediste un punto también. No pasa nada, porque de los 15. Ahora puedes sacar 13, y ahí está 10 que te dan. Los 7, sale
+
+215
+00:25:06.950 --> 00:25:12.559
+EFREN JUAREZ CASTILLO: nada más. No pierdan la oportunidad de sacar esos 10 puntos aquí.
+
+216
+00:25:14.580 --> 00:25:23.800
+EFREN JUAREZ CASTILLO: Así es correcto, puedes sacar 4 4 y 3. Este. Sí, tú aquí sacas 4, tú aquí, sacas 4 y acá sacas 3, y ya sacaste lo máximo, No.
+
+217
+00:25:24.820 --> 00:25:29.939
+EFREN JUAREZ CASTILLO: no más. Tú imagínate todas tus tus este asistencias.
+
+218
+00:25:30.250 --> 00:25:32.950
+EFREN JUAREZ CASTILLO: pues ya serie hasta te pasas, ¿no?
+
+219
+00:25:33.360 --> 00:25:38.929
+EFREN JUAREZ CASTILLO: Es decir, puedes sacar aquí. No sé, 3, 5,
+
+220
+00:25:39.430 --> 00:25:43.429
+EFREN JUAREZ CASTILLO: 4, 4 y 0 5, y tienes lo máximo.
+
+221
+00:25:44.020 --> 00:25:51.420
+EFREN JUAREZ CASTILLO: Vale, Sí, es correcto. Vale, bueno, esa es la parte bonita haces, Dije.
+
+222
+00:25:51.540 --> 00:26:01.529
+EFREN JUAREZ CASTILLO: se puede filtrar. Tenemos equipo de 6 personas. Tenemos equipo de 6 partidos, hasta hay un profesor, No creo que hay un límite, pero ya después eso lo checaremos. Ahorita. No se preocupen
+
+223
+00:26:02.180 --> 00:26:13.500
+EFREN JUAREZ CASTILLO: Cuántas personas por equipo? Creo que máximo son 5, pero no estoy seguro. No tengo, es que esos esos detalles ahorita. Todavía no los tengo, pero en su momento me van, Me van a pasar esa información Vale.
+
+224
+00:26:13.870 --> 00:26:16.359
+EFREN JUAREZ CASTILLO: Entonces ahí ahora no se preocupen
+
+225
+00:26:17.500 --> 00:26:22.000
+EFREN JUAREZ CASTILLO: este. Cuántas personas como mínimo? Creo que sí, mínimo. Son 2.
+
+226
+00:26:23.500 --> 00:26:31.510
+EFREN JUAREZ CASTILLO: pero esto sobre su libertad de clase porque en otra no funciona igual.
+
+227
+00:26:31.650 --> 00:26:38.530
+EFREN JUAREZ CASTILLO: ¿cierto? Dice. Pero esto es sobre. N. No sé a qué te refieres. Santiago es, dice, pero esto
+
+228
+00:26:38.660 --> 00:26:54.200
+EFREN JUAREZ CASTILLO: es sobre su libertad de clase, porque en otras no funciona igual. No sé a qué te refieres con eso tengo entendido que el conteo es igual en todas. Bueno, no sé, ahí dice los puntos extras. Los podemos pasar para el examen final. No.
+
+229
+00:26:54.610 --> 00:26:57.980
+EFREN JUAREZ CASTILLO: Bueno, este está esto ahí. Vale
+
+230
+00:26:59.160 --> 00:27:04.310
+EFREN JUAREZ CASTILLO: la comunicación. ¿cómo vamos a tener la comunicación por foro sale
+
+231
+00:27:04.870 --> 00:27:11.499
+EFREN JUAREZ CASTILLO: este, pues ahorita en las clases. No pueden hacer uso de la voz. Pueden hacer uso de de del chat. No.
+
+232
+00:27:11.650 --> 00:27:13.009
+EFREN JUAREZ CASTILLO: este a
+
+233
+00:27:13.540 --> 00:27:21.349
+EFREN JUAREZ CASTILLO: tenemos foros, sale, no hay mensajes directos al profesor. Por favor, no por los medios institucionales. No tiene que ser. Vale
+
+234
+00:27:21.770 --> 00:27:33.279
+EFREN JUAREZ CASTILLO: este ahora cualquier situación y que ya rebasa mi mi pues mi ámbito, pues, es con su tutor. Vale
+
+235
+00:27:34.250 --> 00:27:46.970
+EFREN JUAREZ CASTILLO: aquí que se pueden tener diferente co profesor, ¿Correcto? En su caso no es, no es así, sale. Yo les doy la clase y yo les corrijo todo hasta el examen aquí y que esto no aplica con ustedes, no. En algunos casos, sí hay de que
+
+236
+00:27:47.190 --> 00:27:58.310
+EFREN JUAREZ CASTILLO: de que pueden tener un profesor que les da la clase y otro profesor que les califica las actividades y, por suerte, para todos ustedes, me parece. Tengo entendido. Yo doy clase y yo calctico actividades, entonces
+
+237
+00:27:58.520 --> 00:28:05.449
+EFREN JUAREZ CASTILLO: que no hay problema dice Profe. Los test que aparecen en la parte de actividades son sólo para practicar. ¿es correcto? No tiene puntuación.
+
+238
+00:28:07.290 --> 00:28:08.260
+EFREN JUAREZ CASTILLO: es correcto?
+
+239
+00:28:08.730 --> 00:28:12.149
+EFREN JUAREZ CASTILLO: Sí, hay hay 3 ahí, pero esos son para practicar inglés.
+
+240
+00:28:13.110 --> 00:28:18.580
+EFREN JUAREZ CASTILLO: Carlos, está bien, van a encontrar diferentes hilos en el foro. Aquí me voy al foro, salen.
+
+241
+00:28:18.860 --> 00:28:29.020
+EFREN JUAREZ CASTILLO: Me voy al foro a ver. Permítame, me voy al Ford, Ok.
+
+242
+00:28:29.850 --> 00:28:36.080
+EFREN JUAREZ CASTILLO: cuáles son los poros que vamos a tener ustedes tienen un
+
+243
+00:28:36.180 --> 00:28:40.609
+EFREN JUAREZ CASTILLO: un foro general que dice: pregúntale a tu profesor efren Juarez castillo.
+
+244
+00:28:40.920 --> 00:28:44.169
+EFREN JUAREZ CASTILLO: Ahí entran y hay vari, Hay varios hilos. No
+
+245
+00:28:44.390 --> 00:28:47.269
+EFREN JUAREZ CASTILLO: hay un hilo sobre dudas generales, o sea.
+
+246
+00:28:47.710 --> 00:28:53.280
+EFREN JUAREZ CASTILLO: dudas generales en la materia. Ahí vale este. Luego
+
+247
+00:28:54.120 --> 00:28:56.669
+EFREN JUAREZ CASTILLO: tenemos un foro de la actividad, 1.
+
+248
+00:28:56.860 --> 00:29:15.790
+EFREN JUAREZ CASTILLO: Tenemos un foro de la actividad. Dos: tenemos un foro de la actividad, 3, Entonces, cuando sean dudas específicamente sobre una de estas actividades: pónganla en el foro. ¿por qué? Porque puede ser la misma duda para otros compañeros, entonces o o información sobre esa actividad, cosas que al final van a estar ahí, ¿no?
+
+249
+00:29:16.270 --> 00:29:17.480
+EFREN JUAREZ CASTILLO: Y luego.
+
+250
+00:29:17.640 --> 00:29:29.799
+EFREN JUAREZ CASTILLO: sobre el examen final, pues aquí hay un foro no que también va. Tenemos a tener para dudas sobre el examen final. Entonces aquí tenemos 3, 4, 5 foros. Bueno, son son 5 hitos. Es un foro, ¿vale?
+
+251
+00:29:30.270 --> 00:29:36.500
+EFREN JUAREZ CASTILLO: Este. Luego tenemos A.
+
+252
+00:29:37.520 --> 00:29:47.530
+EFREN JUAREZ CASTILLO: Tenemos otro foro aquí mismo que dice ejercicios para practicar el examen para el examen. Este es el foro más importante
+
+253
+00:29:47.910 --> 00:29:53.490
+EFREN JUAREZ CASTILLO: en este foro prácticamente yo les voy a poner los ejercicios y
+
+254
+00:29:53.710 --> 00:29:56.640
+EFREN JUAREZ CASTILLO: casi idénticos de los que vieron en el examen.
+
+255
+00:29:57.120 --> 00:30:06.010
+EFREN JUAREZ CASTILLO: o sea, prácticamente si no practicas, es porque no quieres sale aquí. Voy a poner varios hilos, y hasta 1, por ejemplo, un tema que es de lógica.
+
+256
+00:30:06.420 --> 00:30:26.209
+EFREN JUAREZ CASTILLO: obviamente todavía no vemos este tema. Vale la formalización aquí de proporciones, tablas de verdad. Y todo eso pongo un ejercicio aquí resuelto y ya después pongo varios ejercicios para que ustedes los vayan resolviendo aquí en el foro y vayan viendo. Este es sobre lo que resuelven los compañeros. Ahorita. No se preocupen. Este es un tema que no vemos.
+
+257
+00:30:26.280 --> 00:30:32.240
+EFREN JUAREZ CASTILLO: así que, pero bueno, sepan que ahí está que estos son este
+
+258
+00:30:33.340 --> 00:30:37.349
+EFREN JUAREZ CASTILLO: ejercicios para practicar para el examen
+
+259
+00:30:37.670 --> 00:30:41.470
+EFREN JUAREZ CASTILLO: ¿Y por qué lo pongo? Porque he tenido un
+
+260
+00:30:42.720 --> 00:30:44.960
+EFREN JUAREZ CASTILLO: desempeño muy bajo en el examen.
+
+261
+00:30:45.080 --> 00:30:50.019
+EFREN JUAREZ CASTILLO: ¿vale? No les quiero espantar, pero las estadísticas son rectas.
+
+262
+00:30:50.400 --> 00:30:54.729
+EFREN JUAREZ CASTILLO: Vale el examen mínimos. Puedes sacar 5
+
+263
+00:30:55.090 --> 00:31:00.350
+EFREN JUAREZ CASTILLO: si sacas menos de 5 El examen ya no vale, aunque te promedio, está reprobado.
+
+264
+00:31:00.920 --> 00:31:06.050
+EFREN JUAREZ CASTILLO: Entonces más del 50 por 100, sacan menos de 5 en el extranjero.
+
+265
+00:31:06.860 --> 00:31:12.870
+EFREN JUAREZ CASTILLO: entonces no es mi intención espantarlos sólo es darles un dato estadístico que es real.
+
+266
+00:31:13.150 --> 00:31:15.650
+EFREN JUAREZ CASTILLO: Y entonces por eso pongo estos poros.
+
+267
+00:31:15.870 --> 00:31:16.810
+EFREN JUAREZ CASTILLO: ¿para qué,
+
+268
+00:31:17.090 --> 00:31:22.549
+EFREN JUAREZ CASTILLO: pues, para que tengas ejercicios como los que te van a venir en el examen y puedas practicar. Pues a
+
+269
+00:31:22.760 --> 00:31:27.130
+EFREN JUAREZ CASTILLO: ya ahí lo dejo sale y
+
+270
+00:31:28.010 --> 00:31:43.719
+EFREN JUAREZ CASTILLO: sí, o sea la cosa de estos foros, es que ustedes mismos, pues es que aquí está el foro, y precisamente alguien contestará y tú verás verás la respuesta de alguien más. Y le puedo decir, ah, parece que sí, parece que no. Yo Yo opino esto y todo, y entre todos. Te va ahí. Este
+
+271
+00:31:44.790 --> 00:31:56.910
+EFREN JUAREZ CASTILLO: se va nutriendo? ¿no? Pero igual. Y tal vez ya en la clase, retomamos si vemos que nadie resolvió un problema que que no es así. Seguramente sí hay quien lo resuelva.
+
+272
+00:31:57.290 --> 00:32:03.470
+EFREN JUAREZ CASTILLO: Siempre hay entonces, pues ya lo podemos retomar en la clase, pero no veo necesidades realmente
+
+273
+00:32:04.880 --> 00:32:12.850
+EFREN JUAREZ CASTILLO: bueno. Y luego viene el foro dinamizador sale aqui donde dice: foros, dinamización de clases.
+
+274
+00:32:13.080 --> 00:32:22.080
+EFREN JUAREZ CASTILLO: Aquí viene un foro dice foro dinamizador, Efrén Juarez castillo para que la identifique sale Y viene un
+
+275
+00:32:22.140 --> 00:32:35.569
+EFREN JUAREZ CASTILLO: por sesión, por ejemplo, semana 1 viene un problema que que hoy vamos a tocar ¿vale? Y sobre el problema que hoy vamos a tocar, pues aquí está un foro, el dinamizador no, O sea, la idea es, pues, que ustedes
+
+276
+00:32:35.630 --> 00:32:45.529
+EFREN JUAREZ CASTILLO: puedan planteen respuestas ahí También esto los nutre los ayuda a aprender mejor. Cada clase se va poniendo un problema.
+
+277
+00:32:45.810 --> 00:32:58.350
+EFREN JUAREZ CASTILLO: Este no son de los problemas que vienen en el examen. Aquí es nada más problema relacionado con los contenidos, no en el otro. Es un sí. Es muy especial porque ahí sí te pongo problemas como te van a vender un examen.
+
+278
+00:32:58.560 --> 00:33:03.060
+EFREN JUAREZ CASTILLO: Aquí es más de los contenidos de cada una de las sesiones.
+
+279
+00:33:03.550 --> 00:33:10.949
+EFREN JUAREZ CASTILLO: No son obligatorios, pero ahí están, y cada semana vas a tener 1. Entonces ya aquí es al de la semana 1, 2, 3 y 4,
+
+280
+00:33:11.420 --> 00:33:13.670
+EFREN JUAREZ CASTILLO: y va a haber de la siguiente semana.
+
+281
+00:33:14.720 --> 00:33:18.070
+EFREN JUAREZ CASTILLO: Entonces, pues ahí tenemos este
+
+282
+00:33:18.890 --> 00:33:26.870
+EFREN JUAREZ CASTILLO: la la la forma, no de de comunicación de los foros, que ya es lo que lo que aquí le estaba comentando sale
+
+283
+00:33:28.340 --> 00:33:35.810
+EFREN JUAREZ CASTILLO: bueno y la programación, la programación del aula.
+
+284
+00:33:35.970 --> 00:33:45.539
+EFREN JUAREZ CASTILLO: pues es prácticamente lo que yo ya les puse en la de la primera diapositiva donde estaba el el Este, las fechas y todo eso es la programación, ¿no?
+
+285
+00:33:45.650 --> 00:33:46.540
+EFREN JUAREZ CASTILLO: Pero
+
+286
+00:33:46.760 --> 00:34:03.610
+EFREN JUAREZ CASTILLO: pues hay hay una programación en el aula que ustedes pueden descargar que es este Pdf que yo ya lo descargue. Ahí viene de en el aula. Y en base a este Pdf, es como yo hice mi primer diapositiva, donde venían las fechas y que se hacía en cada fecha, ¿no?
+
+287
+00:34:03.750 --> 00:34:21.519
+EFREN JUAREZ CASTILLO: Entonces aquí viene, no semana, semana, 1 del 28 al 2, que es, como sé yo, clase 1, ¿Cuál es el problema? Este problema es el del foro dinamizador, sale. Y si hay alguna actividad, dice aquí, test tema 1, pero dice aquí 0 puntos. O sea, hay test, pero no es para prácticas nada más, no
+
+288
+00:34:21.980 --> 00:34:31.559
+EFREN JUAREZ CASTILLO: semana, Dos: Ahí viene este. Qué se hace semana, 3, Por ejemplo, aquí la semana 3, ustedes se habrán dado cuenta que dice que voy a presentar
+
+289
+00:34:31.820 --> 00:34:33.309
+EFREN JUAREZ CASTILLO: la actividad 1.
+
+290
+00:34:33.920 --> 00:34:41.550
+EFREN JUAREZ CASTILLO: Por eso yo ya en la en la diapositiva sobre en esta diapositiva.
+
+291
+00:34:42.250 --> 00:34:51.160
+EFREN JUAREZ CASTILLO: Por eso. Yo le estaba diciendo aquí presentar actividad 1 en la semana. Tres. ¿por qué? Porque precisamente yo lo saqué de esa programación, ¿no? Entonces esa programación
+
+292
+00:34:52.260 --> 00:34:56.000
+EFREN JUAREZ CASTILLO: es de ustedes. La pueden encontrar
+
+293
+00:34:56.139 --> 00:34:59.279
+EFREN JUAREZ CASTILLO: ahí en la plataforma que dice programación semanal.
+
+294
+00:34:59.650 --> 00:35:09.669
+EFREN JUAREZ CASTILLO: Aquí encuentran este esa programación. La pueden ver en línea, o la pueden descargar en un Pdf. Vale, Aquí la pueden ver en línea, y aquí dice descargar
+
+295
+00:35:10.510 --> 00:35:12.369
+EFREN JUAREZ CASTILLO: también acá está el temario.
+
+296
+00:35:12.500 --> 00:35:21.019
+EFREN JUAREZ CASTILLO: Este, esta parte del temario es donde vienen algunos test. Algunas actividades test pueden ir haciendo
+
+297
+00:35:21.370 --> 00:35:27.419
+EFREN JUAREZ CASTILLO: este. Aquí dice: accede a los temas, pues dan clic. Aquí les va a abrir esto en otra pestaña
+
+298
+00:35:27.800 --> 00:35:30.630
+EFREN JUAREZ CASTILLO: en donde vienen los contenidos. Vale.
+
+299
+00:35:30.940 --> 00:35:36.410
+EFREN JUAREZ CASTILLO: Entonces ustedes aquí tienen 2 opciones. Los pueden ver en línea o los pueden descargar no
+
+300
+00:35:36.620 --> 00:35:39.820
+EFREN JUAREZ CASTILLO: si quieren descargar de todos los temas, pues mira aquí no.
+
+301
+00:35:40.230 --> 00:35:48.090
+EFREN JUAREZ CASTILLO: Pero si quieren ir descargando tema por tema, dicen, no voy a descargar el tema 1, pues le das aquí y te va a descargar un Pdf, donde vienen los contenidos de ese tema.
+
+302
+00:35:48.110 --> 00:36:00.549
+EFREN JUAREZ CASTILLO: Es bueno descargarlos, porque es un material para ustedes no que lo pueden tener, incluso si en un momento. No tienen Internet. Pero tienes un espacio. Puedes leer, pues descargas el Pdf. Yo les recomiendo que lo descarguen
+
+303
+00:36:00.660 --> 00:36:09.680
+EFREN JUAREZ CASTILLO: y lo que puedan checar aquí, pues que lo vea No, Por ejemplo, aquí podemos irnos este tema por tema, no problemas de toma de decisiones
+
+304
+00:36:09.800 --> 00:36:12.620
+EFREN JUAREZ CASTILLO: de este este tema que tenemos por aquí.
+
+305
+00:36:12.930 --> 00:36:22.209
+EFREN JUAREZ CASTILLO: Entonces, este aquí está este problema que vienen los contenidos. Este.
+
+306
+00:36:22.370 --> 00:36:24.470
+EFREN JUAREZ CASTILLO: Entonces puedes hacer la lectura
+
+307
+00:36:24.840 --> 00:36:29.190
+EFREN JUAREZ CASTILLO: este de de estos temas, no que son los temas que vamos a ver hoy, realmente no.
+
+308
+00:36:29.560 --> 00:36:33.650
+EFREN JUAREZ CASTILLO: Y a aquí viene una sección que dice práctica, ¿vale?
+
+309
+00:36:33.760 --> 00:36:49.859
+EFREN JUAREZ CASTILLO: Y aquí en práctica, pues vas a encontrar flashkas, Vas a encontrar preguntas de falso y verdadero Este preguntas de de test caso práctico. Nada de esto te da puntos. ¿vale? Son para que practiques. Entonces tienes ahí eso en la mano.
+
+310
+00:36:50.180 --> 00:36:52.500
+EFREN JUAREZ CASTILLO: aprovechar úsalo. ¿vale?
+
+311
+00:36:53.220 --> 00:36:59.530
+EFREN JUAREZ CASTILLO: Luego tenemos aquí recursos audiovisuales. Estos están interesantes. Son vídeos. Este
+
+312
+00:37:00.040 --> 00:37:11.950
+EFREN JUAREZ CASTILLO: clases específicamente de ciertas temáticas. La verdad es que yo les recomiendo que lo vean. Vale, Aquí vienen los los videos y los puedes ir ir viendo. Vale a
+
+313
+00:37:12.650 --> 00:37:15.800
+EFREN JUAREZ CASTILLO: conforme vayas desarrollando tu materia, pues ir abordando
+
+314
+00:37:16.770 --> 00:37:26.759
+EFREN JUAREZ CASTILLO: por acá están las clases. Este, que es es donde seguramente tienes tu programación de de las clases. Ya está programada la la la siguiente semana.
+
+315
+00:37:26.960 --> 00:37:33.879
+EFREN JUAREZ CASTILLO: Vale, aquí me aparece en hora en hora para mí y en hora en la Ciudad de México, no
+
+316
+00:37:34.220 --> 00:37:44.619
+EFREN JUAREZ CASTILLO: para ti, te aparece otra hora. Seguramente por tu zona horaria, No, esto se actualiza. Entonces ya tienes la del 8 de octubre, la del 15 de octubre ya están programadas, ¿no?
+
+317
+00:37:45.580 --> 00:37:47.749
+EFREN JUAREZ CASTILLO: Y los foros Ya te los platiqué
+
+318
+00:37:48.630 --> 00:37:55.400
+EFREN JUAREZ CASTILLO: actividades y test. Este, pues ya están aquí las actividades. Aquí es donde vas a subir tus actividades.
+
+319
+00:37:55.520 --> 00:38:02.670
+EFREN JUAREZ CASTILLO: Este algunos tests que vienen por aquí, los puedes hacer, pero tienen 0, puntos. ¿no? También sale
+
+320
+00:38:02.830 --> 00:38:11.799
+EFREN JUAREZ CASTILLO: Luego tienes acá documentación que ahorita, todavía no subo nada. Pero precisamente estas primeras diapositivas ahí los voy a subir en documentación. ¿vale?
+
+321
+00:38:12.800 --> 00:38:14.560
+EFREN JUAREZ CASTILLO: Bueno, ¿qué más tenemos
+
+322
+00:38:20.410 --> 00:38:22.620
+EFREN JUAREZ CASTILLO: donde iba por aquí va.
+
+323
+00:38:22.720 --> 00:38:41.080
+EFREN JUAREZ CASTILLO: Bueno, eso también es este programación. ¿no? Aquí dice una clase presencial por semana para los temas de teoría, un laboratorio de 2 h. Ya te lo dije en la semana. Nueve Hay clases de refuerzo en tales semanas, pero es lo que te puse al principio, prácticamente está más destrozado. Al principio vale
+
+324
+00:38:41.600 --> 00:38:57.319
+EFREN JUAREZ CASTILLO: sobre el temario y la programación ya también te la mostré. Cómo está estructurado, pues viene la fecha vienen los temas, La clase, este, cuando hay una clase extra, pues es cuando hay una resolución de la actividad. Ya te lo comenté.
+
+325
+00:38:58.640 --> 00:39:05.520
+EFREN JUAREZ CASTILLO: Bien. Ahora, ¿cómo podrías este a
+
+326
+00:39:06.940 --> 00:39:09.340
+EFREN JUAREZ CASTILLO: cómo podría ser un plan para ti
+
+327
+00:39:09.620 --> 00:39:15.070
+EFREN JUAREZ CASTILLO: para que consigas el objetivo de prepararte en estas temáticas? No.
+
+328
+00:39:15.940 --> 00:39:28.240
+EFREN JUAREZ CASTILLO: Pues el primer punto es las ideas clave. Tú las tienes que leer antes de la clase. El día de hoy, ustedes debieron haber leído ya previo a esta clase. El tema. Uno
+
+329
+00:39:28.540 --> 00:39:33.769
+EFREN JUAREZ CASTILLO: vale, y luego, en el foro viene un problema.
+
+330
+00:39:34.310 --> 00:39:45.619
+EFREN JUAREZ CASTILLO: Entonces, hoy vamos a ver el primer problema. Y para la siguiente clase que lo traigan resuelto, porque al inicio lo vamos a abordar es otra opción, ¿no?
+
+331
+00:39:46.330 --> 00:39:55.830
+EFREN JUAREZ CASTILLO: Entonces la clase, pues la puedes tomar presencial o virtual, yo le recomiendo que esté en la clase presencial, ¿verdad? Pero bueno, depende de sus tiempos. Lo entiendo. Vale
+
+332
+00:39:56.450 --> 00:40:00.500
+EFREN JUAREZ CASTILLO: este también en el foro
+
+333
+00:40:00.960 --> 00:40:10.119
+EFREN JUAREZ CASTILLO: en el foro, pues ver como las ideas se aplican al problema que se proponga en el foro dinamizador que yo les comentaba comentar en el foro.
+
+334
+00:40:10.480 --> 00:40:20.579
+EFREN JUAREZ CASTILLO: pues si no accedes a la clase en directo, pues acceder a la grabación de la clase. ¿sale hacer los ejercicios que se solicitan. Por favor.
+
+335
+00:40:20.990 --> 00:40:39.440
+EFREN JUAREZ CASTILLO: a veces vamos a trabajar con software, con programa con código. Se jugar, no tienes código, pues juega le muévele. No pasa nada. La cosa es que practiques sale buscar en Internet información adicional, consultar bibliografía, hacer los tests que están ahí para que practiques. Vale.
+
+336
+00:40:39.600 --> 00:40:49.309
+EFREN JUAREZ CASTILLO: Esto es lo que lo que se recomienda, no, entonces Este, pues es una guía no de de como esperamos que vayas realizando estas actividades
+
+337
+00:40:50.640 --> 00:40:52.690
+EFREN JUAREZ CASTILLO: y.
+
+338
+00:40:53.800 --> 00:41:00.759
+EFREN JUAREZ CASTILLO: bien importante, las actividades comienzan la semana de presentación que decía cuando yo presento la actividad, pues ahí comienza Vale.
+
+339
+00:41:01.810 --> 00:41:12.289
+EFREN JUAREZ CASTILLO: antes de esa semana, pues no realizan la actividad, porque los temas están sujetos a revisiones. ¿puede haber alguna corrección, Por favor, no las hagan antes, sale
+
+340
+00:41:13.340 --> 00:41:21.359
+EFREN JUAREZ CASTILLO: Tengo un máximo de 3 semanas para corregir la actividad, y yo trataré de hacerlo antes realmente al menos
+
+341
+00:41:21.760 --> 00:41:26.429
+EFREN JUAREZ CASTILLO: máximo. Yo creo 2 semanas. Me voy a tardar con dónde ha apurado, sino una semana.
+
+342
+00:41:26.690 --> 00:41:29.090
+EFREN JUAREZ CASTILLO: Tengo 3, pero lo voy a hacer. Vale.
+
+343
+00:41:29.320 --> 00:41:33.410
+EFREN JUAREZ CASTILLO: la actividad. Uno es individual, ya decíamos 2, es grupal, la 3 individual.
+
+344
+00:41:33.710 --> 00:41:38.580
+EFREN JUAREZ CASTILLO: Pero si los este, si quieres la 3, puedes entregar en equipo, sale
+
+345
+00:41:40.160 --> 00:41:57.120
+EFREN JUAREZ CASTILLO: ya decíamos la actividad, 1 se presenta en semana 3 es la 12 en 8, la 3 en 10. Este se entrega en en las 6, en la 11 y en la 13 ya te puse las fechas. La L significa que son los lunes. Vale, Y la resolución, pues es: esta semana sale
+
+346
+00:41:57.690 --> 00:42:05.580
+EFREN JUAREZ CASTILLO: en semana nueva está el laboratorio, y en semana 10, la sesión de examen, no para hacer examen, sino para explicar
+
+347
+00:42:05.780 --> 00:42:12.589
+EFREN JUAREZ CASTILLO: cómo va a venir el examen. El examen está en la semana 16. Esta es la diapositiva más importante que
+
+348
+00:42:13.300 --> 00:42:16.669
+EFREN JUAREZ CASTILLO: quiero y que tengas presente. Por favor.
+
+349
+00:42:17.160 --> 00:42:25.580
+EFREN JUAREZ CASTILLO: esta diapositiva no la pierdas. Y si algo no me entiendes aquí, por favor pídeme que te lo explique con todo gusto. ¿vale?
+
+350
+00:42:25.830 --> 00:42:34.620
+EFREN JUAREZ CASTILLO: Entonces este, fíjese, yo ya me había equivocado entonces a anteriormente que te dije, te dije, si sacas 10,
+
+351
+00:42:35.050 --> 00:42:44.109
+EFREN JUAREZ CASTILLO: tienes un 7, ¿no? Si sacas, 10, tienes un 4. Dale. Le dije, no, la La evaluación Continua Suma 15 puntos, ¿verdad?
+
+352
+00:42:44.300 --> 00:42:50.250
+EFREN JUAREZ CASTILLO: Entonces, si sacas 10 de los Quince, tienes 4. ¿qué pasa si sacas 11, pues también tienes 4.
+
+353
+00:42:50.700 --> 00:42:54.339
+EFREN JUAREZ CASTILLO: Y si sacas 15, pues también tienes 4. Sale.
+
+354
+00:42:54.460 --> 00:42:59.170
+EFREN JUAREZ CASTILLO: Entonces yo Sa. Anteriormente te había dicho 7, no 7. Es 4 perdón, disculpa.
+
+355
+00:42:59.720 --> 00:43:09.609
+EFREN JUAREZ CASTILLO: Este lo que pasa es que también doy en otras en u n I, F, pero en otros espacios y cambia un poquito, pero no en el mismo master Aclaro que no piensen que
+
+356
+00:43:10.020 --> 00:43:20.979
+EFREN JUAREZ CASTILLO: diferente ¿vale? Entonces, son 2 momentos evaluación continua. 40 por 100 y el examen que sería la la evaluación sumatoria. El 60 por 100
+
+357
+00:43:22.460 --> 00:43:30.919
+EFREN JUAREZ CASTILLO: Batli, entonces de los 15 puntos se cortan 10, Es decir, si tú sacas 10 puntos, tienes 4.
+
+358
+00:43:31.380 --> 00:43:37.450
+EFREN JUAREZ CASTILLO: nada más que aquí es donde viene el problema.
+
+359
+00:43:37.880 --> 00:43:47.559
+EFREN JUAREZ CASTILLO: Las actividades te suman 14 5 puntos salen los otros 0. Cinco son de las 2 asistencias a clases a
+
+360
+00:43:47.640 --> 00:44:00.330
+EFREN JUAREZ CASTILLO: en directo, y tienes que tener más del 90 por 100 del tiempo de asistencia, porque se mide, es decir, no, no. Si tú entras a una clase en directo y te quedas 15 min, nada más y te vas, no te van a poner la asistencia. Entonces aguas con eso.
+
+361
+00:44:01.190 --> 00:44:13.320
+EFREN JUAREZ CASTILLO: Ahora, en cuanto a las actividades que sabemos que son 3 actividades. Sólo cuentan si tienes más de 5. O sea, estas actividades se van a puntuar a 10 vale
+
+362
+00:44:13.590 --> 00:44:19.510
+EFREN JUAREZ CASTILLO: tú, cada cada una de estas actividades. Tú vas a tener una calificación, y esa calificación está de 0 a 10. No.
+
+363
+00:44:19.830 --> 00:44:27.309
+EFREN JUAREZ CASTILLO: ¿qué pasa si tú sacaste 4, 99 tienes 0, O sea, no te cuento.
+
+364
+00:44:28.550 --> 00:44:36.460
+EFREN JUAREZ CASTILLO: entonces la actividad mínimo, tienes que sacar 5. Y obviamente, tirarle arriba. No vale.
+
+365
+00:44:36.700 --> 00:44:42.910
+EFREN JUAREZ CASTILLO: ¿qué pasa si entregas tarde la actividad 0 hay este.
+
+366
+00:44:43.250 --> 00:44:53.969
+EFREN JUAREZ CASTILLO: Hoy tuvimos una reunión, y parece que es, quedó claro que no hay este que bien me puedes dar chance de entregar la tarea tarde? Creo que no.
+
+367
+00:44:54.450 --> 00:44:59.949
+EFREN JUAREZ CASTILLO: Entonces primero, yo no lo puedo hacer. Para mí, se cierra la plataforma y yo no hay forma de que te pueda aterrizar eso.
+
+368
+00:45:00.370 --> 00:45:07.879
+EFREN JUAREZ CASTILLO: Segunda, si tú dices, no, Pues es que pasó esto lo otro aquello. Por favor, eviten eso. Porque va a ser difícil. Sale
+
+369
+00:45:08.560 --> 00:45:14.689
+EFREN JUAREZ CASTILLO: si este si hay una actividad que se entrega con plagio, pues obviamente tiene 0. Vale.
+
+370
+00:45:15.380 --> 00:45:19.460
+EFREN JUAREZ CASTILLO: qué pasa con la actividad grupal, pues todos tienen la misma nota.
+
+371
+00:45:20.190 --> 00:45:28.960
+EFREN JUAREZ CASTILLO: Sale salvo que se reporte de manera anticipada algo nuevo, equivalente. Pero digo, si van a hacer una actividad en equipo.
+
+372
+00:45:30.230 --> 00:45:32.630
+EFREN JUAREZ CASTILLO: pues o participan o no lo notan.
+
+373
+00:45:32.750 --> 00:45:40.260
+EFREN JUAREZ CASTILLO: Es lo mejor. ¿no? Si no participa alguien, no, Pero hay que indicar antes para que lo citen del equipo.
+
+374
+00:45:40.530 --> 00:45:45.949
+EFREN JUAREZ CASTILLO: por eso. Cuando hagan equipos, chequen esa parte que tenga la menos buena comunicación con esa persona. Vale.
+
+375
+00:45:46.360 --> 00:45:59.690
+EFREN JUAREZ CASTILLO: porque ya después en la actividad, tú le escribes, le escribes y no te contesta. Entonces tienes que ver que lo saquen de tu equipo antes de que entregues la calificación, porque si no lo sacan de tu equipo les va a contar también. Vale, entonces ese punto.
+
+376
+00:46:01.000 --> 00:46:11.820
+EFREN JUAREZ CASTILLO: Mhm dice que es necesario que todos del equipo entreguen la actividad, sí
+
+377
+00:46:12.230 --> 00:46:16.539
+EFREN JUAREZ CASTILLO: cuando hay una actividad en equipo. Si somos 3,
+
+378
+00:46:16.730 --> 00:46:22.719
+EFREN JUAREZ CASTILLO: hicimos la misma actividad, están los 3 en la portada. Los 3 trabajaron igual y todo ¿no?
+
+379
+00:46:22.850 --> 00:46:26.840
+EFREN JUAREZ CASTILLO: Pero el 1, si lo sube el 2, si lo sube y el 3 no lo sube
+
+380
+00:46:26.990 --> 00:46:28.330
+EFREN JUAREZ CASTILLO: tiene 0, el 3
+
+381
+00:46:29.350 --> 00:46:34.270
+EFREN JUAREZ CASTILLO: oiga, pero el 1 y el 2 sí lo entregaron. Y ahí la portada dice que yo estoy, sí,
+
+382
+00:46:34.380 --> 00:46:41.489
+EFREN JUAREZ CASTILLO: pero yo no puedo ponerte una clasificación. Si tú no tienes el producto en plataforma, no hay forma. Es imposible para mí,
+
+383
+00:46:41.750 --> 00:46:48.480
+EFREN JUAREZ CASTILLO: entonces cada 1 sube la actividad en
+
+384
+00:46:49.320 --> 00:47:07.830
+EFREN JUAREZ CASTILLO: dice eso. Es porque la nota máxima son 4 para las cantidades y 6 para las notas. Por eso el 40 por 100. 60, la máxima nota y la máxima nota es 10, Sí, la máxima nota es 10. No sé a qué te refieres en la máxima nota, pues si no este 60 y 40, pues, o sea, todo esto te da el 10, No.
+
+385
+00:47:08.310 --> 00:47:14.650
+EFREN JUAREZ CASTILLO: Esto te da un 4, y esto te da un 6, si más dan 10. Vale y
+
+386
+00:47:15.050 --> 00:47:21.509
+EFREN JUAREZ CASTILLO: profe de fina plagio, pues que entreguen la la 2 personas la misma actividad.
+
+387
+00:47:21.980 --> 00:47:25.379
+EFREN JUAREZ CASTILLO: este eso, pero en la rúbrica también viene detallados
+
+388
+00:47:26.240 --> 00:47:29.970
+EFREN JUAREZ CASTILLO: con cuánto se aprueban las materias. Punto.
+
+389
+00:47:31.000 --> 00:47:40.790
+EFREN JUAREZ CASTILLO: Buen punto. Me parece que se aprueban con es, es es 7 o 6 no me acuerdo, vale, vale.
+
+390
+00:47:41.740 --> 00:47:45.429
+EFREN JUAREZ CASTILLO: pero yo nada más Le comenta algo, por favor.
+
+391
+00:47:46.890 --> 00:47:51.059
+EFREN JUAREZ CASTILLO: o sea, el detalle efren dónde está el problema realmente?
+
+392
+00:47:51.880 --> 00:47:57.990
+EFREN JUAREZ CASTILLO: ¿por qué reprueban los alumnos, Los alumnos lo prueban. Por esto.
+
+393
+00:48:03.210 --> 00:48:06.599
+EFREN JUAREZ CASTILLO: Este es el motivo por el cual tengo mucha reproducción.
+
+394
+00:48:08.490 --> 00:48:21.660
+EFREN JUAREZ CASTILLO: ¿por qué, si tú haces el examen y sacaste 4, 8, tiene sed prácticamente en sale
+
+395
+00:48:22.570 --> 00:48:26.330
+EFREN JUAREZ CASTILLO: o sea, es necesario que superes el 5 del examen.
+
+396
+00:48:27.090 --> 00:48:33.549
+EFREN JUAREZ CASTILLO: Entonces, por experiencia, les puedo decir que más del 50 por 100 superan el 5.
+
+397
+00:48:34.900 --> 00:48:45.049
+EFREN JUAREZ CASTILLO: Entonces preocúpense por el examen. Sacar más de 5 a un punto, ese, o sea, si tienes algo
+
+398
+00:48:45.380 --> 00:48:56.340
+EFREN JUAREZ CASTILLO: que cuidar en esta materia es que saques más de 5 en el examen Ahora, obviamente.
+
+399
+00:48:57.540 --> 00:49:04.250
+EFREN JUAREZ CASTILLO: si tú vamos a suponer que sacas 5. Cinco. Bueno, 5 ya te cuenta sale si sacas 5, pues esto equivale a un
+
+400
+00:49:04.780 --> 00:49:05.650
+EFREN JUAREZ CASTILLO: 3.
+
+401
+00:49:05.910 --> 00:49:10.480
+EFREN JUAREZ CASTILLO: Aquí estamos, asegúrate de que acá
+
+402
+00:49:10.820 --> 00:49:16.990
+EFREN JUAREZ CASTILLO: es que acá en evaluación continua, pues tienes 15 puntos. O sea, yo creo que si no sacas aquí los 4,
+
+403
+00:49:19.020 --> 00:49:25.679
+EFREN JUAREZ CASTILLO: este algo hiciste mal porque saques, los 4 necesitas 10 de los 15.
+
+404
+00:49:27.360 --> 00:49:33.749
+EFREN JUAREZ CASTILLO: ¿qué pasa si Acá no sacas los 4 Sacas Tres, No hay problema. Tres más 3. Nos das 6, ya pasaste sin problema.
+
+405
+00:49:34.280 --> 00:49:35.940
+EFREN JUAREZ CASTILLO: Vale, no hay problema.
+
+406
+00:49:36.360 --> 00:49:40.980
+EFREN JUAREZ CASTILLO: Entonces el punto aquí es que en el examen saques
+
+407
+00:49:41.610 --> 00:49:50.050
+EFREN JUAREZ CASTILLO: 5 o más de 5 ahora hay 2 oportunidades, una ordinaria y una extraordinaria. Sí, pero la extraordinaria Te la van a aplicar
+
+408
+00:49:50.550 --> 00:49:52.739
+EFREN JUAREZ CASTILLO: hasta septiembre del año que viene.
+
+409
+00:49:54.640 --> 00:50:00.330
+EFREN JUAREZ CASTILLO: O sea. No, ¿No creas que este cuándo? Cuándo es el examen ordinario?
+
+410
+00:50:00.730 --> 00:50:03.240
+EFREN JUAREZ CASTILLO: No, No, no lo tengo aquí? Este.
+
+411
+00:50:03.660 --> 00:50:06.340
+EFREN JUAREZ CASTILLO: Bueno, va a ser más fácil que me salga de aquí
+
+412
+00:50:06.600 --> 00:50:09.739
+EFREN JUAREZ CASTILLO: y y me vaya directo aquí a esta.
+
+413
+00:50:10.110 --> 00:50:15.140
+EFREN JUAREZ CASTILLO: Cuándo es el examen ordinario en febrero, sale
+
+414
+00:50:15.480 --> 00:50:18.180
+EFREN JUAREZ CASTILLO: o sea, febrero de 2 027 es el examen.
+
+415
+00:50:19.890 --> 00:50:26.439
+EFREN JUAREZ CASTILLO: ¿qué pasa si lo repruebas? ¿tienes chances de hacerlo en extraordinario cuando el extraordinario hasta septiembre más o menos
+
+416
+00:50:26.600 --> 00:50:34.239
+EFREN JUAREZ CASTILLO: vale. Entonces no creas que a la semana que viene o a los 15 días ¿no? Y eso es mucho tiempo, realmente no.
+
+417
+00:50:34.530 --> 00:50:37.410
+EFREN JUAREZ CASTILLO: entonces. Y y Chile, puedo decir
+
+418
+00:50:37.840 --> 00:50:42.470
+EFREN JUAREZ CASTILLO: que si el porcentaje es alto y en extraordinario es igual más o menos.
+
+419
+00:50:43.490 --> 00:50:56.120
+EFREN JUAREZ CASTILLO: entonces este Sí, para mí es muy, muy importante. O sea, les comento. Esto no es mi intención espantarlo en nada. Si es mi intención, pues que que quede claro de dónde puede sacar puntos.
+
+420
+00:50:56.530 --> 00:50:58.850
+EFREN JUAREZ CASTILLO: de dónde puedes sacar puntos.
+
+421
+00:50:59.230 --> 00:51:05.729
+EFREN JUAREZ CASTILLO: Digo, estos están regalando, o sea, cumplenlos, Sí, o sí,
+
+422
+00:51:06.050 --> 00:51:08.839
+EFREN JUAREZ CASTILLO: esos ya están regalados. Nada más asiste. Y ya.
+
+423
+00:51:10.360 --> 00:51:21.000
+EFREN JUAREZ CASTILLO: Y de estos, pues asegúrate de los 14. Punto 5, pues asegúrate 9, punto, 5, ¿
+
+424
+00:51:21.430 --> 00:51:24.760
+EFREN JUAREZ CASTILLO: Y con eso ya tienes ahí el 4 sin problema.
+
+425
+00:51:25.030 --> 00:51:27.390
+EFREN JUAREZ CASTILLO: Entonces esa es la parte fácil.
+
+426
+00:51:27.530 --> 00:51:29.969
+EFREN JUAREZ CASTILLO: La parte difícil es el examen. ¿vale?
+
+427
+00:51:31.010 --> 00:51:32.130
+EFREN JUAREZ CASTILLO: Mhm
+
+428
+00:51:32.740 --> 00:51:39.990
+EFREN JUAREZ CASTILLO: dice aquí, al menos el 75 por 100 del tiempo que estés conectado no te vayas al 75, por favor, vete al 95
+
+429
+00:51:41.550 --> 00:51:46.290
+EFREN JUAREZ CASTILLO: dale de más. Por favor, siempre sale este.
+
+430
+00:51:46.800 --> 00:51:54.669
+EFREN JUAREZ CASTILLO: que no tengo claro en cuanto la nota de aprobación. Qué pena este? Pues? Mira, Me parece que es 5, pero
+
+431
+00:51:54.810 --> 00:52:01.420
+EFREN JUAREZ CASTILLO: realmente es lo de menos esa parte, ¿no? O sea, realmente, o sea, es que puedes decir. Ah, pues aquí saco 4
+
+432
+00:52:01.530 --> 00:52:07.310
+EFREN JUAREZ CASTILLO: y acá saco 1. Y ya pasé, no, no pasas porque aquí
+
+433
+00:52:07.590 --> 00:52:16.399
+EFREN JUAREZ CASTILLO: aquí para pasar necesitas mínimo 5. Y si aquí sacas 5 aquí, sacaste 3, así nos damos cuenta.
+
+434
+00:52:18.150 --> 00:52:24.290
+EFREN JUAREZ CASTILLO: Entonces, si de los 4 aquí sacas 2 a las.
+
+435
+00:52:24.890 --> 00:52:33.950
+EFREN JUAREZ CASTILLO: pero ese no es el tema. Aquí tienes 4 puntos que los obtienes con 10 y tienes 15 puntos, tienes 5 puntos extras aprovéchalo.
+
+436
+00:52:34.340 --> 00:52:38.200
+EFREN JUAREZ CASTILLO: o sea eso a lo que quiero llegar sale este
+
+437
+00:52:38.360 --> 00:52:55.909
+EFREN JUAREZ CASTILLO: para el examen. Hay un test, pues el examen es escrito. Bueno, es escrito en línea. Ya veremos. Ahorita. Sale el examen saco más de 5 y con esa nota no queda aprobada la asignatura. Puedo participar en extraordinario para intentar sacar mayor nota este
+
+438
+00:52:56.770 --> 00:53:01.419
+EFREN JUAREZ CASTILLO: sí. O sea, si el examen sacaste vamos a suponer que hiciste examen sacaste 6.
+
+439
+00:53:01.970 --> 00:53:07.950
+EFREN JUAREZ CASTILLO: Pensamos, no sé, pensamos, este sí. Sacaste. Sacaste 8, no 8, equivale a 4
+
+440
+00:53:08.640 --> 00:53:15.160
+EFREN JUAREZ CASTILLO: haber sido muy mal acá para que no pases, eso es muy raro. Eso es algo rarísimo. No lo he visto claro
+
+441
+00:53:15.960 --> 00:53:28.719
+EFREN JUAREZ CASTILLO: en el calendario. Dice que exámenes extraordinarios son del o 9 al 11 de julio. Ah, pues entonces, si ya lo estás fíjate ese dato. No lo he sacado. Pero si dice ya que es de julio, es de días. Seguramente sale.
+
+442
+00:53:28.770 --> 00:53:36.429
+EFREN JUAREZ CASTILLO: pero digo, julio, agosto, septiembre, pues más o menos. Por eso, bueno, como yo reviso por septiembre, pero sí creo que fueron en agosto. Esto
+
+443
+00:53:36.870 --> 00:53:38.780
+EFREN JUAREZ CASTILLO: vale, pero yo organizó después
+
+444
+00:53:39.650 --> 00:53:50.570
+EFREN JUAREZ CASTILLO: en 10 asistencias, tendríamos 2,5, si no 2 asistencias, nada más, Pero así están todos. Este sólo hay punto 5 por asistencia. ¿es correcto? Así dice la diapositiva. Bueno.
+
+445
+00:53:50.960 --> 00:53:55.919
+EFREN JUAREZ CASTILLO: Bueno, esto es Esta es la diapositiva más importante. Espero que te haya quedado claro esto.
+
+446
+00:53:56.350 --> 00:54:01.519
+EFREN JUAREZ CASTILLO: El examen necesitas 5. Si sacas 4, 8,
+
+447
+00:54:01.700 --> 00:54:08.500
+EFREN JUAREZ CASTILLO: estás reprobado, no importa que acá. Haya sacado 4. Dices, ah, pero saqué 4. Acá. Y si me da, no
+
+448
+00:54:08.890 --> 00:54:11.029
+EFREN JUAREZ CASTILLO: por regla, no puedes sacarme un 5.
+
+449
+00:54:12.780 --> 00:54:20.739
+EFREN JUAREZ CASTILLO: Bien, este esta clase cuenta, no cada clase. Así sea de una hora de 3 h, vale una asistencia.
+
+450
+00:54:21.530 --> 00:54:22.270
+EFREN JUAREZ CASTILLO: ¿vale?
+
+451
+00:54:22.930 --> 00:54:40.090
+EFREN JUAREZ CASTILLO: No le no le regateen. Por favor, ya estamos pensando, no desde ahorita. Ya es que esta clase llevo 2. No le regateen. Por favor, yo los invito. No le regateen si desde un principio le estamos regateando, les estoy diciendo que que el 50 por 100 reprueba el examen y le estamos regateando.
+
+452
+00:54:40.160 --> 00:54:57.930
+EFREN JUAREZ CASTILLO: No le busqué, vale este. Bueno, la actividad 1 es búsqueda. Este es un tema individual. Es en un laberinto prácticamente buscar meter un algoritmo de búsqueda hacer que esta cosita, este agente llegue a su objetivo, no
+
+453
+00:54:57.960 --> 00:55:01.940
+EFREN JUAREZ CASTILLO: que aborda los temas 4 y 5, principalmente, no
+
+454
+00:55:02.560 --> 00:55:10.869
+EFREN JUAREZ CASTILLO: el el la actividad. Dos. Aquí ya hablamos del lenguaje Pdl, que es un lenguaje de planificación.
+
+455
+00:55:11.010 --> 00:55:18.429
+EFREN JUAREZ CASTILLO: Este, pues, es una actividad grupal. Aquí es importante antes. Tener el laboratorio por el lenguaje es un lenguaje
+
+456
+00:55:19.010 --> 00:55:23.340
+EFREN JUAREZ CASTILLO: que lo que más les da problemas realmente en el examen es esto.
+
+457
+00:55:23.690 --> 00:55:31.909
+EFREN JUAREZ CASTILLO: pero de, o sea, ya te dije que lo más difícil es el examen, pero lo más complicado en ese examen es
+
+458
+00:55:32.110 --> 00:55:49.940
+EFREN JUAREZ CASTILLO: esta actividad. Háganla ustedes entiéndanla ustedes, porque es ilógico, no de que entregamos esa actividad y la hacemos muy bien, la entregamos muy bien y el día del examen. No sabemos nada de pede de él. ¿qué pasó? Pues seguramente nos apoyó una guía o algo así y no aprendimos y entregamos algo que no conocemos. Entonces.
+
+459
+00:55:50.060 --> 00:55:53.470
+EFREN JUAREZ CASTILLO: aprendan Pdle, por favor, porque ya el examen ahí nos va a ayudar.
+
+460
+00:55:53.880 --> 00:55:57.280
+EFREN JUAREZ CASTILLO: Este principalmente aborda temas 7 y 8.
+
+461
+00:55:57.660 --> 00:55:59.699
+EFREN JUAREZ CASTILLO: Y luego la actividad. Tres.
+
+462
+00:55:59.870 --> 00:56:09.049
+EFREN JUAREZ CASTILLO: pues es una comparativa. Vale, aquí. Son varios problemas, varios planificadores y tienen que redactar prácticamente un artículo científico, ¿no?
+
+463
+00:56:09.160 --> 00:56:15.250
+EFREN JUAREZ CASTILLO: Este. Bueno, el modelo de un artículo y científico tal vez no toda la formalidad, pero más o menos así,
+
+464
+00:56:15.630 --> 00:56:21.090
+EFREN JUAREZ CASTILLO: esas son las 3 actividades que tenemos. Vale, entonces
+
+465
+00:56:21.590 --> 00:56:39.019
+EFREN JUAREZ CASTILLO: en las actividades, pues tienes que descargar el material que tiene las instrucciones que yo te voy a explicar en clase, pero descárgalo empieza a leer, sale y tienes que este, o sea, viene viene el el documento, y luego viene algún Sip que puede tener código o cosas así. Sale.
+
+466
+00:56:39.180 --> 00:56:41.950
+EFREN JUAREZ CASTILLO: Y lo más importante, viene una rúbrica.
+
+467
+00:56:42.710 --> 00:56:44.109
+EFREN JUAREZ CASTILLO: La rúbrica
+
+468
+00:56:44.470 --> 00:56:54.820
+EFREN JUAREZ CASTILLO: préstale, atención a la rúbrica, porque la rúbrica ya te está diciendo. Yo lo que pido de favor que hagan antes de que me envíes una actividad calificate tú con la ruta.
+
+469
+00:56:55.040 --> 00:56:59.639
+EFREN JUAREZ CASTILLO: O sea, es bien fácil. Es bien fácil que tú te puedas calificar con la rúbrica. Entonces hay
+
+470
+00:56:59.890 --> 00:57:11.159
+EFREN JUAREZ CASTILLO: para que ya no estés pensando de de de qué voy a sacar, ¿no? O sea, pensemos la primera actividad. Actividad. Uno aquí está la la rúbrica de la actividad. Entonces.
+
+471
+00:57:11.830 --> 00:57:20.399
+EFREN JUAREZ CASTILLO: pues tú descárgate esta actividad. Y ya antes de que me entregues la actividad, porque esto es lo fácil dale antes Este
+
+472
+00:57:20.860 --> 00:57:29.399
+EFREN JUAREZ CASTILLO: descárgate, esta rúbrica y evaluate, evalúate tú con esa rúbrica.
+
+473
+00:57:29.610 --> 00:57:34.430
+EFREN JUAREZ CASTILLO: Y ya vas a tener más o menos idea de de de cómo pudiera estar tú.
+
+474
+00:57:35.310 --> 00:57:39.840
+EFREN JUAREZ CASTILLO: Tu tu puntuación no mira. Esta es la rúbrica
+
+475
+00:57:41.010 --> 00:57:49.720
+EFREN JUAREZ CASTILLO: de la primera actividad. El primer punto aquí son las penalizaciones sale. O sea esto
+
+476
+00:57:50.110 --> 00:58:00.290
+EFREN JUAREZ CASTILLO: esto que tenemos aquí, yo te diría: mira, lo pongo en rojo. Esto es lo que te quita puntos, O sea, esto no te da puntos. Te los quitas son negativos, No, no.
+
+477
+00:58:00.600 --> 00:58:08.299
+EFREN JUAREZ CASTILLO: Por ejemplo, aquí dice aquí, no vamos a suponer que
+
+478
+00:58:08.610 --> 00:58:11.180
+EFREN JUAREZ CASTILLO: aquí, lo que debe destacar es 0
+
+479
+00:58:11.290 --> 00:58:26.190
+EFREN JUAREZ CASTILLO: porque, como sea casero, si tienes una memoria en formato, correcto, calibre o similar, 12 puntos interlineado formato de entrega exclusivamente. P. D. F, No me lo vais a enviar en Word. Por favor, sale estructura clara
+
+480
+00:58:26.580 --> 00:58:29.670
+EFREN JUAREZ CASTILLO: lo que te decía estructura clara en orden
+
+481
+00:58:30.290 --> 00:58:37.170
+EFREN JUAREZ CASTILLO: y dice, 3 secciones. Tres secciones. Tres preguntas, 3 preguntas, 3 respuestas: estructura clave. Dale
+
+482
+00:58:37.400 --> 00:58:39.860
+EFREN JUAREZ CASTILLO: porque eso se evalúa, ¿vale.
+
+483
+00:58:40.690 --> 00:58:54.540
+EFREN JUAREZ CASTILLO: que permite evaluar, según los criterios de la rúbrica extensión no superior a 8 páginas. Te dice, no superior. No te pases de 8 páginas. La extensión no incluye carátula de apenas. ¿qué pasa si no cumples esto? Pues a
+
+484
+00:58:54.690 --> 00:59:06.019
+EFREN JUAREZ CASTILLO: ya vamos, no memoria, formato correcto, o sea, Pdf, con estructura clara que permite evaluar, según criterios de la rúbrica con extensión superior a 8, o sea, me entregaste 9 páginas.
+
+485
+00:59:06.220 --> 00:59:12.340
+EFREN JUAREZ CASTILLO: pum ya perdiste punto, 5 gratis.
+
+486
+00:59:12.940 --> 00:59:28.870
+EFREN JUAREZ CASTILLO: dale nada más. Por eso no, o sea, entregaste 9, 10, hasta 12. Vale, ¿Qué pasa acá. Si te vas a este lado. No memoria en formato correcto. Habla extensión superior a 12 páginas. Me entregas a 13 páginas, pues ya perdiste 1 aquí menos 1 no.
+
+487
+00:59:28.920 --> 00:59:37.720
+EFREN JUAREZ CASTILLO: y así sucesivamente, este sobre el uso de la I a ese segundo punto que aquí quita puntos, por ejemplo, la respuesta de la actividad a
+
+488
+00:59:37.940 --> 00:59:42.619
+EFREN JUAREZ CASTILLO: se ha realizado mediante guías sin elaboración propia o con
+
+489
+00:59:42.900 --> 00:59:48.489
+EFREN JUAREZ CASTILLO: o sin declaración de uso menos 10. O sea haces esto aquí y pues ya tuviste 0.
+
+490
+00:59:48.940 --> 00:59:54.410
+EFREN JUAREZ CASTILLO: Entonces por eso les digo que esos puntos, las actividades, pues, te dan puntos de más.
+
+491
+00:59:54.870 --> 01:00:02.840
+EFREN JUAREZ CASTILLO: Pero también date cuenta si ha habido ocasiones en que tienen menos menos menos, 10, no menos 5, menos 3.
+
+492
+01:00:03.060 --> 01:00:07.950
+EFREN JUAREZ CASTILLO: ¿por qué? Porque la penalización máxima, que es menos 10. Y aquí es menos 3.
+
+493
+01:00:08.240 --> 01:00:12.119
+EFREN JUAREZ CASTILLO: Entonces, si tú ya penaliza bien, aunque tengas bien todo lo demás.
+
+494
+01:00:12.520 --> 01:00:15.990
+EFREN JUAREZ CASTILLO: pues esto te va a dar menos estrés, porque todo lo demás da 10.
+
+495
+01:00:16.420 --> 01:00:18.030
+EFREN JUAREZ CASTILLO: ¿vale? Entonces.
+
+496
+01:00:18.620 --> 01:00:24.260
+EFREN JUAREZ CASTILLO: Y de aquí en adelante, criterio 1 aquí ya empiezan los puntos que te suman.
+
+497
+01:00:24.560 --> 01:00:33.329
+EFREN JUAREZ CASTILLO: Vale, Es decir, acá. Por ejemplo, dice evidencia que el código utilizado se ha instalado y configurado correctamente.
+
+498
+01:00:34.950 --> 01:00:47.449
+EFREN JUAREZ CASTILLO: Te está pidiendo evidencia de que instalaste de que corriste, pues mandó un screenshot ahí en tu en tu entrega no de que instalaste de que corriste, no. Entonces.
+
+499
+01:00:48.250 --> 01:00:53.040
+EFREN JUAREZ CASTILLO: o sea, si tú haces la actividad. Pero no me pusiste ni un screen Shot
+
+500
+01:00:53.360 --> 01:00:59.070
+EFREN JUAREZ CASTILLO: de que de que corriste el programa de que lo ejecutas te de que lo instalaste todo eso.
+
+501
+01:00:59.300 --> 01:01:04.640
+EFREN JUAREZ CASTILLO: pues, como yo te podría poner aquí una evaluación. No, entonces aquí,
+
+502
+01:01:05.350 --> 01:01:15.090
+EFREN JUAREZ CASTILLO: aquí, por ejemplo, lo máximo es este criterio dice, instalado correctamente y documentado con capturas, capturas o inscripción, no
+
+503
+01:01:15.700 --> 01:01:19.080
+EFREN JUAREZ CASTILLO: suficiente para evidenciar.
+
+504
+01:01:19.640 --> 01:01:25.259
+EFREN JUAREZ CASTILLO: Y bueno, nada más lo hago Así de, bueno, me voy a entretener en esto.
+
+505
+01:01:25.410 --> 01:01:29.340
+EFREN JUAREZ CASTILLO: pero todas las rúbricas son así.
+
+506
+01:01:30.370 --> 01:01:39.690
+EFREN JUAREZ CASTILLO: Y el pues ahí ahí dice: la inscripción. Sale ahí, dice, no se cuentan
+
+507
+01:01:39.840 --> 01:01:43.329
+EFREN JUAREZ CASTILLO: ya la revisaremos en la actividad ahorita. No es mi intención
+
+508
+01:01:43.550 --> 01:01:50.840
+EFREN JUAREZ CASTILLO: este explicar la actividad. El día que se explica la actividad se explica en la rúbrica. No perdamos más tiempo en eso. Vale, por favor.
+
+509
+01:01:51.070 --> 01:02:09.860
+EFREN JUAREZ CASTILLO: O sea, lo único que quiero es que tengan el panorama general de la materia es muy importante. Entonces los hay hay secciones de la rúbrica que te quitan puntos y hay secciones de la rúbrica que te suben puntos Entonces, importante, descargar la rúbrica evalúate a ti mismo antes de enviar.
+
+510
+01:02:10.120 --> 01:02:13.979
+EFREN JUAREZ CASTILLO: Si en algo estás mal, corrígeme y luego lo envías. ¿vale?
+
+511
+01:02:14.570 --> 01:02:16.060
+EFREN JUAREZ CASTILLO: Eso es lo que quiero llegar.
+
+512
+01:02:16.550 --> 01:02:24.979
+EFREN JUAREZ CASTILLO: Entonces aquí es donde el punto no te estoy diciendo. Más del 50 por 100 en examen obtienen menos de 5.
+
+513
+01:02:25.340 --> 01:02:34.050
+EFREN JUAREZ CASTILLO: Esta es la parte que me preocupa, y por eso dejo ejercicios porque quiero que practiquen.
+
+514
+01:02:34.270 --> 01:02:36.869
+EFREN JUAREZ CASTILLO: Por eso es importante que entres a clases.
+
+515
+01:02:37.200 --> 01:02:45.180
+EFREN JUAREZ CASTILLO: Por eso yo quería, digo, ya no me da tiempo. Otros días, nos vamos a presentar el informe, pero yo quisiera pregun quería preguntarles: qué te inscribiste a este máster
+
+516
+01:02:47.250 --> 01:02:51.709
+EFREN JUAREZ CASTILLO: Yo creo que muchos de ustedes o varios
+
+517
+01:02:52.170 --> 01:02:54.690
+EFREN JUAREZ CASTILLO: se inscribieron por la calidad del máster.
+
+518
+01:02:55.220 --> 01:03:00.219
+EFREN JUAREZ CASTILLO: Este es un máster, creo, de buena calidad, La ¿verdad? Así lo creo.
+
+519
+01:03:00.340 --> 01:03:02.589
+EFREN JUAREZ CASTILLO: Estoy completamente convencido de ello.
+
+520
+01:03:03.370 --> 01:03:08.370
+EFREN JUAREZ CASTILLO: Pero no puedes ser un máster de buena calidad que no exija al alumno.
+
+521
+01:03:09.490 --> 01:03:14.489
+EFREN JUAREZ CASTILLO: Entonces, para mantener la buena calidad, necesita que el alumno
+
+522
+01:03:15.280 --> 01:03:18.580
+EFREN JUAREZ CASTILLO: de su esfuerzo, no su dedicación.
+
+523
+01:03:18.830 --> 01:03:21.639
+EFREN JUAREZ CASTILLO: entonces es importante que lo tengan presente.
+
+524
+01:03:22.190 --> 01:03:23.040
+EFREN JUAREZ CASTILLO: ¿vale?
+
+525
+01:03:23.450 --> 01:03:25.890
+EFREN JUAREZ CASTILLO: Entonces este este examen.
+
+526
+01:03:26.030 --> 01:03:29.959
+EFREN JUAREZ CASTILLO: Este Aquí vienen algunas cuestiones. Este
+
+527
+01:03:30.540 --> 01:03:42.189
+EFREN JUAREZ CASTILLO: detalles provisionales vale lo definitivo. Va a venir en la clase de refuerzo. Sale el día del examen tiene 2 opciones. Lo puedes hacer digital
+
+528
+01:03:42.540 --> 01:03:45.069
+EFREN JUAREZ CASTILLO: en tu casa, o puedes ir a una sede.
+
+529
+01:03:45.410 --> 01:03:48.479
+EFREN JUAREZ CASTILLO: sale de unir y presentarlo en papel.
+
+530
+01:03:49.660 --> 01:03:50.500
+EFREN JUAREZ CASTILLO: Vale.
+
+531
+01:03:50.610 --> 01:03:52.110
+EFREN JUAREZ CASTILLO: Y este es
+
+532
+01:03:52.500 --> 01:04:02.919
+EFREN JUAREZ CASTILLO: si estás en digital, pues puedes sacar textos en Pdf guardados localmente, no puedes acceder a Internet o no puedes abrir un
+
+533
+01:04:03.600 --> 01:04:07.350
+EFREN JUAREZ CASTILLO: un Gpt ni un geming, ni nada, ¿ O sea.
+
+534
+01:04:07.800 --> 01:04:12.940
+EFREN JUAREZ CASTILLO: ni lo intentes, porque porque se cancelan muchos exámenes. Por eso
+
+535
+01:04:13.480 --> 01:04:21.680
+EFREN JUAREZ CASTILLO: porque durante el examen intentaron abrir Gpt, intentaron abrir este cloud o lo que sea.
+
+536
+01:04:21.780 --> 01:04:27.119
+EFREN JUAREZ CASTILLO: les cancelaron. El examen, me llega el examen y ya me aparece a mí, cancelar ya ni lo reviso.
+
+537
+01:04:27.710 --> 01:04:33.319
+EFREN JUAREZ CASTILLO: Entonces puedes acceder a archivos que tengas guardados en tu máquina, pero realmente no te da tiempo.
+
+538
+01:04:33.950 --> 01:04:37.410
+EFREN JUAREZ CASTILLO: O sea esto ni te preocupes que digas, puedo abrir.
+
+539
+01:04:37.560 --> 01:04:42.330
+EFREN JUAREZ CASTILLO: yo te diría, no te va a dar tiempo para abrir nada sale
+
+540
+01:04:42.630 --> 01:04:46.120
+EFREN JUAREZ CASTILLO: si estás en en en presencial solo impresos, sale.
+
+541
+01:04:46.450 --> 01:04:57.540
+EFREN JUAREZ CASTILLO: No se puede usar conexión a Internet. ¿a qué se refiere? Es sí. O sea, estás en línea, estás haciendo tu examen en línea, pero no puedes abrir nada que venga de Internet porque lo detecta y te cancela ahorita.
+
+542
+01:04:58.210 --> 01:04:59.640
+EFREN JUAREZ CASTILLO: Ese es el detalle.
+
+543
+01:05:00.920 --> 01:05:09.650
+EFREN JUAREZ CASTILLO: Sí, es correcto. Este abimail, este. No puedes usar ningún software online, te cancela. Vale.
+
+544
+01:05:10.200 --> 01:05:13.300
+EFREN JUAREZ CASTILLO: qué trae, trae ejercicios de búsqueda.
+
+545
+01:05:13.660 --> 01:05:21.110
+EFREN JUAREZ CASTILLO: sale o sea parecidos al que yo voy a poner. Trae Pdbl: Esta es la parte que más les quita tiempo sale
+
+546
+01:05:21.420 --> 01:05:33.859
+EFREN JUAREZ CASTILLO: y cuestiones este teóricas adicionales, como lógica tablas. Por eso el primer ejercicio es de Tap. Esto es lo general del examen. Ya hablaremos del examen en la sección. Este
+
+547
+01:05:34.550 --> 01:05:38.090
+EFREN JUAREZ CASTILLO: que tenga que ver con examen.
+
+548
+01:05:38.480 --> 01:05:39.250
+EFREN JUAREZ CASTILLO: ¿vale?
+
+549
+01:05:40.130 --> 01:05:48.320
+EFREN JUAREZ CASTILLO: Esos son los detalles de la materia dudas hasta aquí, porque tengo que empezar la clase. Son las 7 de la tarde o noche con 9 min. Todas ahora sí,
+
+550
+01:05:50.090 --> 01:05:59.900
+EFREN JUAREZ CASTILLO: alguien quiere hacer uso de la voz, empezamos. Carlos: Muy bien, Muy bien, todo claro.
+
+551
+01:06:00.690 --> 01:06:10.589
+EFREN JUAREZ CASTILLO: Cuentas claras, amistades, largas, ¿ Y mi mi objetivo es precisamente eso que saquen que saquen 10 en el examen que saquen buena calificación el examen Vale, entonces vamos vamos por ahí,
+
+552
+01:06:11.220 --> 01:06:12.240
+EFREN JUAREZ CASTILLO: vamos a darle.
+
+553
+01:06:12.790 --> 01:06:28.529
+EFREN JUAREZ CASTILLO: Bueno, me me me voy a brincar unos temas que son más teóricos. Si me da tiempo, me regreso, o sea que es que es más de de de de textos que vienen en las diapositivas en las diapositivas. En En los textos escritos sale por ejemplo, esta parte.
+
+554
+01:06:28.960 --> 01:06:36.810
+EFREN JUAREZ CASTILLO: Bueno a ver esto nada más. De De manera rápida, te te indico qué qué temas aborda, no la la materia.
+
+555
+01:06:36.990 --> 01:06:48.060
+EFREN JUAREZ CASTILLO: pues el primer bloque es tema 1, 2 y 3. Aquí viene introducción a la toma de decisiones. Tema 2, representación del conocimiento y razonamiento, y tema. Tres lógica y prensa y pensamiento humano
+
+556
+01:06:48.240 --> 01:06:53.510
+EFREN JUAREZ CASTILLO: es el primer bloque. Normalmente, de ahí viene ejercicios de lógica
+
+557
+01:06:53.700 --> 01:06:57.120
+EFREN JUAREZ CASTILLO: que sería como el tema 3. En tu examen sale
+
+558
+01:06:57.580 --> 01:07:07.700
+EFREN JUAREZ CASTILLO: tema 4 algoritmos de búsqueda, búsqueda no informada, búsqueda, informada y búsqueda entre adversarios normalmente en el examen te viene un un problema de búsqueda. Ahí
+
+559
+01:07:07.860 --> 01:07:12.850
+EFREN JUAREZ CASTILLO: siempre viene un problema de ese bloque. No, también viene por bloques. Digamos no.
+
+560
+01:07:13.240 --> 01:07:18.640
+EFREN JUAREZ CASTILLO: Luego viene este la planificación planticación automática.
+
+561
+01:07:18.860 --> 01:07:22.549
+EFREN JUAREZ CASTILLO: Y aquí partimos de los algoritmos de búsqueda.
+
+562
+01:07:22.740 --> 01:07:36.029
+EFREN JUAREZ CASTILLO: pero ya en los temas 7 y 8 vemos problemas de planificación, o sea, cómo una gente genera un plan para resolver una tarea. Y ahí es donde empezamos a a tratar con el lenguaje P. De de él.
+
+563
+01:07:36.290 --> 01:07:50.339
+EFREN JUAREZ CASTILLO: Entonces vemos problemas de planificación, sistemas basados en streets y en lenguaje il y lenguaje p. D, Y de ahí, pues, de ahí viene este ejercicio. No, definitivamente la parte un poquito más tediosa, ¿no?
+
+564
+01:07:51.410 --> 01:08:04.259
+EFREN JUAREZ CASTILLO: Tema 8 sistemas basados en este lenguaje. Pdl Bueno, lotería, y viene redes de tareas geográficas. Normalmente viene un ejercicio de este tipo en el examen: redes de tareas jerar que utiliza Pd.
+
+565
+01:08:05.270 --> 01:08:15.440
+EFREN JUAREZ CASTILLO: Luego la la plantificación. Multi Agentes como el último bloque anteriormente era planificación, pero de un solo agente. Entonces ya aquí tema 10 11 y 12.
+
+566
+01:08:15.600 --> 01:08:19.920
+EFREN JUAREZ CASTILLO: Vemos planificación, pero en en situaciones en donde
+
+567
+01:08:20.770 --> 01:08:30.189
+EFREN JUAREZ CASTILLO: ya involucra múltiples agentes, no haciendo un plan. Entonces ahí viene la coordinación entre ellos, por ejemplo, para no causar conflictos.
+
+568
+01:08:30.609 --> 01:08:34.310
+EFREN JUAREZ CASTILLO: Y normalmente este curso
+
+569
+01:08:34.510 --> 01:08:43.160
+EFREN JUAREZ CASTILLO: está fundamentado en en en este libro que yo le llamo, Le llamo la Biblia de la I a al menos de la I A en una maestría.
+
+570
+01:08:43.350 --> 01:08:48.649
+EFREN JUAREZ CASTILLO: la ley. Este es un libro más usado en las maestrías en inteligencia artificial.
+
+571
+01:08:48.770 --> 01:08:58.589
+EFREN JUAREZ CASTILLO: Este inteligencia artificial, un enfoque moderno de Stuart Russell y Peter Norving. Entonces yo aquí les dejo este
+
+572
+01:08:59.080 --> 01:09:00.289
+EFREN JUAREZ CASTILLO: 3 Links
+
+573
+01:09:01.830 --> 01:09:09.740
+EFREN JUAREZ CASTILLO: con que funcione 1. No me vayan a poner. El foro es que el clean 2 no funciona. Pero si no funciona, el link vete al 3. Por eso dejamos 3. Sale
+
+574
+01:09:10.330 --> 01:09:26.450
+EFREN JUAREZ CASTILLO: este y no tendría porqué compartirlo, Pero ahí está, si te quieres descargar el libro, ahí está. No, no sé qué versión es cada una alguna. Están en inglés. Están en español, pero si te quieres descargar ese libro, pues ahí lo vas a tener en las diapositivas que te voy a dejar en la sección de archivos.
+
+575
+01:09:27.250 --> 01:09:43.190
+EFREN JUAREZ CASTILLO: Bueno, entonces estos son los 12 temas que tenemos en nuestra materia. Y el día de hoy vamos a empezar con tema 1. Y vamos a ver un poco del tema. Dos. Vale, este me brinco la primera parte, porque esto prácticamente es, o sea, tal tal cual viene en tu hoja. Lo puedes leer ahí en
+
+576
+01:09:43.560 --> 01:10:00.590
+EFREN JUAREZ CASTILLO: si me da tiempo, al final me regreso sin problema. Pero lo que no quiero es dejar de abordar lo más importante, que es la parte como práctica y la parte más de razonar, que es la que realmente buscamos este
+
+577
+01:10:00.880 --> 01:10:03.059
+EFREN JUAREZ CASTILLO: que el alumno logre no.
+
+578
+01:10:03.310 --> 01:10:05.199
+EFREN JUAREZ CASTILLO: Entonces empezamos con un problema.
+
+579
+01:10:05.320 --> 01:10:06.100
+EFREN JUAREZ CASTILLO: ¿vale?
+
+580
+01:10:07.000 --> 01:10:11.799
+EFREN JUAREZ CASTILLO: Imagínense que tenemos esta situación. Tenemos, no sé, una bodega.
+
+581
+01:10:12.200 --> 01:10:25.420
+EFREN JUAREZ CASTILLO: una bodega, un espacio de almacenaje en donde pues tenemos mesas de inventario y tenemos un tal vez un robot como es el montacargas, no cargar estos palets, llevarlos de un lado.
+
+582
+01:10:25.620 --> 01:10:32.820
+EFREN JUAREZ CASTILLO: este a otro sale entonces este montacargas, pensemos en una grúa automatizada, robotizada, no
+
+583
+01:10:33.280 --> 01:10:40.289
+EFREN JUAREZ CASTILLO: que puede tomar una tarima y llevarla a otro espacio Vale, entonces esta es la problemática. ¿no?
+
+584
+01:10:40.570 --> 01:10:42.780
+EFREN JUAREZ CASTILLO: Y lo que queremos es un robot
+
+585
+01:10:43.080 --> 01:10:50.350
+EFREN JUAREZ CASTILLO: que pueda reorganizar el almacén de cualquier forma, la forma que le digamos a esa forma la va a hacer. Sale.
+
+586
+01:10:50.460 --> 01:10:57.840
+EFREN JUAREZ CASTILLO: por ejemplo, un orden específico que permita encontrar rápidamente cada producto. Este se parece mucho a la
+
+587
+01:10:58.700 --> 01:11:03.940
+EFREN JUAREZ CASTILLO: a los robots que andan en en las este. Bueno, en en el montacargas, no
+
+588
+01:11:04.060 --> 01:11:12.979
+EFREN JUAREZ CASTILLO: este hay hay un vídeo por ahí en Youtube. Se pueden verlo. Búsquenlo en el almacén de de Amazon.
+
+589
+01:11:13.170 --> 01:11:20.869
+EFREN JUAREZ CASTILLO: Hay unos robots que parecen aspiradoras, también pero grandes se meten debajo de las mesas y los cargan y los mueven a otro lado
+
+590
+01:11:21.270 --> 01:11:25.360
+EFREN JUAREZ CASTILLO: más o menos. Este como ese tipo de de situación? ¿no?
+
+591
+01:11:25.670 --> 01:11:31.230
+EFREN JUAREZ CASTILLO: Entonces la pregunta que aquí yo les hago y ojalá pudieran ustedes este
+
+592
+01:11:31.490 --> 01:11:38.100
+EFREN JUAREZ CASTILLO: razonarlo y ponerme las res algunas respuestas e ideas aquí en el Foro, para que yo los puedan leer.
+
+593
+01:11:38.760 --> 01:11:50.039
+EFREN JUAREZ CASTILLO: como especificaríamos cómo podríamos especificar este tipo de descripción como un problema bien definido.
+
+594
+01:11:50.680 --> 01:11:52.940
+EFREN JUAREZ CASTILLO: o sea, a partir de esta descripción.
+
+595
+01:11:53.950 --> 01:11:59.790
+EFREN JUAREZ CASTILLO: este generar un problema bien definido o definir correctamente un problema vale
+
+596
+01:11:59.980 --> 01:12:04.790
+EFREN JUAREZ CASTILLO: en la lectura de esta semana viene, lo que es un problema bien definido.
+
+597
+01:12:05.250 --> 01:12:08.590
+EFREN JUAREZ CASTILLO: Y cómo podríamos pasar a partir de esta descripción
+
+598
+01:12:09.510 --> 01:12:11.980
+EFREN JUAREZ CASTILLO: una descripción de un problema pero bien definido
+
+599
+01:12:13.560 --> 01:12:15.579
+EFREN JUAREZ CASTILLO: como qué se nos ocurrió hacer?
+
+600
+01:12:21.380 --> 01:12:22.130
+EFREN JUAREZ CASTILLO: Sí,
+
+601
+01:12:26.780 --> 01:12:27.530
+EFREN JUAREZ CASTILLO: no, no.
+
+602
+01:12:32.030 --> 01:12:36.730
+EFREN JUAREZ CASTILLO: sí, no, no, no. Los leo, dice que.
+
+603
+01:12:40.440 --> 01:12:47.170
+EFREN JUAREZ CASTILLO: bueno, por ahí tendríamos que tener claro el objetivo. El objetivo es Okay. Ese es un buen punto. ¿
+
+604
+01:12:47.320 --> 01:12:50.239
+EFREN JUAREZ CASTILLO: Eso eso que comenta empezó el compañero.
+
+605
+01:12:50.520 --> 01:12:53.280
+EFREN JUAREZ CASTILLO: creo. Y muy importante primer punto.
+
+606
+01:12:53.440 --> 01:12:59.799
+EFREN JUAREZ CASTILLO: Teníamos que tener bien claro el objetivo. ¿cuál es el objetivo a dónde quieres llegar?
+
+607
+01:13:00.490 --> 01:13:03.620
+EFREN JUAREZ CASTILLO: Y Y no es necesariamente ir a otro lugar, sino
+
+608
+01:13:03.720 --> 01:13:10.189
+EFREN JUAREZ CASTILLO: a dónde quiero llegar es cómo quiero el almacén esté organizado Al final Vale.
+
+609
+01:13:11.040 --> 01:13:23.930
+EFREN JUAREZ CASTILLO: podríamos poner código a los productos y también las opciones de la estantería, y establecer características de producto como tipo tamaño. Ok, establecer como una historia de usuario de cuál es mi necesidad. Tal vez
+
+610
+01:13:24.130 --> 01:13:30.370
+EFREN JUAREZ CASTILLO: yo creo que partimos de lo que comenta Carlos: no tener en claro cuál es
+
+611
+01:13:30.550 --> 01:13:34.210
+EFREN JUAREZ CASTILLO: el objetivo al cual queremos llegar. Adónde queremos llegar?
+
+612
+01:13:34.440 --> 01:13:37.709
+EFREN JUAREZ CASTILLO: Eso es muy, muy importante. Pero bueno.
+
+613
+01:13:38.800 --> 01:13:44.500
+EFREN JUAREZ CASTILLO: ¿y en la materia? Bueno, en en la lectura de esta semana
+
+614
+01:13:44.860 --> 01:13:49.559
+EFREN JUAREZ CASTILLO: nos habla de un método general para resolver problemas.
+
+615
+01:13:49.720 --> 01:14:03.149
+EFREN JUAREZ CASTILLO: y ese método general tiene 3 etapas. ¿vale? Entonces vamos a ir enfrentando este problema por cada una de esas 3 etapas. La primera etapa es comprender la complejidad del problema.
+
+616
+01:14:04.050 --> 01:14:10.650
+EFREN JUAREZ CASTILLO: Si queremos resolver un problema para empezar definirlo Bien, primero tenemos que entenderlo bien.
+
+617
+01:14:10.940 --> 01:14:24.619
+EFREN JUAREZ CASTILLO: tenemos que identificarlo, dónde se da, cómo se da, cuáles son sus restricciones, etc. A partir de eso, pasar al siguiente punto, que es tener la capacidad de explicar el problema.
+
+618
+01:14:25.200 --> 01:14:32.730
+EFREN JUAREZ CASTILLO: Si nosotros no, no tenemos la capacidad de poder explicar el problema, no podríamos resolverlo.
+
+619
+01:14:33.620 --> 01:14:36.799
+EFREN JUAREZ CASTILLO: Ese es el primer punto, conocerlo.
+
+620
+01:14:36.970 --> 01:14:50.390
+EFREN JUAREZ CASTILLO: tener la capacidad de explicarlo para poder continuar en la segunda etapa. Entonces vamos a ver cómo lo haríamos. En este caso no tenemos. Esta es la problemática. Vale, vamos a limitarlo.
+
+621
+01:14:50.750 --> 01:14:54.090
+EFREN JUAREZ CASTILLO: Hay que delimitarlo en un buen punto. Pensemos aquí.
+
+622
+01:14:54.340 --> 01:15:04.380
+EFREN JUAREZ CASTILLO: Pensamos que ese este almacén, pues este tiene ya ciertos pasillos definidos
+
+623
+01:15:04.740 --> 01:15:12.669
+EFREN JUAREZ CASTILLO: y ese robot, pues solo se desplaza tal vez en sentido horizontal y vertical.
+
+624
+01:15:13.830 --> 01:15:19.279
+EFREN JUAREZ CASTILLO: Entonces pensemos tal vez que eso lo va a desplazar pilas completas.
+
+625
+01:15:19.480 --> 01:15:29.140
+EFREN JUAREZ CASTILLO: levanta una carga y se la lleva completa no hace que va. Voy a bajar esto y voy a subir, empezamos a generar restricción, no limitaciones. No
+
+626
+01:15:30.480 --> 01:15:31.590
+EFREN JUAREZ CASTILLO: pensemos
+
+627
+01:15:31.770 --> 01:15:46.309
+EFREN JUAREZ CASTILLO: que este problema lo podemos mostrar en un modelo en 2 dimensiones. De hecho, un agente antes de resolver un problema. Lo primero que hace es representar un modelo de ese problema para poder resolverlo sale. Es el primer punto. Cómo lo modelamos.
+
+628
+01:15:46.610 --> 01:15:48.560
+EFREN JUAREZ CASTILLO: ¿vale? O sea, pensamos, esto
+
+629
+01:15:49.440 --> 01:16:01.540
+EFREN JUAREZ CASTILLO: está el el la gente aquí en medio y tiene, pues estas son las las cajas que tiene que mover, ¿no? Pero bueno, pensando que es como de estos robots que le decía de Amazon que se meten debajo y lo cargan. No
+
+630
+01:16:01.870 --> 01:16:06.209
+EFREN JUAREZ CASTILLO: vale claro, él puede meterse debajo, pero no puede pasar a donde está otra caja.
+
+631
+01:16:06.360 --> 01:16:14.049
+EFREN JUAREZ CASTILLO: Es decir, si aquí se mete debajo del 5 y carga al 5, pues no puedes me atravesar Acá porque está el 4, no para allá. Estorbaría. ¿no?
+
+632
+01:16:14.580 --> 01:16:25.130
+EFREN JUAREZ CASTILLO: Entonces tendríamos que tener una situación inicial en un problema. Siempre es tener una situación inicial de donde partimos
+
+633
+01:16:25.320 --> 01:16:30.380
+EFREN JUAREZ CASTILLO: y tenemos que tener también, pues, el objetivo.
+
+634
+01:16:30.930 --> 01:16:37.740
+EFREN JUAREZ CASTILLO: que es lo que nos comentaba el compañero, si no me equivoco y Carlos, la ley
+
+635
+01:16:38.140 --> 01:16:46.720
+EFREN JUAREZ CASTILLO: Carlos me comentaba comentaba hace rato. Tenemos que tener en claro el objetivo claro. Hay 2 puntos: siempre.
+
+636
+01:16:47.080 --> 01:17:01.750
+EFREN JUAREZ CASTILLO: cuál es la situación inicial y cuál es la situación objetivo. Pensemos que esta es la situación inicial y que esta es la situación objetivo. Porque decíamos en un principio: queremos mover estas cajas a cualquier este
+
+637
+01:17:01.980 --> 01:17:05.610
+EFREN JUAREZ CASTILLO: en cualquier forma o cualquier lugar. Entonces.
+
+638
+01:17:06.210 --> 01:17:21.780
+EFREN JUAREZ CASTILLO: y ya estamos definiendo, dice a cualquier lugar. Pero aquí estamos viendo cuál es ese lugar que queremos? ¿no? Ah, Pues si los queremos así, aquí están revueltos, ya que queremos 1, 2, 3, este, 4, 5, 6, 7, 8. Y aquí que quede vacío en medio. No
+
+639
+01:17:21.970 --> 01:17:22.850
+EFREN JUAREZ CASTILLO: vale.
+
+640
+01:17:23.150 --> 01:17:27.980
+EFREN JUAREZ CASTILLO: Entonces esto sería de lo primero para empezar a delimitar el problema.
+
+641
+01:17:29.060 --> 01:17:33.030
+EFREN JUAREZ CASTILLO: Ahora, si nosotros lo vemos, esto en 2 dimensiones.
+
+642
+01:17:33.380 --> 01:17:41.530
+EFREN JUAREZ CASTILLO: y sabemos que probablemente este robot sólo se mueve de manera horizontal o o vertical. Vale.
+
+643
+01:17:42.520 --> 01:17:49.700
+EFREN JUAREZ CASTILLO: entonces pues tendríamos en movimientos, ¿no? Tal vez, pues el robot se puede mover a la izquierda
+
+644
+01:17:50.060 --> 01:17:52.409
+EFREN JUAREZ CASTILLO: Saleh. Te puedo mover a la derecha.
+
+645
+01:17:53.070 --> 01:17:56.899
+EFREN JUAREZ CASTILLO: Podrían moverse para acá para acá para atrás para enfrente, ahí. No
+
+646
+01:17:57.110 --> 01:18:01.800
+EFREN JUAREZ CASTILLO: se puede mover hacia arriba, se puede mover hacia abajo.
+
+647
+01:18:01.960 --> 01:18:04.400
+EFREN JUAREZ CASTILLO: Y entonces empezamos a delimitar.
+
+648
+01:18:05.230 --> 01:18:07.040
+EFREN JUAREZ CASTILLO: ¿por qué es necesario?
+
+649
+01:18:07.270 --> 01:18:11.190
+EFREN JUAREZ CASTILLO: Porque si queremos resolver un problema
+
+650
+01:18:11.380 --> 01:18:14.539
+EFREN JUAREZ CASTILLO: con toda la complejidad de como existe en la realidad.
+
+651
+01:18:14.820 --> 01:18:33.099
+EFREN JUAREZ CASTILLO: Eso es muy complicado. Entonces partimos de simplificar y de restringir, no de delimitar. Entonces, si nosotros, por ejemplo, lo analizamos de esa manera de esta manera, pues convertimos ese problema en un puzzle, en en el en un problema del puzzle de 8 no.
+
+652
+01:18:33.350 --> 01:18:37.660
+EFREN JUAREZ CASTILLO: ¿y cuál es ese puzzle de 8? Pues este tal vez
+
+653
+01:18:37.720 --> 01:18:56.500
+EFREN JUAREZ CASTILLO: seguramente quizá algunos de ustedes jugaron el puzzle de 8 cuando estaban jóvenes. Chicos. Esta me tocó que era como una un plástico donde tenías estas fichitas y subías o bajabas y acomodabas en cierto orden estas fichitas, ¿no?
+
+654
+01:18:56.540 --> 01:19:07.490
+EFREN JUAREZ CASTILLO: Entonces porque siempre había un espacio vacío y podías ir moviendo y te lo daban revuelto, y te decían a ver en cuánto tiempo lo ordenas de esta manera, ¿no? Por ejemplo, esta es una manera de de ordenarlo. ¿no?
+
+655
+01:19:08.240 --> 01:19:18.530
+EFREN JUAREZ CASTILLO: Entonces este tenemos que transformar siempre el problema
+
+656
+01:19:19.640 --> 01:19:22.579
+EFREN JUAREZ CASTILLO: a una forma donde sea discreto.
+
+657
+01:19:22.960 --> 01:19:29.979
+EFREN JUAREZ CASTILLO: Para poder resolverlo discreto significa que nosotros podemos concebir el mundo. En Estados
+
+658
+01:19:31.170 --> 01:19:34.420
+EFREN JUAREZ CASTILLO: tiene que haber una un este.
+
+659
+01:19:35.820 --> 01:19:40.359
+EFREN JUAREZ CASTILLO: un conjunto de Estados posibles y en cada Estado hay
+
+660
+01:19:40.480 --> 01:19:46.609
+EFREN JUAREZ CASTILLO: debe haber un conjunto finito de percepciones y acciones. Una gente percibe su entorno
+
+661
+01:19:47.060 --> 01:19:49.680
+EFREN JUAREZ CASTILLO: y puede actuar sobre el entorno, entonces
+
+662
+01:19:50.040 --> 01:19:57.370
+EFREN JUAREZ CASTILLO: no debe ser infinito. Tiene que desde un conjunto definito de percepciones y lecciones, y luego
+
+663
+01:19:57.510 --> 01:20:09.329
+EFREN JUAREZ CASTILLO: este modelo tiene que ser accesible. Esto significa que la gente tiene, la debe tener la capacidad de sensar la información relevante de su entorno. No toda simplificamos
+
+664
+01:20:09.480 --> 01:20:17.760
+EFREN JUAREZ CASTILLO: vale, y también debe tener la capacidad de determinar cuál cuál es su estado actual del mundo.
+
+665
+01:20:17.920 --> 01:20:20.579
+EFREN JUAREZ CASTILLO: pues la gente tiene que saber cuál es su estado.
+
+666
+01:20:20.780 --> 01:20:24.229
+EFREN JUAREZ CASTILLO: porque tiene una representación de ese mundo. Vale
+
+667
+01:20:25.480 --> 01:20:30.229
+EFREN JUAREZ CASTILLO: y también debe tener bien en claro cuál es el estado
+
+668
+01:20:30.350 --> 01:20:36.379
+EFREN JUAREZ CASTILLO: que tiene que alcanzar las metas, decíamos cuál es la meta, ¿ No.
+
+669
+01:20:36.540 --> 01:20:42.170
+EFREN JUAREZ CASTILLO: Y tiene que ser determinista también. Es decir, no hay presión temporal.
+
+670
+01:20:42.470 --> 01:20:48.540
+EFREN JUAREZ CASTILLO: Digo, nosotros, en la vida real, sí tenemos presión temporal y digo, no, Pero en la vida real los problemas
+
+671
+01:20:48.630 --> 01:21:02.639
+EFREN JUAREZ CASTILLO: no son deterministas, sí, pero no nos vamos a poner a a resolver un mundo, una de un problema en una problemática más en la en la en el mundo real, sería imposible hacerlo con todo. Y este
+
+672
+01:21:03.000 --> 01:21:11.820
+EFREN JUAREZ CASTILLO: todo lo el caos. ¿no? Entonces asumimos que es un mundo determinista, sale. Es decir, no hay. No hay presión temporal ni de incertidumbre, no tienes dudas.
+
+673
+01:21:13.180 --> 01:21:18.509
+EFREN JUAREZ CASTILLO: El mundo cambia solo cuando la gente actúa, cosa que no pasa en la vida real, ¿no? Porque
+
+674
+01:21:18.950 --> 01:21:23.940
+EFREN JUAREZ CASTILLO: porque probablemente en la vida real, tú vas manejando y llegas a un semáforo. Y si tú no actúas.
+
+675
+01:21:24.250 --> 01:21:37.190
+EFREN JUAREZ CASTILLO: pues el semáforo se pone en verde si tú no, si tú no avanzas, pues te van a pitar. No, el mundo cambia sin que tú cambies, ¿no? Pero aquí asumimos que que si la gente no actúa, el mundo permanece estático, no cambia.
+
+676
+01:21:37.320 --> 01:21:44.319
+EFREN JUAREZ CASTILLO: Entonces simplificamos, simplificamos las cosas para partir de ellos, vale.
+
+677
+01:21:45.410 --> 01:21:55.140
+EFREN JUAREZ CASTILLO: y el resultado de cada acción está totalmente definido y es predecible. Es decir, el agente sabe que se está en un Estado y toma una acción, lo va a llevar a otro Estado
+
+678
+01:21:55.490 --> 01:21:57.060
+EFREN JUAREZ CASTILLO: de manera determinada.
+
+679
+01:21:57.250 --> 01:22:08.360
+EFREN JUAREZ CASTILLO: no va a pasar que está en ese estado y toma la acción, y a veces lo lleva a este estado y a veces lo lleva a estado ahí, No habría determinado. Sale entonces. Asumimos esto para simplificar. Sale.
+
+680
+01:22:08.620 --> 01:22:11.529
+EFREN JUAREZ CASTILLO: dice, profe Partimos de que las
+
+681
+01:22:11.590 --> 01:22:31.019
+EFREN JUAREZ CASTILLO: de que la situación ya hay un problema para la organización por el ser humano o que ya hay un contexto en el escenario hecho por el hombre. Lo suele llevar esto a la I al robot, porque no entraríamos con la misma ciudad al tomar decisiones. Si no tenemos la organización humana. Bueno, aquí estamos simplificando. Es lo que les digo. No partimos de que podemos simplificar. ¿no?
+
+682
+01:22:31.060 --> 01:22:37.690
+EFREN JUAREZ CASTILLO: Entonces este es lo primero. Si se dan cuenta, identificamos el problema, sale
+
+683
+01:22:37.890 --> 01:22:50.050
+EFREN JUAREZ CASTILLO: fuimos capaces de explicar el problema, lo delimitamos y lo convertimos en un problema bien definido. Un problema bien definido es discreto, es accesible y es determinante
+
+684
+01:22:50.580 --> 01:22:52.059
+EFREN JUAREZ CASTILLO: Si no tenemos eso.
+
+685
+01:22:52.290 --> 01:23:00.459
+EFREN JUAREZ CASTILLO: no vamos, al menos de inicio, poder plantear un problema para que pueda resolverlo un agente? ¿no? Entonces, lo primero.
+
+686
+01:23:00.750 --> 01:23:04.820
+EFREN JUAREZ CASTILLO: Primera etapa: Comprender la complejidad de él.
+
+687
+01:23:06.280 --> 01:23:12.810
+EFREN JUAREZ CASTILLO: Ahora estamos en punto de ir a la segunda etapa. Es decir, vamos a diseñar una estrategia para resolverlo.
+
+688
+01:23:13.260 --> 01:23:20.140
+EFREN JUAREZ CASTILLO: Y aquí vienen 3 situaciones, definir cuál es la estrategia.
+
+689
+01:23:20.800 --> 01:23:25.430
+EFREN JUAREZ CASTILLO: Las estrategias, más bien dicho, definir qué estrategias pueden usar para resolverlo.
+
+690
+01:23:25.970 --> 01:23:33.470
+EFREN JUAREZ CASTILLO: Puede haber varias. Sale elegir de entre todas ellas. La que nos sirve. Tiene una estrategia para
+
+691
+01:23:33.720 --> 01:23:36.530
+EFREN JUAREZ CASTILLO: y diseña la estrategia sale.
+
+692
+01:23:36.630 --> 01:23:38.720
+EFREN JUAREZ CASTILLO: Entonces pensemos aquí,
+
+693
+01:23:39.870 --> 01:23:54.699
+EFREN JUAREZ CASTILLO: nosotros teníamos esta situación. Ya decíamos que el problema que teníamos lo habíamos simplificado. Es un modelo simplificado de la realidad, y siempre partimos de eso. O sea, la realidad es una, pero realmente la simplificamos
+
+694
+01:23:54.790 --> 01:24:05.100
+EFREN JUAREZ CASTILLO: para poder usarla, simplemente sencillamente piensa en eso la red neuronal. ¿qué es una red neuronal o un modelo de una neurona biológica pero simplificada.
+
+695
+01:24:05.640 --> 01:24:16.759
+EFREN JUAREZ CASTILLO: Obviamente, no podríamos modelar la neurona biológica con todo lo que tiene es imposible. Entonces, ¿qué se pasa, se hace la neurona artificial, que es una simplificación.
+
+696
+01:24:17.700 --> 01:24:25.389
+EFREN JUAREZ CASTILLO: ah, pero la neurona artificial, y ya no está hoy en día, G, P, T y y y Cloud. Y todo eso, ¿verdad?
+
+697
+01:24:26.080 --> 01:24:27.159
+EFREN JUAREZ CASTILLO: Sí, no sirve
+
+698
+01:24:27.860 --> 01:24:36.650
+EFREN JUAREZ CASTILLO: así. Igual acá tenemos un problema en la vida real, lo simplificamos, lo llevamos un modelo simplificado y nos permite resolver el problema.
+
+699
+01:24:37.500 --> 01:24:43.260
+EFREN JUAREZ CASTILLO: Entonces pensemos aquí. Vamos a de aquí definiendo la estrategia. No
+
+700
+01:24:43.580 --> 01:24:56.210
+EFREN JUAREZ CASTILLO: hay un siempre les decía un Estado inicial, o sea, la gente inicia en un Estado y tiene bien en claro hacia dónde quiere llegar. Esta es la meta hacia acá. Queremos llegar, ¿no?
+
+701
+01:24:56.360 --> 01:25:02.380
+EFREN JUAREZ CASTILLO: Entonces el problema lo podemos definir con un Estado inicial que vendría siendo este
+
+702
+01:25:02.940 --> 01:25:11.249
+EFREN JUAREZ CASTILLO: un estado final que vendría siendo este, y también necesitamos un conjunto de acciones.
+
+703
+01:25:11.510 --> 01:25:15.100
+EFREN JUAREZ CASTILLO: ¿vale? Y ahí es donde este
+
+704
+01:25:16.050 --> 01:25:22.159
+EFREN JUAREZ CASTILLO: partimos de lo siguiente: en este caso podríamos usar una estrategia basada en conocimiento.
+
+705
+01:25:22.440 --> 01:25:32.010
+EFREN JUAREZ CASTILLO: es decir, representar todos los elementos en un lenguaje declarativo que vamos a ver como Pedel, por ejemplo.
+
+706
+01:25:32.660 --> 01:25:38.939
+EFREN JUAREZ CASTILLO: dejamos que el sistema elabore la solución de forma autónoma mediante sus reglas de diferencia.
+
+707
+01:25:39.080 --> 01:25:45.410
+EFREN JUAREZ CASTILLO: aplica inferencia a sus reglas y nos va a ser. Nos va a llevar a una solución. Sale entonces
+
+708
+01:25:45.650 --> 01:25:48.309
+EFREN JUAREZ CASTILLO: si nosotros lo aplicamos y lo hacemos de esta manera.
+
+709
+01:25:48.520 --> 01:26:06.020
+EFREN JUAREZ CASTILLO: pues este algoritmo. Esta forma de resolver el problema nos va a servir para todo tipo de puzzle, es decir, de cualquier dimensión. Para empezar, si bien, pues cuando sea de esta naturaleza, puede ser de 3 por 3 de 20, por vein 20 del tamaño que sea, sale
+
+710
+01:26:06.560 --> 01:26:14.079
+EFREN JUAREZ CASTILLO: siempre y cuando tenemos un estado inicial, un Estado objetivo, un conjunto de acciones. Y podemos aquí
+
+711
+01:26:14.380 --> 01:26:26.200
+EFREN JUAREZ CASTILLO: elegir la estrategia: ¿Qué queremos usar, o sea una estrategia, sería basada en conocimiento, Vale, Pero tú vas a
+
+712
+01:26:26.400 --> 01:26:38.569
+EFREN JUAREZ CASTILLO: ver varias formas en que se la gente puede resolver la problemática, Y la idea es que tú agarres o tomes uses la más adecuada, dependiendo de la situación.
+
+713
+01:26:38.940 --> 01:26:53.529
+EFREN JUAREZ CASTILLO: Entonces no todo lo vamos a resolver con lógica. No todo lo vamos a resolver con algoritmos de búsqueda. No todo lo vamos a resolver con planificación. Depende del problema. Entonces vamos a tener varias estrategias. Ahora no te preocupes por ellas. Sale
+
+714
+01:26:53.530 --> 01:27:02.059
+EFREN JUAREZ CASTILLO: solo ten en mente que vas a tener varias y vas a elegir tú. La estrategia que se adecua más a la problemática vale.
+
+715
+01:27:03.300 --> 01:27:06.310
+EFREN JUAREZ CASTILLO: Y en la tercera este etapa
+
+716
+01:27:07.270 --> 01:27:11.649
+EFREN JUAREZ CASTILLO: para este resolver un problema es implementar
+
+717
+01:27:12.000 --> 01:27:21.760
+EFREN JUAREZ CASTILLO: y, por último, evaluar la estrategia sale entonces. Tenemos aquí 2 etapas: implementar la estrategia y otra evaluarla y mejorarla en la medida de lo posible.
+
+718
+01:27:22.080 --> 01:27:25.260
+EFREN JUAREZ CASTILLO: Entonces partimos de lo mismo que ya veníamos viendo
+
+719
+01:27:25.470 --> 01:27:38.280
+EFREN JUAREZ CASTILLO: situación inicial la situación, este meta, una meta. Tenemos este la problemática, Y aquí, ¿Cómo representamos esto?
+
+720
+01:27:39.860 --> 01:27:46.970
+EFREN JUAREZ CASTILLO: Pues, ¿cómo representamos un Estado, sale? O sea, esto que está aquí, es un estado.
+
+721
+01:27:47.270 --> 01:27:48.540
+EFREN JUAREZ CASTILLO: Esto es un Estado, ¿no?
+
+722
+01:27:49.430 --> 01:27:53.959
+EFREN JUAREZ CASTILLO: Y esto es otro Estado, digamos. Este es el Estado meta, y es el estado inicial.
+
+723
+01:27:54.380 --> 01:28:01.700
+EFREN JUAREZ CASTILLO: Entonces, ¿cómo nosotros podíamos representar un Estado, podíamos indicar casilla
+
+724
+01:28:01.900 --> 01:28:08.020
+EFREN JUAREZ CASTILLO: X, y y un valor N: Esa es una forma con proposiciones.
+
+725
+01:28:09.410 --> 01:28:19.319
+EFREN JUAREZ CASTILLO: Y aquí, ¿Quién es X? Ah, Pues nos hicimos A, pues X, son las filas, entonces esta va a ser la fila 0. Esta va a ser la fila 1, y esta va a ser la fila.
+
+726
+01:28:20.800 --> 01:28:29.659
+EFREN JUAREZ CASTILLO: tienes ye. Ah, pues yes son las columnas, digamos esto. Y entonces la columna 0, la columna, 1 y la columna
+
+727
+01:28:31.640 --> 01:28:34.569
+EFREN JUAREZ CASTILLO: y quién es cene, pues el valor que está aquí,
+
+728
+01:28:35.080 --> 01:28:39.790
+EFREN JUAREZ CASTILLO: Y cuando esté vacío, ponemos un 0, vale.
+
+729
+01:28:40.090 --> 01:28:49.579
+EFREN JUAREZ CASTILLO: Es decir, ¿cómo representamos este 3, pues pondríamos casilla. Fila Cero, columna, 2, valor, 3.
+
+730
+01:28:49.920 --> 01:28:57.820
+EFREN JUAREZ CASTILLO: Esta es una forma no de en que nosotros podríamos indicar el estado. Entonces
+
+731
+01:28:57.950 --> 01:29:03.710
+EFREN JUAREZ CASTILLO: ponemos este varias proposiciones y de esta manera definimos un estado ¿vale?
+
+732
+01:29:03.830 --> 01:29:07.260
+EFREN JUAREZ CASTILLO: Entonces esa es una forma que podemos ahora.
+
+733
+01:29:08.030 --> 01:29:15.459
+EFREN JUAREZ CASTILLO: ¿qué operadores este podemos tener, por ejemplo, mover a la izquierda.
+
+734
+01:29:15.790 --> 01:29:21.660
+EFREN JUAREZ CASTILLO: Esto está modelado y es un lenguaje realmente. Esto ya es una muestra de P. De él
+
+735
+01:29:22.810 --> 01:29:29.399
+EFREN JUAREZ CASTILLO: aquí. Pensemos en mover a la izquierda como una función. Tenemos una función que se llama mover a la izquierda. ¿vale?
+
+736
+01:29:30.220 --> 01:29:36.420
+EFREN JUAREZ CASTILLO: Mhm: Entonces aquí indicamos que no hay parámetros, pero bueno, pensemos
+
+737
+01:29:37.180 --> 01:29:53.969
+EFREN JUAREZ CASTILLO: que para poder mover a la izquierda, nada más. Pensemos en lo siguiente: cuando digo mover a la izquierda. Me refiero que el espacio en blanco que está aquí, lo quiero mover a la izquierda, o sea, si yo muevo el espacio en blanco. A la izquierda, el 8 quedaría acá y el espacio en blanco quedaría donde está el 8.
+
+738
+01:29:54.160 --> 01:29:55.830
+EFREN JUAREZ CASTILLO: Enseñé a mover a la izquierda.
+
+739
+01:29:57.050 --> 01:30:05.720
+EFREN JUAREZ CASTILLO: Entonces, para que yo pueda mover la izquierda este espacio en blanco, pues este espacio en blanco están las coordenadas, no que sería en X,
+
+740
+01:30:05.970 --> 01:30:13.060
+EFREN JUAREZ CASTILLO: pues en X es 1, vale en Ye en Ye es 1. Esto es X. Y
+
+741
+01:30:13.600 --> 01:30:33.299
+EFREN JUAREZ CASTILLO: entonces una precondición es que en X, cuando es una variable, normalmente ponemos la X y le ponemos un signo de interrogación a la izquierda. Así se trabaja en el lenguaje Pd: Digo, esto está de inicio. No se preocupen, ahorita. Si no lo entienden, nada más entiendan, La idea general habrá se explicará P de él en su tiempo. ¿no?
+
+742
+01:30:33.670 --> 01:30:38.380
+EFREN JUAREZ CASTILLO: Pero pensemos X y yes son variables, que tienen un signo de interrogación a la izquierda, no.
+
+743
+01:30:39.520 --> 01:30:46.920
+EFREN JUAREZ CASTILLO: Y este 0 me está indicando que en la posición X, y está el espacio vacío, Esa es una pre condición.
+
+744
+01:30:47.060 --> 01:30:52.199
+EFREN JUAREZ CASTILLO: Otra precondición es que X tiene que ser mayor que 0. ¿por qué?
+
+745
+01:30:53.190 --> 01:31:00.919
+EFREN JUAREZ CASTILLO: Pues porque si yo lo voy a mover a la izquierda, necesita ser mayor que 0, porque este X, este
+
+746
+01:31:01.020 --> 01:31:11.699
+EFREN JUAREZ CASTILLO: aquí, a ver nada más. Tengo X. Lo voy a mover la izquierda. Entonces estoy al revés X sería las columnas, las columnas serían X, y esto sería, y
+
+747
+01:31:11.860 --> 01:31:17.800
+EFREN JUAREZ CASTILLO: vale, o sea, necesitas ser mayor que 0, porque lo voy a mover a la izquierda.
+
+748
+01:31:18.820 --> 01:31:24.379
+EFREN JUAREZ CASTILLO: Entonces, ¿qué pasa si estuviera en la en la acero, lo mueve a la izquierda, Sería menos 1
+
+749
+01:31:25.120 --> 01:31:30.559
+EFREN JUAREZ CASTILLO: llámese liddel del cuadro. Si lo necesito, Google es que no necesita ser mayor que 0. Sale.
+
+750
+01:31:31.260 --> 01:31:41.379
+EFREN JUAREZ CASTILLO: Y la otra condición es que en la casilla X menos 1. O sea, si está a la izquierda, necesita haber un valor N, ¿cuál? El que seno
+
+751
+01:31:43.760 --> 01:31:44.800
+EFREN JUAREZ CASTILLO: entonces
+
+752
+01:31:45.160 --> 01:31:57.649
+EFREN JUAREZ CASTILLO: esto. Y y después de que yo aplico esta función. Hay efectos, O sea, hay efectos que cosas que se añaden, por ejemplo, en la casilla X menos 1 ye toca 0. O sea, es como si este 0 se pone aquí, ¿no?
+
+753
+01:31:58.650 --> 01:32:02.849
+EFREN JUAREZ CASTILLO: Y en la casilla X, y está el N, o sea, el 8 se pasa para Acá
+
+754
+01:32:03.690 --> 01:32:18.879
+EFREN JUAREZ CASTILLO: Esto es lo que se añade. Son Estados que se añaden y cuáles Estados se borran, pues, que en la Castilla X, y ya no hay 0, porque porque aquí había 0 y que en la casilla X menos 1 ye, ya no hay N porque Acá había un 8. No hizo una
+
+755
+01:32:19.170 --> 01:32:21.129
+EFREN JUAREZ CASTILLO: mutación. Se cambiaron ahí.
+
+756
+01:32:21.300 --> 01:32:36.300
+EFREN JUAREZ CASTILLO: Entonces esto a esto le conocemos predicar como predicados, y eso lo vamos a ver en lógica. Vamos a partir en lógica, para empezar a ver que es un predicado y todo eso? No. Y Y hay variables como equis y e el Y tenemos constantes como el 0 ¿no?
+
+757
+01:32:36.410 --> 01:32:45.019
+EFREN JUAREZ CASTILLO: Y tenemos predicados que se añaden. O sea, si hacemos un movimiento, se añade esto Ahora, se agregan estos Estados no
+
+758
+01:32:45.150 --> 01:32:48.780
+EFREN JUAREZ CASTILLO: y hay predicados que se quitan o que se eliminan.
+
+759
+01:32:49.060 --> 01:32:53.160
+EFREN JUAREZ CASTILLO: Y así trabajan. Un lenguaje como Pede Day, por ejemplo, sale
+
+760
+01:32:53.460 --> 01:33:02.469
+EFREN JUAREZ CASTILLO: ahora aquí. La idea es: no os preocupen si no entienden que el lenguaje y todo eso no se preocupen, ahorita. La idea es, entiende la idea general.
+
+761
+01:33:03.210 --> 01:33:05.900
+EFREN JUAREZ CASTILLO: Habrá tiempo en donde se va a explicar eso. Sale.
+
+762
+01:33:06.140 --> 01:33:10.979
+EFREN JUAREZ CASTILLO: Y cómo evaluamos que no está en la casilla que le responde, como en el caso del 3.
+
+763
+01:33:11.200 --> 01:33:12.150
+EFREN JUAREZ CASTILLO: Mhm.
+
+764
+01:33:12.260 --> 01:33:18.769
+EFREN JUAREZ CASTILLO: Ah, no, Pero obviamente esto nada más. Estamos mover a la izquierda, no habrá otra función que diga: es meta.
+
+765
+01:33:19.730 --> 01:33:24.900
+EFREN JUAREZ CASTILLO: vale, o sea, si ya estamos en la meta, no vale.
+
+766
+01:33:25.480 --> 01:33:27.299
+EFREN JUAREZ CASTILLO: Habrá otras funciones. ¿vale?
+
+767
+01:33:27.860 --> 01:33:32.350
+EFREN JUAREZ CASTILLO: Me imagino que es para que en los efectos puedas utilizar el Estado modificado.
+
+768
+01:33:32.540 --> 01:33:39.979
+EFREN JUAREZ CASTILLO: pues, para que cambie el Estado, porque porque tenemos un conjunto de de hechos que son válidos y tienen que ir cambiando.
+
+769
+01:33:42.000 --> 01:33:51.119
+EFREN JUAREZ CASTILLO: Entonces, dado cualquier problema concreto del tipo, en este caso almacén de 2 dimensiones que es como el puzzle.
+
+770
+01:33:52.040 --> 01:33:53.220
+EFREN JUAREZ CASTILLO: pues ¿qué pasó?
+
+771
+01:33:53.370 --> 01:33:55.960
+EFREN JUAREZ CASTILLO: Representamos las posibles decisiones
+
+772
+01:33:56.410 --> 01:34:13.050
+EFREN JUAREZ CASTILLO: en cada momento, o sea, esos movimientos hacia arriba, hacia abajo, izquierda, a derecha. Obviamente, hay que hay que esa función que les mostré era mover a la izquierda, había que tener mover a la derecha, mover arriba, mover para abajo. Entonces, tener todas esas funciones ¿no?
+
+773
+01:34:13.420 --> 01:34:19.139
+EFREN JUAREZ CASTILLO: Y tenemos que tener una forma de representar el problema concreto, o sea, cómo.
+
+774
+01:34:19.300 --> 01:34:22.069
+EFREN JUAREZ CASTILLO: junto todos los predicados, para explicar.
+
+775
+01:34:22.180 --> 01:34:26.439
+EFREN JUAREZ CASTILLO: para representar ese Estado que es mi estado medicina inicial.
+
+776
+01:34:26.750 --> 01:34:31.690
+EFREN JUAREZ CASTILLO: Y una vez que ya tenemos esto, arrancamos un programita y el programa lo va a resolver.
+
+777
+01:34:31.920 --> 01:34:36.090
+EFREN JUAREZ CASTILLO: Esa es la idea nos va a llevar del estado inicial
+
+778
+01:34:36.250 --> 01:34:42.710
+EFREN JUAREZ CASTILLO: al estado objetivo. Y un ejemplo de esto es precisamente esto tele
+
+779
+01:34:42.840 --> 01:34:51.569
+EFREN JUAREZ CASTILLO: es el problema, es la solución al problema del puzzle de 8 este. Déjeme ver si si lo puedo abrir
+
+780
+01:34:52.120 --> 01:34:57.440
+EFREN JUAREZ CASTILLO: allí, pero sí déjeme quito aquí, y me voy para acá
+
+781
+01:35:01.530 --> 01:35:05.660
+EFREN JUAREZ CASTILLO: No me dice que el problema el
+
+782
+01:35:07.510 --> 01:35:10.940
+EFREN JUAREZ CASTILLO: me dice que hay un error.
+
+783
+01:35:11.320 --> 01:35:15.819
+EFREN JUAREZ CASTILLO: ¿no? No controlen la a ver. Déjame. Ver.
+
+784
+01:35:17.320 --> 01:35:23.050
+EFREN JUAREZ CASTILLO: Mhm: Bueno, dejen aquí lo lo lo lo busco por acá. A la izquierda.
+
+785
+01:35:23.510 --> 01:35:28.040
+EFREN JUAREZ CASTILLO: Mhm: Y
+
+786
+01:35:33.150 --> 01:35:34.320
+EFREN JUAREZ CASTILLO: Y
+
+787
+01:35:37.610 --> 01:35:42.040
+EFREN JUAREZ CASTILLO: déjeme, busco porque ya me falló. La Url Vale.
+
+788
+01:35:42.770 --> 01:35:46.100
+EFREN JUAREZ CASTILLO: Entonces la la vuelvo a actualizar. Luego como
+
+789
+01:35:46.340 --> 01:35:50.800
+EFREN JUAREZ CASTILLO: están los sitios ahí, luego los bajan, y ya no funciona alguno.
+
+790
+01:35:51.210 --> 01:35:52.670
+EFREN JUAREZ CASTILLO: Este
+
+791
+01:35:55.940 --> 01:35:57.910
+EFREN JUAREZ CASTILLO: a ver un segundo.
+
+792
+01:36:06.730 --> 01:36:14.129
+EFREN JUAREZ CASTILLO: Bueno, Bueno, aquí lo lo lo lo checo. Si no actualizo yo en las diapositivas, pero es una página
+
+793
+01:36:15.490 --> 01:36:23.250
+EFREN JUAREZ CASTILLO: en donde tenemos el ya. Ya ya lo encontré hasta aquí actualizo la Url.
+
+794
+01:36:23.690 --> 01:36:32.580
+EFREN JUAREZ CASTILLO: Aquí está este aquí, pues, por ejemplo, nosotros podemos ir. Cuál es el provincial. No digo, pues este.
+
+795
+01:36:33.280 --> 01:36:38.800
+EFREN JUAREZ CASTILLO: pues aquí está el 1 aquí. Bueno, voy a editar el estado
+
+796
+01:36:38.940 --> 01:36:51.409
+EFREN JUAREZ CASTILLO: aquí, ponemos, No sé, aquí está el 7. Aquí está el el 5. Entonces establecemos un estado inicial. No
+
+797
+01:36:51.550 --> 01:36:59.720
+EFREN JUAREZ CASTILLO: guardamos los cambios. ¿cuál es el estado meta aquí? Te indicamos no cuál es el Estado meta los cambios.
+
+798
+01:37:00.220 --> 01:37:14.779
+EFREN JUAREZ CASTILLO: Y aquí lo va a buscar. Va a lograr eso por algún método de búsqueda. Por ejemplo, aquí estos algoritmos vamos a ver que es búsqueda en amplitud búsqueda en profundidad. Vamos a hacerlo por búsqueda en amplitud.
+
+799
+01:37:15.470 --> 01:37:18.240
+EFREN JUAREZ CASTILLO: sale y vamos a comenzar.
+
+800
+01:37:18.660 --> 01:37:26.630
+EFREN JUAREZ CASTILLO: Y entonces parte del estado inicial, no, que es el estado que le damos. Este next ya no está
+
+801
+01:37:26.930 --> 01:37:35.300
+EFREN JUAREZ CASTILLO: de ese Estado genera 3 posibles hijos? No. ¿por qué? Porque podría mover el espacio para arriba. Entonces, baja el 3
+
+802
+01:37:35.540 --> 01:37:39.820
+EFREN JUAREZ CASTILLO: que sería este para abajo sube el 6 como este
+
+803
+01:37:40.020 --> 01:37:48.010
+EFREN JUAREZ CASTILLO: a la izquierda, el 7 se pasa Acá como este. Y así podemos ir este avanzando. Y este es un árbol de búsqueda.
+
+804
+01:37:48.250 --> 01:37:49.119
+EFREN JUAREZ CASTILLO: por ejemplo.
+
+805
+01:37:49.350 --> 01:37:52.140
+EFREN JUAREZ CASTILLO: O sea, esto sería resolver el problema
+
+806
+01:37:52.260 --> 01:37:56.819
+EFREN JUAREZ CASTILLO: con un algoritmo de búsqueda en amplitud.
+
+807
+01:37:57.080 --> 01:38:03.499
+EFREN JUAREZ CASTILLO: y lo podemos ir corriendo paso por paso, y es un árbol que se puede ir haciendo este
+
+808
+01:38:03.920 --> 01:38:17.130
+EFREN JUAREZ CASTILLO: tan amplio hasta que encuentre la solución. Y ese mismo problema. Por ejemplo, lo podríamos resolver con lógica, con lógica. Este también no con con un lenguaje como el
+
+809
+01:38:17.300 --> 01:38:21.240
+EFREN JUAREZ CASTILLO: entonces hay diferentes formas diferentes estrategias, no para resolver el problema.
+
+810
+01:38:21.380 --> 01:38:28.610
+EFREN JUAREZ CASTILLO: Lo importante es cómo lo definas y como lo representes y busques. La estrategia más adecuada para resolver ese problema.
+
+811
+01:38:30.260 --> 01:38:32.379
+EFREN JUAREZ CASTILLO: ¿vale? Bueno.
+
+812
+01:38:32.780 --> 01:38:38.869
+EFREN JUAREZ CASTILLO: bueno, los movimientos ahí. Mover a la izquierda. Mover arriba, mueve a la derecha, mover abajo, 3 sucesores.
+
+813
+01:38:39.230 --> 01:38:41.560
+EFREN JUAREZ CASTILLO: Aquí corrimos búsqueda en amplitud.
+
+814
+01:38:41.930 --> 01:38:47.709
+EFREN JUAREZ CASTILLO: Este actualizó la la Url, porque está en incompleta. ¿vale?
+
+815
+01:38:48.060 --> 01:38:55.089
+EFREN JUAREZ CASTILLO: Bueno, ese es el primer tema que es como plantear un problema, ¿no? ¿cómo resolver un problema? No tiene mucho, ¿no?
+
+816
+01:38:55.670 --> 01:39:00.390
+EFREN JUAREZ CASTILLO: Y luego, la segunda parte de esta semana es: ¿qué es un agente.
+
+817
+01:39:00.800 --> 01:39:09.250
+EFREN JUAREZ CASTILLO: porque realmente, en esta materia vamos a hablar de agentes, aunque hablemos de problemas de búsqueda, problema de
+
+818
+01:39:09.490 --> 01:39:10.489
+EFREN JUAREZ CASTILLO: lo que sea.
+
+819
+01:39:11.830 --> 01:39:20.610
+EFREN JUAREZ CASTILLO: Quienes están involucradas en esas actividades son los que y el término de gente, este.
+
+820
+01:39:21.550 --> 01:39:30.360
+EFREN JUAREZ CASTILLO: pues actualmente lo vemos mucho en las cias, no. Pero Pero el concepto de agente, pues es general. Realmente es más general. Entonces vamos a definirlo.
+
+821
+01:39:30.500 --> 01:39:36.790
+EFREN JUAREZ CASTILLO: Vamos a ver, pues, un agente es, piensen en un sistema, un programa
+
+822
+01:39:37.650 --> 01:39:43.289
+EFREN JUAREZ CASTILLO: o si quieren. Piensen en un robot, No piensas tú un robot, un robot es un agente claro, un robot es un agente ¿no?
+
+823
+01:39:43.940 --> 01:39:45.249
+EFREN JUAREZ CASTILLO: Y la idea
+
+824
+01:39:45.930 --> 01:39:56.789
+EFREN JUAREZ CASTILLO: es pensar en agentes inteligentes, entonces un agente que tiene racionalidad y tiene autonomía. Lo podemos definir como un agente inteligente. ¿vale?
+
+825
+01:39:56.940 --> 01:40:03.439
+EFREN JUAREZ CASTILLO: Y entonces un agente, pues puede ser un hardware. Puede ser un software. Vale un programa
+
+826
+01:40:03.700 --> 01:40:06.760
+EFREN JUAREZ CASTILLO: que de forma autónoma va a
+
+827
+01:40:07.280 --> 01:40:21.459
+EFREN JUAREZ CASTILLO: buscar una meta, ¿Va a buscar un objetivo. ¿vale? Cómo va a lograr ese objetivo con un comportamiento racional, aplicar alguna estrategia de guía para mostrar un comportamiento racional, ¿no?
+
+828
+01:40:21.940 --> 01:40:29.480
+EFREN JUAREZ CASTILLO: Y normalmente un entorno, un agente. Lo que tiene es debe tener una forma de percibir su entorno.
+
+829
+01:40:29.650 --> 01:40:33.999
+EFREN JUAREZ CASTILLO: sale de sensar tu entorno. Si lo vemos como robot es más claro.
+
+830
+01:40:34.310 --> 01:40:41.940
+EFREN JUAREZ CASTILLO: pero un programa también tiene forma de percibir su entorno de sensar su entorno. Piensa en lo siguiente: tu correo dime
+
+831
+01:40:42.090 --> 01:40:44.370
+EFREN JUAREZ CASTILLO: y llega un correo.
+
+832
+01:40:45.620 --> 01:40:46.960
+EFREN JUAREZ CASTILLO: Y qué hanse.
+
+833
+01:40:47.200 --> 01:40:48.749
+EFREN JUAREZ CASTILLO: Hay un programa
+
+834
+01:40:49.520 --> 01:41:01.049
+EFREN JUAREZ CASTILLO: que determina si ese correo es deseado o no deseado y si es deseado, termina en la bandeja de entrada. Y si es no deseado, te lo manda al correo no deseado. Vale, Ese es un agente.
+
+835
+01:41:02.850 --> 01:41:08.200
+EFREN JUAREZ CASTILLO: pero no lo ves porque no es un robot, pero percibe su entorno.
+
+836
+01:41:08.770 --> 01:41:12.500
+EFREN JUAREZ CASTILLO: Cómo percibe o cómo tiene ese censado del entorno.
+
+837
+01:41:13.400 --> 01:41:15.520
+EFREN JUAREZ CASTILLO: pues cada vez que llega un correo
+
+838
+01:41:16.640 --> 01:41:24.770
+EFREN JUAREZ CASTILLO: lo recibe o tiene esa información, tal vez le llega un archivo, un Json con información sobre ese correo, etcétera. ¿no?
+
+839
+01:41:24.910 --> 01:41:27.069
+EFREN JUAREZ CASTILLO: Así está censando su ambiente.
+
+840
+01:41:27.640 --> 01:41:36.140
+EFREN JUAREZ CASTILLO: ¿cómo actúan cuando decide si lo envía a la bandeja de entrada o lo envía al correo no deseado. Es cuando está actuando. Entonces
+
+841
+01:41:36.660 --> 01:41:43.780
+EFREN JUAREZ CASTILLO: todo agente tiene una forma de percibir su entorno y de poder actuar sobre su entorno.
+
+842
+01:41:44.100 --> 01:41:45.890
+EFREN JUAREZ CASTILLO: En el ejemplo que vimos.
+
+843
+01:41:46.290 --> 01:41:51.320
+EFREN JUAREZ CASTILLO: un agente debe tener la capacidad, en este puzzle de 8 de saber en qué Estado está.
+
+844
+01:41:52.230 --> 01:41:55.319
+EFREN JUAREZ CASTILLO: Tal vez se lo representamos con una matriz.
+
+845
+01:41:56.010 --> 01:42:02.489
+EFREN JUAREZ CASTILLO: Tal vez los representamos con lógica proporcional, pero percibe su entorno.
+
+846
+01:42:02.580 --> 01:42:22.190
+EFREN JUAREZ CASTILLO: Y luego actúa como actúa cuando decide. Voy a mover a la derecha, o voy a mover hacia arriba o voy a llamar está actuando entonces dentro de la de los agentes inteligentes. Tenemos 2 arquitecturas, una que es deliberativa y otra que es reactiva, son las 2 básicas
+
+847
+01:42:22.330 --> 01:42:31.430
+EFREN JUAREZ CASTILLO: y vamos a trabajar mucho con las arquitecturas deliberativas. La arquitectura deliberativa buenos.
+
+848
+01:42:31.660 --> 01:42:49.170
+EFREN JUAREZ CASTILLO: Prácticamente todos tienen tienen esta parte, no una parte de monitorear este su entorno y de ejecutarse o actuar sobre su entorno. Digamos que este es el mundo real o una simulación desde el mundo modelo del mundo.
+
+849
+01:42:49.360 --> 01:42:58.369
+EFREN JUAREZ CASTILLO: pero tiene una forma de sensar, vale de sensar su entorno y de saber qué hay de conocer lo que hay en su entorno. ¿no?
+
+850
+01:42:58.580 --> 01:43:06.100
+EFREN JUAREZ CASTILLO: Entonces monitorea y luego tiene una sección en donde va a planificar. Lo que va a ser. Es un agente deliberativo
+
+851
+01:43:08.030 --> 01:43:11.169
+EFREN JUAREZ CASTILLO: tensa y percibe su entorno.
+
+852
+01:43:11.800 --> 01:43:16.500
+EFREN JUAREZ CASTILLO: Hace un plan, pero en lo que hace el plan se detiene.
+
+853
+01:43:16.960 --> 01:43:19.110
+EFREN JUAREZ CASTILLO: o sea, No, no es reactivo, Es
+
+854
+01:43:19.420 --> 01:43:24.550
+EFREN JUAREZ CASTILLO: haz de cuenta que tú tienes que hacer algo. Y pues ya vi todo. Ahora me pongo a hacer un plan aquí.
+
+855
+01:43:24.940 --> 01:43:40.929
+EFREN JUAREZ CASTILLO: Tal vez media hora, ya terminé mi plan. Entonces empiezo a actuar, Entonces, un agente deliberativo planifica pero tarda tiempo en hacer plandicación y ya después empieza a actuar sobre su entorno con base a ese plan que hizo
+
+856
+01:43:42.320 --> 01:43:45.330
+EFREN JUAREZ CASTILLO: de este, mientras que un agente reactivo.
+
+857
+01:43:46.470 --> 01:43:53.259
+EFREN JUAREZ CASTILLO: Prácticamente tiene lo mismo, pero el agente reactivo no se pone a planificar
+
+858
+01:43:53.660 --> 01:43:57.539
+EFREN JUAREZ CASTILLO: simple y sencillamente percibe y actúa.
+
+859
+01:43:57.710 --> 01:44:01.269
+EFREN JUAREZ CASTILLO: No es un plan completo lo va construyendo en el camino.
+
+860
+01:44:01.370 --> 01:44:19.110
+EFREN JUAREZ CASTILLO: Nosotros tenemos parte de los 2 mundos cuando tú agarras una superficie caliente. Eres reactivo. Pum Quitas la mano, te pones a pensar, me voy a quemar, te pones a pensar, y ya te quemaste, ¿no? Pero en otras actividades. Por ejemplo, vas a pintar tu casa y la agarras y las pintas de lo primero que se te ocurre.
+
+861
+01:44:19.390 --> 01:44:27.200
+EFREN JUAREZ CASTILLO: Piensas tal, vas vas a elegir la pintura. ¿de qué color todo haces un plan y después empiezas a actuar, ¿no?
+
+862
+01:44:27.310 --> 01:44:40.480
+EFREN JUAREZ CASTILLO: Entonces un agente reactivo, pues lo que hace precisamente es lo mismo: percibe su entorno. Vale, Tiene ese módulo de monitoreo, pero tiene un planificador reactivo que va construyendo
+
+863
+01:44:41.070 --> 01:44:54.319
+EFREN JUAREZ CASTILLO: durante el actuar durante la acción va construyendo y reacciona, o sea, no toma tiempo en actuar. Es más rápido en ese sentido, porque tiene que tener una respuesta inmediata.
+
+864
+01:44:54.430 --> 01:44:58.640
+EFREN JUAREZ CASTILLO: No puedes como el otro que planifica
+
+865
+01:44:59.230 --> 01:45:03.219
+EFREN JUAREZ CASTILLO: todo antes de actuar. Este no. Este actúa.
+
+866
+01:45:03.370 --> 01:45:10.159
+EFREN JUAREZ CASTILLO: actúa y ya aunque vaya construyendo el plan esté durante el proceso, ¿no?
+
+867
+01:45:10.460 --> 01:45:22.449
+EFREN JUAREZ CASTILLO: Y hay arquitecturas híbridas, y eso. Nosotros somos un híbridos. Y lo vemos así. No es lo más lo más adecuado, porque porque siempre va a haber situaciones en donde
+
+868
+01:45:23.020 --> 01:45:33.899
+EFREN JUAREZ CASTILLO: tenemos tiempo y otras donde no tenemos tiempo, donde tenemos que reaccionar rápido y otras situaciones donde podemos planear más, Entonces, normalmente.
+
+869
+01:45:34.020 --> 01:45:38.600
+EFREN JUAREZ CASTILLO: pues hay planificadores que tienen una combinación.
+
+870
+01:45:39.800 --> 01:45:50.739
+EFREN JUAREZ CASTILLO: una combinación tiene un módulo de planificación reactiva y otro de planificación deliberativa, y se utiliza cuando es adecuado, sale
+
+871
+01:45:51.820 --> 01:46:03.840
+EFREN JUAREZ CASTILLO: Bueno, este. Ya estoy en 7 49 ha Estado el tiempo. Encima. Por eso les dije, me brinco en los deportivos, porque es lo más fácil, no los deportivas que me brinque. Los pueden leer sin problema.
+
+872
+01:46:03.950 --> 01:46:07.060
+EFREN JUAREZ CASTILLO: Tienen texto, y lo mismo viene en las lecturas.
+
+873
+01:46:07.370 --> 01:46:13.560
+EFREN JUAREZ CASTILLO: Este es un problema y aquí es donde los quiero mandar al foro dinamizador adiós
+
+874
+01:46:14.740 --> 01:46:25.510
+EFREN JUAREZ CASTILLO: en el foro de la semana, 1 que es el foro de la dinamizador viene. Este problema que es el problema de asignación sale, imaginemos que tenemos una empresa de formación
+
+875
+01:46:25.710 --> 01:46:34.280
+EFREN JUAREZ CASTILLO: que quiere resolver de manera automática la asignación de alumnos a aulas, O sea, tenemos alumnos y tenemos aulas
+
+876
+01:46:34.380 --> 01:46:35.210
+EFREN JUAREZ CASTILLO: ¿vale?
+
+877
+01:46:35.490 --> 01:46:40.519
+EFREN JUAREZ CASTILLO: Y queremos hacer de manera automática esa asignación de alumnos.
+
+878
+01:46:40.680 --> 01:46:43.400
+EFREN JUAREZ CASTILLO: Entonces primero pregúntate
+
+879
+01:46:43.850 --> 01:47:01.080
+EFREN JUAREZ CASTILLO: cómo enfocarías mediante esta estrategia la resolución de sus problemas, o sea, lo que vimos. El problema que vimos hoy de este robot que tenía que mover los palets en ese almacén. Lo fuimos modelando, lo representamos
+
+880
+01:47:01.210 --> 01:47:04.679
+EFREN JUAREZ CASTILLO: y tratamos de encontrar una forma en que podríamos resolverlo.
+
+881
+01:47:04.990 --> 01:47:09.899
+EFREN JUAREZ CASTILLO: ¿cómo tú te enfocarías mediante esta estrategia que vimos hoy
+
+882
+01:47:10.070 --> 01:47:15.049
+EFREN JUAREZ CASTILLO: para resolver este problema vale que tenemos hoy, ¿vale?
+
+883
+01:47:15.610 --> 01:47:21.619
+EFREN JUAREZ CASTILLO: Entonces piensa para empezar, qué elementos hay que especificar sale.
+
+884
+01:47:21.780 --> 01:47:36.849
+EFREN JUAREZ CASTILLO: O sea, tenemos alumnos y tenemos aulas que tenemos que especificar qué tenemos que representar, ¿Cómo se resolvió este problema de tipo de satisfacción de restricciones. Por ejemplo, ¿qué restricciones hay.
+
+885
+01:47:37.110 --> 01:47:43.779
+EFREN JUAREZ CASTILLO: por ejemplo, una Seguramente sería que un alumno no puede estar en 2 aulas al mismo tiempo. No pensemos en eso. No
+
+886
+01:47:44.110 --> 01:47:48.999
+EFREN JUAREZ CASTILLO: es un problema de satisfacción, de restricciones, de optimización, etcétera.
+
+887
+01:47:49.180 --> 01:47:50.660
+EFREN JUAREZ CASTILLO: Checarlo en el Foro.
+
+888
+01:47:51.230 --> 01:47:54.730
+EFREN JUAREZ CASTILLO: Ahí. Este te pido que lo revises vale
+
+889
+01:47:55.200 --> 01:48:03.439
+EFREN JUAREZ CASTILLO: consulta y lee sobre los Len este Languagemodel, grandes modelos del lenguaje.
+
+890
+01:48:03.790 --> 01:48:05.660
+EFREN JUAREZ CASTILLO: Pregúntate si
+
+891
+01:48:05.790 --> 01:48:14.530
+EFREN JUAREZ CASTILLO: estos este grandes modelos de lenguaje permiten resolver directamente los problemas de este tipo que hemos visto como el que planteábamos hoy. No
+
+892
+01:48:15.480 --> 01:48:26.009
+EFREN JUAREZ CASTILLO: este. Lo puedes consultar. Vale, ¿Qué se te podría proponer para ayudarnos con un lenguaje en estas tareas.
+
+893
+01:48:26.780 --> 01:48:31.690
+EFREN JUAREZ CASTILLO: ¿Cómo lo podíamos implementar ahí? Vale, intenta pensar sobre otros problemas
+
+894
+01:48:32.080 --> 01:48:33.980
+EFREN JUAREZ CASTILLO: que pudieran ser de este tipo
+
+895
+01:48:34.270 --> 01:48:43.770
+EFREN JUAREZ CASTILLO: y si se podrían estructurar para hacer este tipo de resolución, o bien problemas, qué problemas no se pueden estructurar así. O sea, cuáles sí parecen. Vale.
+
+896
+01:48:44.030 --> 01:48:50.669
+EFREN JUAREZ CASTILLO: Usa los asistentes del aula. Hay un asistente en el aula que lo puedes usar un modelo de lenguajes
+
+897
+01:48:50.770 --> 01:49:01.650
+EFREN JUAREZ CASTILLO: para consultar. Esto vale y bueno, como conclusiones de esta clase sale.
+
+898
+01:49:02.870 --> 01:49:06.630
+EFREN JUAREZ CASTILLO: ¿qué hemos hecho aquí? Bueno, hemos
+
+899
+01:49:06.850 --> 01:49:23.859
+EFREN JUAREZ CASTILLO: que ha propuesto un método que es capaz de resolver un problema, siempre y cuando se le describa de una forma específica, habría que definirlo según los términos que indicamos Ahí sale. Esto, va a servir para cualquier problema sin tener que recodificar el software. En el caso de hoy, vimos que
+
+900
+01:49:23.860 --> 01:49:29.820
+EFREN JUAREZ CASTILLO: podíamos tener un puzzle de 8, y podemos hacerlo de cualquier tipo y nos podría servir de programa para lo mismo. Sale
+
+901
+01:49:30.240 --> 01:49:35.009
+EFREN JUAREZ CASTILLO: La definición de problema ya implica ciertas restricciones que hay que tener en cuenta.
+
+902
+01:49:35.380 --> 01:49:37.630
+EFREN JUAREZ CASTILLO: Por ejemplo, decíamos: no hay incertidumbre.
+
+903
+01:49:38.300 --> 01:49:50.050
+EFREN JUAREZ CASTILLO: ¿por qué? Porque tenemos la representación en una matriz, entonces el agente sabe en todo momento que está ahí, representado o no incertidumbre. No hay duda, no puede ser y dónde está el número 3, Ahí está todo.
+
+904
+01:49:50.440 --> 01:49:51.150
+EFREN JUAREZ CASTILLO: ¿vale?
+
+905
+01:49:52.050 --> 01:50:01.110
+EFREN JUAREZ CASTILLO: Entonces probablemente empezaremos con una versión simplificada del problema para luego extenderla hasta que cubra un caso real. Por eso partimos de
+
+906
+01:50:01.410 --> 01:50:09.750
+EFREN JUAREZ CASTILLO: problemas restringidos. Vale, Ahora, sí, este tengo muchas preguntas. Este
+
+907
+01:50:10.140 --> 01:50:26.210
+EFREN JUAREZ CASTILLO: dice: me voy para, dice: había una línea este importante para el examen. Por favor, ¿puedes explicar esa parte? Había una línea sobre, no no sé a qué te refieres abismael. Me lo explicas. Pregunta para qué fecha debemos subirlo al foro.
+
+908
+01:50:26.280 --> 01:50:35.979
+EFREN JUAREZ CASTILLO: Miren los foros. Los foros están ahí como apoyo, No es obligatorio, no se te va a bajar puntos por no participar ni se te van a subir por
+
+909
+01:50:36.110 --> 01:50:44.590
+EFREN JUAREZ CASTILLO: participar los foros de semana, pues realmente no tiene sentido resolverlo una semana después, digamos
+
+910
+01:50:44.780 --> 01:50:49.880
+EFREN JUAREZ CASTILLO: el ejercicio que está hoy en el foro dinamizador de la semana. Uno es para que se resuelva esta semana.
+
+911
+01:50:50.220 --> 01:50:52.749
+EFREN JUAREZ CASTILLO: Si ya no lo atiende esta semana
+
+912
+01:50:52.980 --> 01:50:55.460
+EFREN JUAREZ CASTILLO: por la siguiente semana, mejor dedícate al 2,
+
+913
+01:50:55.870 --> 01:51:03.490
+EFREN JUAREZ CASTILLO: porque si no te vas a ir atrasando entonces sobre los foros dinamizadores. Si tienes tiempo, Atiéndelo. Atiéndelo en la semana.
+
+914
+01:51:03.730 --> 01:51:06.940
+EFREN JUAREZ CASTILLO: eso es y
+
+915
+01:51:07.770 --> 01:51:14.790
+EFREN JUAREZ CASTILLO: dice: había una línea sobre importante Ah, ya la última. Ah, Ok, en la última dice aquí,
+
+916
+01:51:15.350 --> 01:51:20.930
+EFREN JUAREZ CASTILLO: dice importante para el examen pasar de un texto de requisitos a un problema estructural.
+
+917
+01:51:21.120 --> 01:51:31.360
+EFREN JUAREZ CASTILLO: Sí, o sea, lo que comenta ahí es que, por ejemplo, para el examen, podríamos partir de una serie de de de requisitos a presentar un problema estructural.
+
+918
+01:51:31.890 --> 01:51:42.169
+EFREN JUAREZ CASTILLO: No creo que venga un problema de este tipo realmente, así como que te den una serie de requisitos y que los representes de manera estructurada, o sea, modelarlo de manera simple.
+
+919
+01:51:42.620 --> 01:51:49.389
+EFREN JUAREZ CASTILLO: Los ejercicios para examen este te los dejo, ya sabes, ahí está el foro. Y ahí van a venir de esos bien.
+
+920
+01:51:49.750 --> 01:51:51.370
+EFREN JUAREZ CASTILLO: No te preocupes tanto. Por eso
+
+921
+01:51:52.020 --> 01:51:59.559
+EFREN JUAREZ CASTILLO: es transcribir sin transcribir el texto de requisitos a una modelación estructurada
+
+922
+01:51:59.960 --> 01:52:08.070
+EFREN JUAREZ CASTILLO: a nivel computacional que suele requerir más recursos, una arquitectura deliberativa o reactiva deliberativo.
+
+923
+01:52:11.890 --> 01:52:28.020
+EFREN JUAREZ CASTILLO: Este dice aunque el plan consume. Token sirve para borrarlo. Bueno, no sé seguramente cloud y híbrido.
+
+924
+01:52:28.240 --> 01:52:32.750
+EFREN JUAREZ CASTILLO: Todos los lenguajes, modelos del lenguaje tienen planificación y de hecho lo vamos a ver esa parte.
+
+925
+01:52:33.620 --> 01:52:34.950
+EFREN JUAREZ CASTILLO: Mhm.
+
+926
+01:52:35.920 --> 01:52:45.500
+EFREN JUAREZ CASTILLO: Pero ¿qué diferencia esto a tomar una decisión de guía o un desarrollo de software? Es decir, estaríamos programando toda la gente o en realidad estaríamos haciendo un software.
+
+927
+01:52:46.350 --> 01:52:47.660
+EFREN JUAREZ CASTILLO: No sé.
+
+928
+01:52:48.480 --> 01:52:54.060
+EFREN JUAREZ CASTILLO: Bueno, miren nosotros aquí. Lo que hacemos en esta materia es ver
+
+929
+01:52:54.470 --> 01:52:59.420
+EFREN JUAREZ CASTILLO: las técnicas que se utilizan en razonamiento y planificación.
+
+930
+01:53:00.290 --> 01:53:03.310
+EFREN JUAREZ CASTILLO: No vamos a desarrollar un software completo.
+
+931
+01:53:04.540 --> 01:53:10.980
+EFREN JUAREZ CASTILLO: Probablemente en alguna implementación tú no estés desarrollar un software completo donde utilices algo de esto.
+
+932
+01:53:11.400 --> 01:53:17.599
+EFREN JUAREZ CASTILLO: Pero no es el objetivo aquí, porque no nos daría el tiempo aquí es presentarte las técnicas.
+
+933
+01:53:17.750 --> 01:53:24.909
+EFREN JUAREZ CASTILLO: trabajar específicamente en la técnica no metida en un software. Vale atendiendo a la duda de eso. De Jorge
+
+934
+01:53:25.500 --> 01:53:33.010
+EFREN JUAREZ CASTILLO: Bueno, la materia. Se trataría de explicar lo que haría nuestra gente. Sí, prácticamente no
+
+935
+01:53:33.180 --> 01:53:35.110
+EFREN JUAREZ CASTILLO: sí. La parte más de software, pues
+
+936
+01:53:35.960 --> 01:53:42.759
+EFREN JUAREZ CASTILLO: ya ya sería mire normalmente. Y esto yo creo que van todas materias de guía, no te explican la técnica de guía
+
+937
+01:53:43.390 --> 01:53:45.019
+EFREN JUAREZ CASTILLO: de manera aislada.
+
+938
+01:53:45.690 --> 01:53:48.310
+EFREN JUAREZ CASTILLO: De hecho, normalmente la programamos en Python
+
+939
+01:53:48.810 --> 01:53:51.250
+EFREN JUAREZ CASTILLO: o en otro lenguaje como P, de
+
+940
+01:53:51.370 --> 01:54:06.109
+EFREN JUAREZ CASTILLO: Pero ya si tú lo quieres implementar ahora, lo tienes que este integrar en un sistema que tal vez ya está. Ya está funcionando? ¿no? Pero la etapa de integración, esa ya no, no la vemos porque sería imposible. No nos daríamos tiempos?
+
+941
+01:54:06.600 --> 01:54:12.459
+EFREN JUAREZ CASTILLO: Vale, ¿Es correcto o de crear la gente en sí? Bueno, es que la gente.
+
+942
+01:54:12.950 --> 01:54:15.379
+EFREN JUAREZ CASTILLO: por ejemplo, la la tarea. Uno.
+
+943
+01:54:15.550 --> 01:54:19.049
+EFREN JUAREZ CASTILLO: la tarea, 1 que es un algoritmo de búsqueda.
+
+944
+01:54:19.270 --> 01:54:25.940
+EFREN JUAREZ CASTILLO: Este, pues realmente lo que tiene es la parte de la gente
+
+945
+01:54:26.630 --> 01:54:35.320
+EFREN JUAREZ CASTILLO: es lo que hace la gente. No, Tal vez no le llamamos a gente. Decíamos un algoritmo de búsqueda, pues la gente utilizaría un algoritmo de búsqueda para resolver el problema? ¿no?
+
+946
+01:54:37.850 --> 01:54:44.129
+EFREN JUAREZ CASTILLO: Bueno, y este son las 7 con 58 ya nos vamos. Última pregunta.
+
+947
+01:54:44.370 --> 01:54:49.379
+EFREN JUAREZ CASTILLO: o la quizá ya fue señalado. Me gustaría contar con una plantilla.
+
+948
+01:54:50.810 --> 01:54:54.540
+EFREN JUAREZ CASTILLO: una plantilla similar para las entregas.
+
+949
+01:54:54.920 --> 01:55:04.139
+EFREN JUAREZ CASTILLO: Creo que tienen una plantilla. No déjenme esa parte. No la tengo bien claro de dónde la bajan, pero tengo entendido que ustedes tienen ya una plantilla.
+
+950
+01:55:04.590 --> 01:55:11.409
+EFREN JUAREZ CASTILLO: dónde están las diapositivas que no me salen, No, todavía no las subo. Eso es lo que les comentaba en la sección ya está,
+
+951
+01:55:11.540 --> 01:55:15.980
+EFREN JUAREZ CASTILLO: pero ahorita. Yo creo este y
+
+952
+01:55:16.530 --> 01:55:20.249
+EFREN JUAREZ CASTILLO: más pronto que de volada este.
+
+953
+01:55:20.670 --> 01:55:34.809
+EFREN JUAREZ CASTILLO: ¿dónde están? ¿dónde están? ¿dónde están aquí? No están deme chance y no no 88, y no.
+
+954
+01:55:35.270 --> 01:55:41.550
+EFREN JUAREZ CASTILLO: Aquí está aquí. Les comentaba yo que aquí en documentación.
+
+955
+01:55:41.880 --> 01:55:44.870
+EFREN JUAREZ CASTILLO: Pues aquí es donde yo voy a empezar a crear, ¿no?
+
+956
+01:55:45.040 --> 01:55:48.320
+EFREN JUAREZ CASTILLO: Entonces dice asignación de grupo, pues
+
+957
+01:55:51.690 --> 01:56:01.989
+EFREN JUAREZ CASTILLO: para estos grupos no este mis grupos le doy siguiente, y yo aquí sube primero archivo, y
+
+958
+01:56:02.400 --> 01:56:07.200
+EFREN JUAREZ CASTILLO: este yo aquí subo un archivo
+
+959
+01:56:07.890 --> 01:56:12.090
+EFREN JUAREZ CASTILLO: a ver de que me lo ubico, y
+
+960
+01:56:12.670 --> 01:56:18.669
+EFREN JUAREZ CASTILLO: digo para ti, ya no, no no tengan dudas
+
+961
+01:56:19.110 --> 01:56:25.840
+EFREN JUAREZ CASTILLO: que les dije, luego lo subo, pero pues pues lo mismo me voy a tardar luego que hacerlo ahorita. Así que
+
+962
+01:56:26.340 --> 01:56:33.260
+EFREN JUAREZ CASTILLO: pues, esto es lo que hago cada que te que termina una clase, No, normalmente no la subo antes.
+
+963
+01:56:33.500 --> 01:56:38.890
+EFREN JUAREZ CASTILLO: y desde el detalle las hubo después. No este.
+
+964
+01:56:39.730 --> 01:56:43.789
+EFREN JUAREZ CASTILLO: Entonces le doy aquí abrir y subir este archivo.
+
+965
+01:56:44.290 --> 01:56:53.549
+EFREN JUAREZ CASTILLO: Les dije que iba a modificar unas url. Ya no se modifiqué por subirlo rápido. Así que lo voy a actualizar después porque los links no funcionan.
+
+966
+01:56:54.050 --> 01:56:55.820
+EFREN JUAREZ CASTILLO: ya lo probamos y ya se van
+
+967
+01:56:56.230 --> 01:56:58.600
+EFREN JUAREZ CASTILLO: Entonces, y se tarda un poquito porque está algo pesado.
+
+968
+01:56:59.260 --> 01:57:07.750
+EFREN JUAREZ CASTILLO: Este sí se actualiza. No es precisamente lo que comento. Carlos: No, no, no actualicé, no, pero pues ya ya le doy guardar cambios
+
+969
+01:57:08.300 --> 01:57:10.659
+EFREN JUAREZ CASTILLO: y te actualizo el archivo, pero ya está ahí, vale
+
+970
+01:57:11.030 --> 01:57:19.429
+EFREN JUAREZ CASTILLO: este. Tenemos que aprender mucho. Pdl: Este sí es muy importante que aprendas. P: La parte que tiene más puntuación en tu examen.
+
+971
+01:57:19.870 --> 01:57:27.670
+EFREN JUAREZ CASTILLO: La mitad de tu examen es perder así. Es bien.
+
+972
+01:57:29.590 --> 01:57:47.069
+EFREN JUAREZ CASTILLO: Bueno, chicos son las 8 con un minuto. El El la clase estuvo, como ven, así están las clases. Este se va. El tiempo de volada. No, no da tiempo de todo. Así es que les pido de favor. Antes de la clase. Lean los contenidos. Por favor.
+
+973
+01:57:47.140 --> 01:58:02.389
+EFREN JUAREZ CASTILLO: Me dio mucho gusto estar con ustedes. No nos dio tiempo de presentarnos de conocernos. Yo creo que la siguiente clase nos vamos un despacito por ahí. Y aunque sea algunos que otros este se me vayan presentando, me da gusto saber que tengo alumnos de
+
+974
+01:58:02.390 --> 01:58:13.469
+EFREN JUAREZ CASTILLO: varios países. Este es un gusto estar con ustedes. Espero llevarlos de la mejor manera. Es mi responsabilidad. Lo haré de la mejor manera para que aprendan y puedan sacar una buena explicación
+
+975
+01:58:13.790 --> 01:58:17.099
+EFREN JUAREZ CASTILLO: que tengan una buena noche. Nos vemos la próxima semana bye Bye.
+
+976
+01:58:17.100 --> 01:58:18.530
+Oscar Duvan Florez Ricardo: Ahora es el profe chacho.
+

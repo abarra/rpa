@@ -1,0 +1,4758 @@
+WEBVTT
+
+1
+00:00:02.020 --> 00:00:02.890
+EFREN JUAREZ CASTILLO: Muy bien.
+
+2
+00:00:03.080 --> 00:00:12.750
+EFREN JUAREZ CASTILLO: Pues buena tarde a todos. Bienvenidos. Esta es la una clase de las más importantes, creo yo, de de
+
+3
+00:00:12.870 --> 00:00:24.120
+EFREN JUAREZ CASTILLO: curso adiós este okay. Saludos Buenas tardes perfecto.
+
+4
+00:00:25.090 --> 00:00:31.539
+EFREN JUAREZ CASTILLO: y tenemos conectados apenas a 25 personas 26 conmigo.
+
+5
+00:00:32.670 --> 00:00:40.989
+EFREN JUAREZ CASTILLO: Malo, Muy malo, porque este es el taller, este depende de él. Vale, Bueno.
+
+6
+00:00:41.190 --> 00:00:47.630
+EFREN JUAREZ CASTILLO: pues hoy vamos a a aclarar todas las dudas este. Así que este.
+
+7
+00:00:48.080 --> 00:00:56.219
+EFREN JUAREZ CASTILLO: si les surgen dudas. Así, empezando, anoten, me las ahí para que no me bombardeen Con todas las nuevas dudas desde un principio
+
+8
+00:00:56.500 --> 00:01:06.409
+EFREN JUAREZ CASTILLO: voy a ir avanzando un poquito este este es un taller. Eso implica que lo que van a hacer lo tienen que hacer de manera práctica, porque si No, no tiene ningún sentido. Entonces.
+
+9
+00:01:06.790 --> 00:01:15.640
+EFREN JUAREZ CASTILLO: ¿qué es lo que tenemos que hacer? Necesitamos que descarguen el material. Vale si si no tienen el material.
+
+10
+00:01:16.190 --> 00:01:21.979
+EFREN JUAREZ CASTILLO: Este tenemos un problema, vale donde vamos a sacar el material
+
+11
+00:01:26.590 --> 00:01:31.360
+EFREN JUAREZ CASTILLO: de este. Vamos a entrar en la plataforma de favor.
+
+12
+00:01:31.720 --> 00:01:44.309
+EFREN JUAREZ CASTILLO: El mundo de bloques, se inspección, inspección industrial. ¿correcto? Ya está ya ya lo tienes. Sí, normalmente. Luego se me olvida subir. Bueno, no, no subo los materiales de manera anticipada. Doy la clase y después lo subo.
+
+13
+00:01:45.220 --> 00:01:56.749
+EFREN JUAREZ CASTILLO: pero en esta ocasión, si me tomé la molestia de subir los materiales de manera anticipada. Entonces aquí, en documentación, Ahí entran documentación a Juarez, castillo.
+
+14
+00:01:57.210 --> 00:02:03.640
+EFREN JUAREZ CASTILLO: y aquí tenemos materiales de la clase aquí en materiales de la clase.
+
+15
+00:02:04.030 --> 00:02:10.690
+EFREN JUAREZ CASTILLO: Y tenemos aquí la carpeta que es Pdl Lab. Y aquí está mundo de bloques. Descarguen Ese
+
+16
+00:02:11.070 --> 00:02:17.379
+EFREN JUAREZ CASTILLO: es primero el mundo de bloques. Eso es lo más importante. Ahorita mundo de bloques. Empezamos con ese un zip.
+
+17
+00:02:17.580 --> 00:02:19.190
+EFREN JUAREZ CASTILLO: descárguenlo.
+
+18
+00:02:19.430 --> 00:02:25.470
+EFREN JUAREZ CASTILLO: Este descomprimanlo sale trae 2 archivos, adentro los necesitamos.
+
+19
+00:02:25.700 --> 00:02:33.170
+EFREN JUAREZ CASTILLO: Primera parte. Segunda parte. Vamos a ver inspección industrial. Zip: descárguenlo. Descomprímanlo
+
+20
+00:02:33.750 --> 00:02:45.920
+EFREN JUAREZ CASTILLO: sale y están las las diapositivas. Que dice P D L Lab: Esas son las diapositivas. Son las mismas que yo estoy presentando para que las tengan a la mano. Perfecto.
+
+21
+00:02:46.240 --> 00:02:54.070
+EFREN JUAREZ CASTILLO: Bueno, vamos comenzando. Vale, vamos comenzando Ahora, si asumo que ya tienen el material.
+
+22
+00:02:54.470 --> 00:03:11.620
+EFREN JUAREZ CASTILLO: entonces partimos, partimos de ahí. Vale, partimos de ahí con Tachán Okay. Bueno, Bueno, este
+
+23
+00:03:12.220 --> 00:03:20.080
+EFREN JUAREZ CASTILLO: Vamos a empezar. Vamos a empezar entonces a ver. Pbl: Vamos a empezar con el ejercicio del mundo de bloques a
+
+24
+00:03:20.160 --> 00:03:37.909
+EFREN JUAREZ CASTILLO: y luego vamos a pasar. El ejercicio de inspección industrial sale, Pero este tema Pdfl es un lenguaje de planificación. Sale entonces primero vamos a dar una brevísima introducción a que es planificación, que es el primer tema, ¿verdad?
+
+25
+00:03:38.040 --> 00:03:53.229
+EFREN JUAREZ CASTILLO: Planificar planificar es encontrar una secuencia de acciones para alcanzar una meta. Es decir, tenemos un estado inicial, así como cuando hacíamos búsqueda. No había un estado de donde salíamos y queríamos llegar a una meta no vale.
+
+26
+00:03:54.040 --> 00:04:05.509
+EFREN JUAREZ CASTILLO: Y cuando hacíamos búsqueda, pues veíamos cuáles eran los pasos para llegar a la meta búsqueda en amplitud, en profundidad. Postriforme tengan eso en mente, sale
+
+27
+00:04:05.610 --> 00:04:20.270
+EFREN JUAREZ CASTILLO: búsqueda estrella, etcétera. Entonces tenemos un estado inicial en planificación. Pasa algo así. Tenemos un estado inicial, y este estado inicial describe cómo está el mundo al inicio. Al comenzar Vale.
+
+28
+00:04:20.410 --> 00:04:25.310
+EFREN JUAREZ CASTILLO: y nosotros queremos llegar a una meta. La meta describe
+
+29
+00:04:25.560 --> 00:04:34.470
+EFREN JUAREZ CASTILLO: que debe cumplirse al final, sale qué condiciones deben cumplirse al final ¿vale? Y las acciones las acciones
+
+30
+00:04:34.770 --> 00:04:37.350
+EFREN JUAREZ CASTILLO: indican que se puede hacer.
+
+31
+00:04:37.550 --> 00:04:56.759
+EFREN JUAREZ CASTILLO: o sea, las acciones es qué acciones están permitidas en un en ese mundo, o sea, la gente. Imagínese un agente no que va de un estado inicial a un Estado final, pero tiene una lista de acciones que se pueden ejecutar. Entonces, la lista de de acciones indica qué se puede hacer. No van a suponer que la gente dice. Tengo una acción que es caminar.
+
+32
+00:04:56.760 --> 00:05:02.509
+EFREN JUAREZ CASTILLO: puede caminar. Tengo una acción que es tomar una fotografía. Esa gente puede tomar una foto del pie, ¿no?
+
+33
+00:05:02.680 --> 00:05:15.600
+EFREN JUAREZ CASTILLO: Entonces las acciones indican que puede hacer y qué cambian el mundo cuando la gente hace esa acción, ¿no? Entonces el plan es una receta de cocina, que es la lista.
+
+34
+00:05:15.600 --> 00:05:22.959
+EFREN JUAREZ CASTILLO: La lista es la secuencia de acciones que me van a llevar desde el inicio hasta el fin. Eso es planificar, ¿no?
+
+35
+00:05:23.160 --> 00:05:25.969
+EFREN JUAREZ CASTILLO: Y pensamos en esto, tenemos un bloque ahí no
+
+36
+00:05:26.140 --> 00:05:43.229
+EFREN JUAREZ CASTILLO: Este tenemos un antes aquí. El bloque está. Imagine usted es un bloque. Imagínate un cubo, no un cubo que está en la mesa. Un cubo B está en la mesa? ¿no? Y entonces este tal vez tenemos un brazo robótico, y nosotros podemos tomar ese cubo y lo podemos levantar
+
+37
+00:05:43.550 --> 00:05:48.759
+EFREN JUAREZ CASTILLO: Entonces, tomar té tiene un antes y un después. O sea.
+
+38
+00:05:48.960 --> 00:05:54.659
+EFREN JUAREZ CASTILLO: antes de tomar, ve pues el cubo está en la mesa. Pero después de tomar, ve
+
+39
+00:05:54.800 --> 00:06:04.279
+EFREN JUAREZ CASTILLO: qué pasa, Pues pasa? Que el brazo robótico está sosteniendo a B y veía, no está en la mesa, ¿verdad? Entonces tenemos que tener
+
+40
+00:06:05.000 --> 00:06:18.289
+EFREN JUAREZ CASTILLO: esto en mente. Sale una acción. Sólo se aplica cuando se aplican cuando se cumplen sus precondiciones. Por ejemplo, ¿qué pasaría si si hubiese un bloque
+
+41
+00:06:18.450 --> 00:06:24.099
+EFREN JUAREZ CASTILLO: un bloque a arriba del bloque B, y yo quiero tomar B, pues no lo puedo tomar.
+
+42
+00:06:24.590 --> 00:06:32.710
+EFREN JUAREZ CASTILLO: ¿por qué? Porque la las precondiciones, una de las condiciones para que yo pueda agarrar ve necesita estar
+
+43
+00:06:32.930 --> 00:06:43.260
+EFREN JUAREZ CASTILLO: este libre ¿no? Y pues, quito a y luego agarro B. No, Esa es otra acción. ¿no? Entonces tendrías que estamos hablando aquí de la acción. Tomar ve no
+
+44
+00:06:43.890 --> 00:06:59.279
+EFREN JUAREZ CASTILLO: nada antes para que yo tome, Ve, necesita estar libre. Y esa es una pre condición. Entonces hay precondiciones, ¿no? Y una acción cambia al estado. Y es lo que estamos haciendo en esta lámina, no una acción
+
+45
+00:06:59.770 --> 00:07:06.250
+EFREN JUAREZ CASTILLO: cambia el estado, porque antes en el mundo había una mesa y había un bloque, Pero entonces tomamos el bloque
+
+46
+00:07:06.730 --> 00:07:09.689
+EFREN JUAREZ CASTILLO: Entonces, ahora, después, ¿cómo cambia?
+
+47
+00:07:09.800 --> 00:07:21.150
+EFREN JUAREZ CASTILLO: Pues el bloque? Ya no está en la mesa. El bloque está en en en en ese brazo robótico. Pensemos, no vale. Y luego imagínense que tenemos un estado inicial. No
+
+48
+00:07:21.880 --> 00:07:32.450
+EFREN JUAREZ CASTILLO: este: imaginan, este problema es el problema de hoy. Es el problema con el cual vamos a empezar a aprender. Pdb: Es el problema de juguete. El Hola, mundo. El más sencillo de todos sale.
+
+49
+00:07:32.470 --> 00:07:48.420
+EFREN JUAREZ CASTILLO: Si no entendemos eso, va a ser difícil que podamos entender lo demás y acuérdense. P. D. L. En su examen es el 50 por 100 de tu examen es Pdl. Vale. Tu examen vale 10 puntos, Y de esos 10 puntos. Cinco son. P. D, Vale. Entonces hay motivación para aprender esto. No
+
+50
+00:07:48.510 --> 00:07:57.789
+EFREN JUAREZ CASTILLO: imagínate que tenemos este una mesa, y en esa mesa tenemos 3 bloques y están acomodados. Así es lo que A, B y C. No. Ese es el Estado inicial.
+
+51
+00:07:58.030 --> 00:08:01.910
+EFREN JUAREZ CASTILLO: En planeación decíamos, tenemos un Estado inicial, ¿no?
+
+52
+00:08:02.020 --> 00:08:14.629
+EFREN JUAREZ CASTILLO: Y tenemos una meta. ¿cuál es la meta que tenemos que queremos alcanzar? Esta es decir, qué bloques está en la mesa. Qué el bloque de este sobre Cee y que el bloquea este sobre B Vale.
+
+53
+00:08:14.630 --> 00:08:32.870
+EFREN JUAREZ CASTILLO: Entonces estamos tenemos un estado inicial. Tenemos un Estado meta y imaginemos que tenemos un brazo robótico. Ese brazo robótico puede mover un bloque a la vez, sale y queremos llegar a la mes a la meta. Entonces pregunta ¿cuál bloque colocarían primero
+
+54
+00:08:32.909 --> 00:08:37.540
+EFREN JUAREZ CASTILLO: a ver, contesten ahí en el en el chat, por favor, o si quieren hacer uso de la voz?
+
+55
+00:08:39.400 --> 00:08:44.929
+EFREN JUAREZ CASTILLO: Dícese B, C, Bueno, es que sí ya está puesto. ¿no?
+
+56
+00:08:45.140 --> 00:08:49.919
+EFREN JUAREZ CASTILLO: Lo que habías que hacer primero es mover B sobre C, que ya está
+
+57
+00:08:50.430 --> 00:08:52.989
+EFREN JUAREZ CASTILLO: sea sea aquí, está sobre la mesa.
+
+58
+00:08:53.270 --> 00:08:57.579
+EFREN JUAREZ CASTILLO: y aquí sigue estando sobre la mesa, o sea, está ya Eso ya se cumple. No.
+
+59
+00:08:58.720 --> 00:09:01.089
+EFREN JUAREZ CASTILLO: Lo que tendría que hacer es
+
+60
+00:09:01.290 --> 00:09:10.310
+EFREN JUAREZ CASTILLO: tomar B y colocarlo sobre usted, sale, no se centra hace en, bueno, no, salvo que hubiese una descripción ahí. No.
+
+61
+00:09:10.410 --> 00:09:13.489
+EFREN JUAREZ CASTILLO: Efectivamente, ya es este? Bueno.
+
+62
+00:09:13.670 --> 00:09:31.739
+EFREN JUAREZ CASTILLO: Ahora, ¿qué es Pdl? Vamos a entender qué es Pdl. Pdl? Vienen de las palabras Planning domain definición langual, O sea, es un lenguaje de definición para un dominio de planificación sale en 1 998
+
+63
+00:09:31.740 --> 00:09:41.020
+EFREN JUAREZ CASTILLO: en una conferencia la a I, P. S. 98, que es Artifisha Intelligence Planning system sistema. Su planificación sale
+
+64
+00:09:41.170 --> 00:09:47.259
+EFREN JUAREZ CASTILLO: este. En esa conferencia se celebró una competición de planificación automática.
+
+65
+00:09:47.660 --> 00:10:04.619
+EFREN JUAREZ CASTILLO: Ip. Ddl. Ese lenguaje dio a los participantes una forma común de describir problemas y comparar soluciones. Se publicó el el manual original de Pdl, Uno, 2, que aquí está en el link. Ustedes lo pueden abrir.
+
+66
+00:10:04.650 --> 00:10:12.319
+EFREN JUAREZ CASTILLO: y es un manual del lenguaje. Lo pueden abrir para que lo vean completo ahorita, no ahorita, no otro día vale.
+
+67
+00:10:13.030 --> 00:10:31.219
+EFREN JUAREZ CASTILLO: Y cómo funciona este la programación en P. D. L: Bueno, un programa tiene mínimo, 2 archivos. O sea, eso es lo básico. Dos archivos sale. Hay un archivo de dominio y hay un archivo de problema. Vale el archivo de dominio.
+
+68
+00:10:31.470 --> 00:10:37.460
+EFREN JUAREZ CASTILLO: Lo que tiene son qué acciones existen.
+
+69
+00:10:38.350 --> 00:10:45.029
+EFREN JUAREZ CASTILLO: o sea, el archivo de dominio. Dice que acciones son válidas, digamos, han de cuentas que las físicas del mundo
+
+70
+00:10:45.250 --> 00:10:46.760
+EFREN JUAREZ CASTILLO: o te describen.
+
+71
+00:10:46.790 --> 00:11:06.199
+EFREN JUAREZ CASTILLO: qué qué acciones son posibles hacer en este mundo no. O sea, la planificación te describe un mundo, imagínate una gente tiene un mundo va a ir de un Estado inicial o a un Estado final, pero no puede ser lo que quiera. Tiene un conjunto de acciones y las acciones tienen que estar definidas en el archivo de dominio. Sale.
+
+72
+00:11:06.790 --> 00:11:08.250
+EFREN JUAREZ CASTILLO: entre otras cosas.
+
+73
+00:11:08.700 --> 00:11:10.910
+EFREN JUAREZ CASTILLO: Y luego hay un archivo de problema.
+
+74
+00:11:11.430 --> 00:11:15.140
+EFREN JUAREZ CASTILLO: El problema define 2 cosas: el estado inicial
+
+75
+00:11:15.370 --> 00:11:24.259
+EFREN JUAREZ CASTILLO: y la meta, es decir, dónde están los bloques, en este caso, el estado inicial, o sea, de donde partimos y adónde queremos llegar? ¿no?
+
+76
+00:11:24.440 --> 00:11:42.760
+EFREN JUAREZ CASTILLO: Entonces nosotros lo que hacemos es que tenemos estos 2 archivos de dominio del problema. Le metemos esos 2 archivos a un planificador, y el planificador va a encontrar un conjunto de acciones. ¿de dónde vas a sacar las acciones del dominio
+
+77
+00:11:42.780 --> 00:11:54.520
+EFREN JUAREZ CASTILLO: de las acciones las va las va a poner? Va a ser primero esa accionista, luego la otra acción, luego otra acción de otra acción. Y ese, ese, esa lista de acciones es el plan a
+
+78
+00:11:54.630 --> 00:12:04.439
+EFREN JUAREZ CASTILLO: el plan que me va a llevar del estado inicial al Estado meta. Entonces, ¿qué hace un planificador? Pues parte del estado inicial?
+
+79
+00:12:05.020 --> 00:12:11.279
+EFREN JUAREZ CASTILLO: Este el planificador, el planificador es como el compilador haz de cuenta. Vale
+
+80
+00:12:12.050 --> 00:12:24.819
+EFREN JUAREZ CASTILLO: este el planificador parte del Estado inicial y explora las acciones que son válidas, es decir, ve la lista de acciones. Y dice: ah okay, Tengo, no sé, 20 acciones, ¿no?
+
+81
+00:12:25.590 --> 00:12:30.150
+EFREN JUAREZ CASTILLO: Pero ahorita, pues de esas 20 nada más puedo ejecutar 2.
+
+82
+00:12:30.620 --> 00:12:33.310
+EFREN JUAREZ CASTILLO: ¿por qué? Porque tienen precondición
+
+83
+00:12:34.200 --> 00:12:45.380
+EFREN JUAREZ CASTILLO: y solo 2 cumplen sus preposiciones. Pues de esas 2, cuál voy a ejecutar, y hace un plan, No ¿vale? Entonces explora las acciones válidas. ¿qué es una acción válida? Aquella
+
+84
+00:12:45.410 --> 00:12:55.919
+EFREN JUAREZ CASTILLO: vamos, te digo, tiene una lista de 20 de acciones, por ejemplo, pero no todas las pueden ejecutar. ¿por qué no? Porque no se cumplen sus precondiciones?
+
+85
+00:12:56.280 --> 00:13:03.759
+EFREN JUAREZ CASTILLO: Vale, entonces dice cuáles qué acciones, si se cumplen sus precondiciones. Esas son las válidas
+
+86
+00:13:04.300 --> 00:13:15.100
+EFREN JUAREZ CASTILLO: y entonces va uniendo sus sus acciones válidas en cada Estado y va a generar una un para una serie de pasos que le van a llevar a la meta y comprueba la meta.
+
+87
+00:13:15.290 --> 00:13:30.860
+EFREN JUAREZ CASTILLO: Entonces, ¿cuál es? ¿qué es lo que hace el planificador? Recibe 2 archivos, dominio, el problema y genera un plan. Es como cuando compilas un programa, no. Si tú le metes el programa al compilador lo recibe como entrada y de de salida. Te da el programa no
+
+88
+00:13:30.970 --> 00:13:37.649
+EFREN JUAREZ CASTILLO: planificador que recibe los archivos. Te da un plan, y el plan puede decir, dice, no, Pues
+
+89
+00:13:37.850 --> 00:13:47.230
+EFREN JUAREZ CASTILLO: agarra el bloque, ves suéltalo acá hace esto todos los pasos. Ese es el plan sale entonces el Pdl.
+
+90
+00:13:47.700 --> 00:13:56.009
+EFREN JUAREZ CASTILLO: ¿qué es el Pdl? No confundir El Pdl Es el lenguaje Pdl describe el problema.
+
+91
+00:13:56.300 --> 00:14:01.359
+EFREN JUAREZ CASTILLO: y el planificador es el que busca el plan para resolver el problema.
+
+92
+00:14:01.470 --> 00:14:05.550
+EFREN JUAREZ CASTILLO: Las 2 diferencias no tenemos que entender eso. Sale.
+
+93
+00:14:06.140 --> 00:14:22.389
+EFREN JUAREZ CASTILLO: Vamos a este. Vamos con los 2 archivos de el ejemplo sale para esto. Yo les recomendaría que que si pueden, este los los abran, pero si no no hay pasado hasta la otra. Vamos. Aguanten minutos.
+
+94
+00:14:22.800 --> 00:14:33.090
+EFREN JUAREZ CASTILLO: Tenemos 2 archivos, un archivo que se llama domain punto Pdl, que tiene esto más o menos y otro archivo que se llama Problem: Pd. Sale
+
+95
+00:14:33.250 --> 00:14:40.330
+EFREN JUAREZ CASTILLO: Este. Estos son los 2 archivos que tenemos en el Zip. Entonces aquí lo que yo espero es que tú verifiques para
+
+96
+00:14:40.960 --> 00:14:45.950
+EFREN JUAREZ CASTILLO: que tienes esos 2 archivos. Entonces estamos en el en el mundo de blogs, sale
+
+97
+00:14:46.090 --> 00:14:59.529
+EFREN JUAREZ CASTILLO: mundo de bloques descomprime, lo y ahí tienes 2 archivos. Sale el archivo domin Pdbl y Problem Pdl. Ya los tienes descomprimidos. Esos son los 2 archivos.
+
+98
+00:14:59.840 --> 00:15:07.530
+EFREN JUAREZ CASTILLO: Aquí está el domain y el Problem no los abras. Otros son favoritos. No pasa nada. Primero, nada más. Ve que los temas. Ahora.
+
+99
+00:15:08.810 --> 00:15:22.280
+EFREN JUAREZ CASTILLO: ¿cómo pasamos del código a la búsqueda, como te decía, en este caso, del mundo de bloques, tenemos 3 bloques A, B y C, y están en la mesa, y hay un brazo robótico que está vacío. Está con la garrita, ¿no?
+
+100
+00:15:23.320 --> 00:15:26.440
+EFREN JUAREZ CASTILLO: ¿y qué es lo que puede hacer, ¿Qué es lo que puede pasar.
+
+101
+00:15:26.570 --> 00:15:31.940
+EFREN JUAREZ CASTILLO: pues, pues, como están los 3 bloques de constar, bloquear el bloque B: Bloquesé,
+
+102
+00:15:32.260 --> 00:15:40.140
+EFREN JUAREZ CASTILLO: hay Estados candidatos después de la acción, o sea, nosotros podemos agarrar el bloque, a agarrar el bloque B o agarrar el bloque.
+
+103
+00:15:40.400 --> 00:15:42.479
+EFREN JUAREZ CASTILLO: Sí puede agarrar. ¿no?
+
+104
+00:15:43.350 --> 00:15:53.149
+EFREN JUAREZ CASTILLO: Entonces Pndl es el lenguaje que define qué Estados genera cada acción aplicable, es decir, si nosotros cogemos a.
+
+105
+00:15:53.840 --> 00:16:00.030
+EFREN JUAREZ CASTILLO: pues, ¿qué va a pasar, Posqueaba estar en en en la en el brazo, no sostenido por el brazo
+
+106
+00:16:00.340 --> 00:16:01.110
+EFREN JUAREZ CASTILLO: vale.
+
+107
+00:16:02.300 --> 00:16:07.609
+EFREN JUAREZ CASTILLO: Y entonces aquí vamos a ver cuáles son los planificadores.
+
+108
+00:16:08.090 --> 00:16:13.920
+EFREN JUAREZ CASTILLO: Uno de los planificadores es la mafia, Tu tarea. Habla de la mafia sale
+
+109
+00:16:14.120 --> 00:16:25.190
+EFREN JUAREZ CASTILLO: y y habla de otro planificador que es este B, F, W. S. Sale, entonces habla de 2 planificadores.
+
+110
+00:16:25.330 --> 00:16:29.479
+EFREN JUAREZ CASTILLO: Entonces este me vuelvo a regresar. Acá. Digo.
+
+111
+00:16:30.280 --> 00:16:40.410
+EFREN JUAREZ CASTILLO: Pndl es el lenguaje. El lenguaje te ayuda a describir el problema, pero quien encuentra el plan, el planificador.
+
+112
+00:16:40.520 --> 00:16:51.990
+EFREN JUAREZ CASTILLO: qué planificadores vamos a utilizar tu actividad. Habla de 2: la Mafirst y habla de B. W, S Sale.
+
+113
+00:16:52.420 --> 00:16:55.560
+EFREN JUAREZ CASTILLO: Entonces hay 2 ejemplos de planificador. Tal.
+
+114
+00:16:56.600 --> 00:17:05.130
+EFREN JUAREZ CASTILLO: Entonces, por ejemplo, ¿cómo funciona cada 1? Yo? Nada más. Te voy a hablar de manera general. Tú lo tienes que investigar. ¿no? La mafia, por ejemplo, usa hitos.
+
+115
+00:17:05.329 --> 00:17:11.200
+EFREN JUAREZ CASTILLO: Qué son hitos? Son como puntos importantes para orientar la búsqueda. ¿vale?
+
+116
+00:17:11.480 --> 00:17:17.310
+EFREN JUAREZ CASTILLO: Y este B. S. W. S. Combina progreso y novedad.
+
+117
+00:17:17.710 --> 00:17:22.099
+EFREN JUAREZ CASTILLO: ¿a qué se parece esto? Pues como un algoritmo de estrellas de cuenta sale.
+
+118
+00:17:22.599 --> 00:17:33.990
+EFREN JUAREZ CASTILLO: importa qué Estado se explorará después en algoritmo estrellas en base a la horística y y y al costo del inicio al estado se encuentra. ¿vale
+
+119
+00:17:34.300 --> 00:17:35.490
+EFREN JUAREZ CASTILLO: este.
+
+120
+00:17:36.380 --> 00:17:41.850
+EFREN JUAREZ CASTILLO: Bueno, ahora este la mafirst
+
+121
+00:17:42.150 --> 00:17:52.979
+EFREN JUAREZ CASTILLO: deriva hitos del problema y registra cuáles se han alcanzado en el camino en el camino que está examinando, sale los hitos pendientes o requeridos.
+
+122
+00:17:53.130 --> 00:18:00.460
+EFREN JUAREZ CASTILLO: Este de nuevo contribuyen a estimar lo que queda por hacer es una estimación, sale
+
+123
+00:18:00.900 --> 00:18:16.789
+EFREN JUAREZ CASTILLO: junto con otra hurística derivada de búsqueda hacia adelante, o sea, la mafies, identifica condiciones necesarias. Un hito es una condición que todo plan válido debe alcanzar alguna vez, por ejemplo.
+
+124
+00:18:17.000 --> 00:18:27.469
+EFREN JUAREZ CASTILLO: que se esté en la mesa un hito o una condición necesaria, no otro hito, pues pues no sé que ves de sobre ese por ejemplo, no.
+
+125
+00:18:27.940 --> 00:18:29.120
+EFREN JUAREZ CASTILLO: Entonces.
+
+126
+00:18:29.190 --> 00:18:44.959
+EFREN JUAREZ CASTILLO: ¿cómo guía la búsqueda? Estima el trabajo restante a partir de los hitos pendientes. Los hitos es como si dijera: empezamos aquí y por acá hay un hito, y por acá hay un hito y por acá hay un hito y después lo que hace es estima el trabajo restante a partir de los hitos, Es decir.
+
+127
+00:18:44.960 --> 00:18:50.679
+EFREN JUAREZ CASTILLO: si estoy en este hito 1 o en el 2 o en 3, ¿cuánto me falta para llegar a la meta, sale
+
+128
+00:18:50.870 --> 00:18:55.810
+EFREN JUAREZ CASTILLO: y usa esa señal para ordenar la exploración, sale por ejemplo.
+
+129
+00:18:56.300 --> 00:19:02.190
+EFREN JUAREZ CASTILLO: en en en el caso de los bloques. No sostener, ve.
+
+130
+00:19:02.580 --> 00:19:05.600
+EFREN JUAREZ CASTILLO: es necesario, antes de colocarlo sobre ese.
+
+131
+00:19:06.630 --> 00:19:11.300
+EFREN JUAREZ CASTILLO: decíamos cuál es el el problema. Estamos en estado inicial? No.
+
+132
+00:19:11.890 --> 00:19:16.310
+EFREN JUAREZ CASTILLO: pues un hito pudiera ser. ¿tengo debo poner B sobre C, Sí,
+
+133
+00:19:17.010 --> 00:19:24.120
+EFREN JUAREZ CASTILLO: Pero otro hito que está antes de eso es debo agarrar o sostenerte
+
+134
+00:19:24.400 --> 00:19:30.789
+EFREN JUAREZ CASTILLO: sale. Entonces eso Así es como funciona. Este la mafirms no
+
+135
+00:19:30.950 --> 00:19:38.560
+EFREN JUAREZ CASTILLO: sostener B. Es necesario antes de colocarlo sobre ese es un hito. ¿vale? Entonces, tras pico, B.
+
+136
+00:19:38.730 --> 00:19:40.150
+EFREN JUAREZ CASTILLO: Ese hito ya se cumple.
+
+137
+00:19:41.350 --> 00:19:48.090
+EFREN JUAREZ CASTILLO: ¿cómo agarro un bloque Picope: Hay una instrucción que se llama Picope. Ahorita. Tómenlo así, no pasa nada ahorita. Vamos a verlo, sale
+
+138
+00:19:49.150 --> 00:19:56.799
+EFREN JUAREZ CASTILLO: y la mafias devuelve la primera solución que encuentra aquí. ¿hay algún artículo sobre la Ma que pueden checar de 2 010, vale
+
+139
+00:19:57.530 --> 00:19:58.320
+EFREN JUAREZ CASTILLO: bueno.
+
+140
+00:19:58.620 --> 00:20:08.930
+EFREN JUAREZ CASTILLO: Y luego este que es B, F. W, S, que es best piers Wizard, No, este que es búsqueda en amplitud.
+
+141
+00:20:09.220 --> 00:20:23.980
+EFREN JUAREZ CASTILLO: Este Best Firth. Este lo que hace este este planificador, o sea, lamafirs, es un planificador de f dobles. Es otro planificador. Son que trabajan un poco distinto. Salen
+
+142
+00:20:24.520 --> 00:20:32.460
+EFREN JUAREZ CASTILLO: Bfws hace un progreso hacia la meta, por ejemplo, a pilar B sobre C cumple una de las 2 condiciones de la meta.
+
+143
+00:20:32.670 --> 00:20:38.330
+EFREN JUAREZ CASTILLO: Si va a pilo B sobre C, pues ya tengo una condición: vamos a ver las condiciones, sale
+
+144
+00:20:39.000 --> 00:20:55.469
+EFREN JUAREZ CASTILLO: y trabajan según la novedad en los Estados, por ejemplo, sostener B puede aportar un hecho que aún no aparece en la búsqueda, o sea, si si yo quiero apilar B sobre ese sostener. B es un Estado este, pues que que debería encontrar sale
+
+145
+00:20:55.850 --> 00:21:05.830
+EFREN JUAREZ CASTILLO: entonces. Bwf combina ambas señales. El progreso hacia la meta y la novedad de los Estados para decidir qué Estados exploran, sale.
+
+146
+00:21:07.060 --> 00:21:12.230
+EFREN JUAREZ CASTILLO: Ahorita que vamos a trabajar. Vamos a elegir
+
+147
+00:21:12.510 --> 00:21:19.309
+EFREN JUAREZ CASTILLO: un un planificador. Entonces quiero elegir el Bfws. Vamos a elegir. Bf: W
+
+148
+00:21:19.450 --> 00:21:22.669
+EFREN JUAREZ CASTILLO: Es s. F. F. Para serverso
+
+149
+00:21:23.400 --> 00:21:32.440
+EFREN JUAREZ CASTILLO: version ahorita. Vamos a ver no. Aquí hay un artículo de 2 017 sobre este planificador para que leas un poquito más sobre él. Vale.
+
+150
+00:21:32.810 --> 00:21:43.320
+EFREN JUAREZ CASTILLO: Okay. Ahora sí, vamos a correrlo? ¿dónde lo vamos a correr? Pues abre en tu editor Este primero vamos a correrlo sin instalar nada para que veas que todo funciona bien. ¿vale?
+
+151
+00:21:43.420 --> 00:21:50.789
+EFREN JUAREZ CASTILLO: Entonces esta url que tenemos por aquí abre la en tu navegador. ¿vale? Entonces puedes darle clic
+
+152
+00:21:50.910 --> 00:21:54.330
+EFREN JUAREZ CASTILLO: este cópialo como quieras hacerlo.
+
+153
+00:21:54.730 --> 00:22:00.420
+EFREN JUAREZ CASTILLO: Pero vete a tu navegador al navegador de tu preferencia.
+
+154
+00:22:00.580 --> 00:22:08.860
+EFREN JUAREZ CASTILLO: Abrir una pestañita. Y ahí vamos editor, planning dot vale ahí va a cargar.
+
+155
+00:22:09.130 --> 00:22:14.489
+EFREN JUAREZ CASTILLO: está cargando, O sea, primero puedes trabajar hoy. ¿por qué empiezo en esto? Porque
+
+156
+00:22:14.890 --> 00:22:25.219
+EFREN JUAREZ CASTILLO: no, si no falta quien no quiera instalado el visual studio. Les dije, la vez pasada instale en el visual studio Cott, pero no faltará quien nos lo traiga instalado. Entonces
+
+157
+00:22:25.470 --> 00:22:29.360
+EFREN JUAREZ CASTILLO: este ajá.
+
+158
+00:22:30.210 --> 00:22:38.870
+EFREN JUAREZ CASTILLO: Puede trabajar aquí en línea. Vale. Entonces aquí ¿qué vamos a hacer? Vale, vamos a seleccionar
+
+159
+00:22:39.020 --> 00:22:43.880
+EFREN JUAREZ CASTILLO: el menú file aquí y le vamos a dar clic en
+
+160
+00:22:44.210 --> 00:22:48.510
+EFREN JUAREZ CASTILLO: lo a cargar, sale, vamos a cargar los archivos.
+
+161
+00:22:49.130 --> 00:22:53.110
+EFREN JUAREZ CASTILLO: Y aquí vamos a poner, seleccionar archivo, sale
+
+162
+00:22:53.310 --> 00:23:01.929
+EFREN JUAREZ CASTILLO: y busca los archivos del mundo de blogs, vale los 2 que te indique que sería
+
+163
+00:23:03.090 --> 00:23:07.839
+EFREN JUAREZ CASTILLO: Pe aquí. Yo lo tengo, que sería el dominio. Y el problema Vale.
+
+164
+00:23:08.090 --> 00:23:10.330
+EFREN JUAREZ CASTILLO: vamos a elegir primero el dominio.
+
+165
+00:23:11.010 --> 00:23:15.480
+EFREN JUAREZ CASTILLO: Nos pueden elegir los 2 juntos, creo, elegimos el dominio, le damos a abrir
+
+166
+00:23:16.010 --> 00:23:24.180
+EFREN JUAREZ CASTILLO: y le vamos a dar bload, Cargar vale, ya está. Entonces ya. Este es el archivo de dominio, y ya te aparece aquí.
+
+167
+00:23:24.720 --> 00:23:29.220
+EFREN JUAREZ CASTILLO: Mhm: Vamos otra vez file, lo ha
+
+168
+00:23:30.130 --> 00:23:33.990
+EFREN JUAREZ CASTILLO: vamos a seleccionar el otro archivo, que es el problema.
+
+169
+00:23:34.170 --> 00:23:37.590
+EFREN JUAREZ CASTILLO: Le damos a abrir, Le damos loa
+
+170
+00:23:37.970 --> 00:23:40.789
+EFREN JUAREZ CASTILLO: y ya tenemos los 2 archivos aquí,
+
+171
+00:23:41.150 --> 00:23:45.409
+EFREN JUAREZ CASTILLO: el de dominio y el de problemas este de aquí.
+
+172
+00:23:45.680 --> 00:23:47.979
+EFREN JUAREZ CASTILLO: No sé si lo podamos eliminar
+
+173
+00:23:48.440 --> 00:24:03.289
+EFREN JUAREZ CASTILLO: los Ahí está, lo cerré el otro que estaba, pero lo puedes dejar sin problemas. Sale la cosa, o sea, nada más para cerrar el otro, le di click al otro que y le fui a file y le di Close Vale, pero nada más, no cierras estos 2. Y si lo cierras, lo vuelves a abrir sin problema. Vale.
+
+174
+00:24:03.440 --> 00:24:04.870
+EFREN JUAREZ CASTILLO: Hasta aquí vamos. Bien.
+
+175
+00:24:06.520 --> 00:24:11.390
+EFREN JUAREZ CASTILLO: Hasta aquí vamos. Bien. Chicos, todo bien. Le pueden poner ahí un like.
+
+176
+00:24:11.650 --> 00:24:17.779
+EFREN JUAREZ CASTILLO: Bien, vamos. Bien, recuerden, este es un laboratorio. No es una clase. Si no estás haciendo.
+
+177
+00:24:18.210 --> 00:24:32.200
+EFREN JUAREZ CASTILLO: no tiene sentido cuenta que estamos en un laboratorio de cómputo, y tú estás haciéndolo en tu computadora. Eso es lo importante. Sale lo tienes que practicar. Si no lo haces. No te vuelvo a repetir: lo más difícil en tu materia. Es el examen.
+
+178
+00:24:32.450 --> 00:24:39.890
+EFREN JUAREZ CASTILLO: Va y el examen vale 10 puntos, y de esos 10 puntos. Cinco son: P. D. L:
+
+179
+00:24:40.350 --> 00:24:44.509
+EFREN JUAREZ CASTILLO: Y hoy es el único día que te voy a explicar Pedro de no hay otro día.
+
+180
+00:24:45.280 --> 00:24:49.079
+EFREN JUAREZ CASTILLO: Bueno, entonces tienes aquí dominio
+
+181
+00:24:50.070 --> 00:24:54.710
+EFREN JUAREZ CASTILLO: y problema. Nada más. Vamos a dominio. Aquí en dominio que tienes.
+
+182
+00:24:54.930 --> 00:24:57.790
+EFREN JUAREZ CASTILLO: tienes una sección que dice predicados
+
+183
+00:24:58.040 --> 00:25:04.529
+EFREN JUAREZ CASTILLO: y tienes acciones. Estas son todo lo demás. Son acciones. O sea, todo esto son acciones. Pongo 1, son acciones, sale
+
+184
+00:25:04.630 --> 00:25:14.660
+EFREN JUAREZ CASTILLO: y acá, está el Este predicado, no predicados acciones y recuadems, sale no.
+
+185
+00:25:15.310 --> 00:25:22.250
+EFREN JUAREZ CASTILLO: O sea, te decía, el el dominio, tiene las acciones, y y el problema tiene 2 cosas.
+
+186
+00:25:23.410 --> 00:25:28.000
+EFREN JUAREZ CASTILLO: El estado inicial que está aquí, donde dice: ins. Aquí está.
+
+187
+00:25:28.640 --> 00:25:33.550
+EFREN JUAREZ CASTILLO: Y aquí en ene es el estado inicial pero ahorita. Te lo voy a explicar sales
+
+188
+00:25:34.000 --> 00:25:36.369
+EFREN JUAREZ CASTILLO: y acá está la meta.
+
+189
+00:25:36.840 --> 00:25:39.620
+EFREN JUAREZ CASTILLO: Vale lo que te estaba explicando
+
+190
+00:25:39.840 --> 00:25:44.669
+EFREN JUAREZ CASTILLO: en las diapositivas. Te decía qué es la planificación A,
+
+191
+00:25:45.000 --> 00:25:48.069
+EFREN JUAREZ CASTILLO: pues es partir de un Estado inicial
+
+192
+00:25:48.220 --> 00:25:50.119
+EFREN JUAREZ CASTILLO: y llegar a una meta, ¿no?
+
+193
+00:25:50.330 --> 00:25:55.050
+EFREN JUAREZ CASTILLO: Entonces, en el ejemplo, ¿cuál es el estado inicial este
+
+194
+00:25:55.320 --> 00:26:01.579
+EFREN JUAREZ CASTILLO: A, B y C está en la mesa. ¿cuál es la meta que a este sobre B y que esté sobre C. Entonces
+
+195
+00:26:01.680 --> 00:26:07.029
+EFREN JUAREZ CASTILLO: tú, si si si si si observas esto, ¿cuál es la meta
+
+196
+00:26:08.280 --> 00:26:13.629
+EFREN JUAREZ CASTILLO: que a este sobre B, y que este sobre ese Ahora lo voy a explicar más detalle.
+
+197
+00:26:14.330 --> 00:26:19.899
+EFREN JUAREZ CASTILLO: pero ahorita lo importante. Nada más es correrlo, es decir, Ok, ya ya lo tengo Aquí
+
+198
+00:26:20.130 --> 00:26:23.259
+EFREN JUAREZ CASTILLO: este me regreso hasta donde íbamos.
+
+199
+00:26:25.180 --> 00:26:31.750
+EFREN JUAREZ CASTILLO: Ya lo tengo aquí, no a Ahora, este estamos aquí, no
+
+200
+00:26:31.950 --> 00:26:36.079
+EFREN JUAREZ CASTILLO: abrimos los 2 archivos. Ahora, ¿qué vamos a hacer.
+
+201
+00:26:37.520 --> 00:26:40.510
+EFREN JUAREZ CASTILLO: pues vamos a ir a solver.
+
+202
+00:26:41.200 --> 00:26:49.260
+EFREN JUAREZ CASTILLO: ejecutar plan. Vale, vamos a elegir un solver y vamos a dar clic en soluble.
+
+203
+00:26:49.370 --> 00:26:50.800
+EFREN JUAREZ CASTILLO: Entonces vamos a
+
+204
+00:26:54.360 --> 00:26:56.600
+EFREN JUAREZ CASTILLO: vamos a hacer esto. ¿vale?
+
+205
+00:26:57.210 --> 00:27:07.970
+EFREN JUAREZ CASTILLO: Entonces nos vamos a solver aquí. Vale, damos clic en solver. Vuelvo a ser aquí en solver. Vale, solver vale.
+
+206
+00:27:08.360 --> 00:27:14.760
+EFREN JUAREZ CASTILLO: Tienen que estar los 2 archivos. Seleccionar tu archivo de dominio y tu archivo de problemas. Sale
+
+207
+00:27:15.110 --> 00:27:22.220
+EFREN JUAREZ CASTILLO: ¿Cuál es el solver, o sea el planificador, acuérdense que vimos 2 sale. Hay más vale
+
+208
+00:27:22.830 --> 00:27:28.489
+EFREN JUAREZ CASTILLO: a cuáles cuáles vimos? Ahorita? Bueno, platicamos, nada más por encimita, sale
+
+209
+00:27:28.630 --> 00:27:31.389
+EFREN JUAREZ CASTILLO: tú los tienes que leer más para la actividad.
+
+210
+00:27:31.510 --> 00:27:33.960
+EFREN JUAREZ CASTILLO: El B. S. W. S.
+
+211
+00:27:34.410 --> 00:27:40.059
+EFREN JUAREZ CASTILLO: Este es 1 y el otro es el lama first. Ahí está.
+
+212
+00:27:40.310 --> 00:27:48.680
+EFREN JUAREZ CASTILLO: Están los 2. ¿vamos a ejecutar el Vf. W S. Ese es el planificador que estamos eligiendo. Ese es el que hace el plan.
+
+213
+00:27:48.870 --> 00:27:55.269
+EFREN JUAREZ CASTILLO: la leche y le damos clic. Aquí donde dice plan, ¿Qué le estamos siendo?
+
+214
+00:27:55.990 --> 00:27:57.270
+EFREN JUAREZ CASTILLO: Busca un plan.
+
+215
+00:27:58.390 --> 00:28:04.859
+EFREN JUAREZ CASTILLO: como un plan, Sí, un plan que te lleva desde el inicio a la meta sale. Entonces aquí ya me
+
+216
+00:28:06.620 --> 00:28:08.860
+EFREN JUAREZ CASTILLO: me dio la respuesta. ¿no?
+
+217
+00:28:09.090 --> 00:28:14.540
+EFREN JUAREZ CASTILLO: Bueno, me me dio la respuesta. Dónde está Okay.
+
+218
+00:28:15.030 --> 00:28:16.729
+EFREN JUAREZ CASTILLO: dónde Sé dónde quedó el plan.
+
+219
+00:28:17.350 --> 00:28:24.240
+EFREN JUAREZ CASTILLO: dónde quedó el plan a ver? Déjeme ver porque ya no ya no vivo. Ahorita que apa. Se supone que me tiene que mostrar el plan
+
+220
+00:28:24.920 --> 00:28:31.420
+EFREN JUAREZ CASTILLO: Okay. Vuelvo solver dominio, problem solver. Le doy plan.
+
+221
+00:28:31.800 --> 00:28:35.239
+EFREN JUAREZ CASTILLO: lo estoy haciendo corriendo planificador remoto
+
+222
+00:28:40.840 --> 00:28:46.950
+EFREN JUAREZ CASTILLO: y me está dando Este está dando un error.
+
+223
+00:28:47.180 --> 00:28:52.800
+EFREN JUAREZ CASTILLO: dice a mí, sale debajo del problema. Sí, este
+
+224
+00:28:53.110 --> 00:28:56.030
+EFREN JUAREZ CASTILLO: a mí también. A a ver les marca error a los demás.
+
+225
+00:28:58.580 --> 00:29:03.180
+EFREN JUAREZ CASTILLO: Sí, de aquí debajo del Prolim, te tiene que salir el plan. Efectivamente, ¿Qué error
+
+226
+00:29:04.250 --> 00:29:07.809
+EFREN JUAREZ CASTILLO: dice la Url está mal, ¿no? Pues no tendría por qué
+
+227
+00:29:07.970 --> 00:29:13.139
+EFREN JUAREZ CASTILLO: vale a todos los demás les también les sale error a ver. Vamos a ver.
+
+228
+00:29:13.440 --> 00:29:18.719
+EFREN JUAREZ CASTILLO: Este Ese es un detalle que que es que sí me ha pasado en otras ocasiones. Vale.
+
+229
+00:29:19.030 --> 00:29:21.870
+EFREN JUAREZ CASTILLO: Lo vuelvo a abrir, No tiene por qué.
+
+230
+00:29:22.240 --> 00:29:33.930
+EFREN JUAREZ CASTILLO: El único detalle aquí es que el planificador aquí le voy a decir abandonar. Lo vuelvo a abrir. Vuelvo a cargar, y así era exactamente así como está indicando su compañero. Así tiene que salir el plano. ¿vale?
+
+231
+00:29:34.330 --> 00:29:42.310
+EFREN JUAREZ CASTILLO: Pero bueno, damos Pire Neo no. Pa: L. New: No, Este
+
+232
+00:29:46.400 --> 00:29:48.709
+EFREN JUAREZ CASTILLO: es cómo se llama.
+
+233
+00:29:50.220 --> 00:29:58.699
+EFREN JUAREZ CASTILLO: Y a ver la Url que se me perdió editor Planning Domi
+
+234
+00:30:02.700 --> 00:30:08.110
+EFREN JUAREZ CASTILLO: Editor Planning Domite. Ahí está. No vuelvo a serlo a esta.
+
+235
+00:30:09.640 --> 00:30:26.249
+EFREN JUAREZ CASTILLO: Vuelvo a cargar Fire. Vamos a cargar, seleccionamos, archivo, seleccionamos el dominio y cargamos, vale, cargar. Seleccionamos archivo.
+
+236
+00:30:26.490 --> 00:30:36.699
+EFREN JUAREZ CASTILLO: Seleccionamos el problem, abrimos, cargamos, sale y luego nos vamos a solver este okay. La canción
+
+237
+00:30:40.840 --> 00:30:42.180
+EFREN JUAREZ CASTILLO: no me dice que no.
+
+238
+00:30:42.310 --> 00:30:49.740
+EFREN JUAREZ CASTILLO: Mhm No, No, no, no, No me carga. Ninguna okay
+
+239
+00:30:51.760 --> 00:30:55.039
+EFREN JUAREZ CASTILLO: dice, me parece desigual. No me carga el solver.
+
+240
+00:30:55.620 --> 00:31:01.499
+EFREN JUAREZ CASTILLO: pero de otro navegador no, pues es que lo probé antes. Obviamente de de dar la clase. No
+
+241
+00:31:01.650 --> 00:31:05.359
+EFREN JUAREZ CASTILLO: puse. Chrouncito, Sí, te entiendo, pero tiene que
+
+242
+00:31:05.810 --> 00:31:08.259
+EFREN JUAREZ CASTILLO: tiene que funcionar Mira aquí. No me está cargando.
+
+243
+00:31:08.700 --> 00:31:09.520
+EFREN JUAREZ CASTILLO: ¿vale?
+
+244
+00:31:10.110 --> 00:31:15.430
+EFREN JUAREZ CASTILLO: No creo que sea el navegador, pero no está de más. Lo intentamos. También
+
+245
+00:31:18.120 --> 00:31:21.810
+EFREN JUAREZ CASTILLO: lo intentamos también así sin problemas salen.
+
+246
+00:31:22.690 --> 00:31:24.690
+EFREN JUAREZ CASTILLO: Entonces este.
+
+247
+00:31:32.000 --> 00:31:38.419
+EFREN JUAREZ CASTILLO: bueno, pues la idea era a ver. Vamos a ver, cargamos por aquí otra vez. Lo hago acá en otro navegador.
+
+248
+00:31:39.040 --> 00:31:47.310
+EFREN JUAREZ CASTILLO: Si les pueden dar problemas, es el único detalle. Y el problema es que, aunque lo hagamos en visual studio corta, lo vamos hacer en visual studio.
+
+249
+00:31:47.590 --> 00:31:49.170
+EFREN JUAREZ CASTILLO: Este
+
+250
+00:31:49.480 --> 00:32:03.099
+EFREN JUAREZ CASTILLO: les va a dar el mismo problema. ¿por qué? Es porque hagan de cuenta que la página lo que hace es consumir el planificador como un servicio, y es lo mismo que vamos a hacer desde visual. Studio, consumirlo como un servicio. ¿no?
+
+251
+00:32:04.430 --> 00:32:09.520
+EFREN JUAREZ CASTILLO: Entonces vamos a darle aquí, cargar, seleccionar el archivo.
+
+252
+00:32:10.280 --> 00:32:24.510
+EFREN JUAREZ CASTILLO: Y me ubico en mi url dominio, cargar, sale
+
+253
+00:32:25.220 --> 00:32:34.150
+EFREN JUAREZ CASTILLO: y vamos a cargar, seleccionamos. Estoy con otro navegador no tendría por qué, o sea, el problema. No creo que sea tanto el navegador
+
+254
+00:32:34.820 --> 00:32:39.719
+EFREN JUAREZ CASTILLO: cargar. No, el problema es que desde aquí, cuando yo le doy solver.
+
+255
+00:32:40.410 --> 00:32:44.420
+EFREN JUAREZ CASTILLO: Miren esta otra vez igual. Aquí mira, no me está cargando el
+
+256
+00:32:45.380 --> 00:32:50.630
+EFREN JUAREZ CASTILLO: el este, el solver sale aquí es el mismo detalle
+
+257
+00:32:51.140 --> 00:32:56.809
+EFREN JUAREZ CASTILLO: Okay. Y ahora da este error si da este error. Y el problema es que
+
+258
+00:32:57.290 --> 00:33:10.570
+EFREN JUAREZ CASTILLO: que desde otras veces que hemos ejecutado esto. Este este error puede pasar. ¿vale? Pero bueno, te explico en mis diapositivas qué es lo que debió haber pasado, que ya alguien me compartió ahí una imagen.
+
+259
+00:33:11.960 --> 00:33:13.010
+EFREN JUAREZ CASTILLO: Y
+
+260
+00:33:14.310 --> 00:33:27.030
+EFREN JUAREZ CASTILLO: en el examen puede pasar que funcione tampoco, no antes que en el examen. No, No, no te dicen, corre, ¿no? En el examen. Te dice razonas sobre el código. O sea, tienes que leer el código y razonar que es lo que te voy a explicar.
+
+261
+00:33:27.340 --> 00:33:30.450
+EFREN JUAREZ CASTILLO: Vale este
+
+262
+00:33:31.080 --> 00:33:37.180
+EFREN JUAREZ CASTILLO: de que se a qué se debe el error. El error se debe a que el servidor te digo el
+
+263
+00:33:37.580 --> 00:33:45.760
+EFREN JUAREZ CASTILLO: corremos aquí, pero consumimos un servicio de un servidor, Entonces el servidor probablemente recibió muchas peticiones
+
+264
+00:33:46.160 --> 00:33:50.020
+EFREN JUAREZ CASTILLO: o a veces se cae, vale y no funciona bien.
+
+265
+00:33:50.140 --> 00:34:02.879
+EFREN JUAREZ CASTILLO: Entonces lo que lo que te tenía que haber salido, pues, es esto que nos está compartiendo estos Este compañeros es aquí. Miren, él. Ni siquiera borró el el el Una Med. Aquí está.
+
+266
+00:34:03.140 --> 00:34:06.299
+EFREN JUAREZ CASTILLO: Y aquí esta el dominio. Y Aquí está el problema. Y aquí está el plan.
+
+267
+00:34:06.950 --> 00:34:08.320
+EFREN JUAREZ CASTILLO: ¿qué dice el plan?
+
+268
+00:34:08.440 --> 00:34:12.829
+EFREN JUAREZ CASTILLO: Coger este? Ve colocar B sobre C,
+
+269
+00:34:12.980 --> 00:34:22.179
+EFREN JUAREZ CASTILLO: coger A y colocar A sobre B. Este es el plan. Los pasos para llegar del estado inicial a la meta.
+
+270
+00:34:22.340 --> 00:34:26.550
+EFREN JUAREZ CASTILLO: Este ahorita lo lo lo seguimos intentando. Si no
+
+271
+00:34:27.270 --> 00:34:31.250
+EFREN JUAREZ CASTILLO: mira, me sigue, me sigue marcando igual, no este.
+
+272
+00:34:31.989 --> 00:34:33.770
+EFREN JUAREZ CASTILLO: Pero bueno, lo seguimos intentando.
+
+273
+00:34:36.159 --> 00:34:44.290
+EFREN JUAREZ CASTILLO: Este no. En el examen no te va a pasar eso porque en el examen es escrito. Es entender el código. Y eso es lo que quiero hoy, que entiendas. El código Vale.
+
+274
+00:34:45.389 --> 00:34:51.770
+EFREN JUAREZ CASTILLO: Entonces elegimos un motor, pulsamos plan y nos tendría que sacar el plan. Este es el plan no
+
+275
+00:34:52.360 --> 00:34:59.300
+EFREN JUAREZ CASTILLO: que dice: toma B, coloca B sobre C, toma A, coloca sobre B.
+
+276
+00:34:59.930 --> 00:35:01.759
+EFREN JUAREZ CASTILLO: Esta es la salida.
+
+277
+00:35:01.950 --> 00:35:05.490
+EFREN JUAREZ CASTILLO: ¿qué es lo que me estaban compartiendo los compañeros en la imagen.
+
+278
+00:35:05.600 --> 00:35:08.169
+EFREN JUAREZ CASTILLO: De hecho, esta es mi captura de de
+
+279
+00:35:08.280 --> 00:35:10.470
+EFREN JUAREZ CASTILLO: de la prueba que hice en la mañana. No.
+
+280
+00:35:10.570 --> 00:35:20.009
+EFREN JUAREZ CASTILLO: Aquí está mi archivo de dominio. Aquí está mi archivo de problema Aquí tampoco Yo voy a borrado el unamep. Uno ahí está, mire, no lo había borrado, ¿no?
+
+281
+00:35:20.170 --> 00:35:24.769
+EFREN JUAREZ CASTILLO: Y no tiene por qué interferir. Y aquí abajo genera un archivo, que es el plano.
+
+282
+00:35:24.970 --> 00:35:30.930
+EFREN JUAREZ CASTILLO: Y el plan B, que dice Pau plancha la salida que es Pickup, B no
+
+283
+00:35:31.060 --> 00:35:34.139
+EFREN JUAREZ CASTILLO: tomar B, ¿Qué significa tú estás en este caso?
+
+284
+00:35:34.330 --> 00:35:38.860
+EFREN JUAREZ CASTILLO: ¿qué es lo primero que vas a hacer, tomar B tómale
+
+285
+00:35:39.120 --> 00:35:45.450
+EFREN JUAREZ CASTILLO: y luego colocar B sobre C es Ok, Luego tomar A.
+
+286
+00:35:45.640 --> 00:35:53.920
+EFREN JUAREZ CASTILLO: Tomamos A, y luego colocar a sobre B de aquí, y ya estaríamos teniendo al este y
+
+287
+00:35:54.700 --> 00:35:56.120
+EFREN JUAREZ CASTILLO: esta torre no
+
+288
+00:35:57.590 --> 00:36:16.110
+EFREN JUAREZ CASTILLO: y las acciones, por ejemplo, tomar B, que es la primera acción y la que cada acción. Ustedes le dan clic aquí a los que les está funcionando. Le dan click aquí en las acciones. Y ustedes pueden ver acá el efecto, ¿no? Por ejemplo, tomar B, cuáles son los parámetros B, cuáles son las precauciones
+
+289
+00:36:16.480 --> 00:36:20.030
+EFREN JUAREZ CASTILLO: que be esté vacía, que beste en la mesa
+
+290
+00:36:20.220 --> 00:36:28.870
+EFREN JUAREZ CASTILLO: y que la mano esté este vacía. La mano robótica quieres tomar algo, pero la mano robótica está sosteniendo algo, No lo puedes tomar
+
+291
+00:36:29.830 --> 00:36:31.679
+EFREN JUAREZ CASTILLO: y cuáles son los efectos.
+
+292
+00:36:31.970 --> 00:36:35.649
+EFREN JUAREZ CASTILLO: Pues que veía no estar en la tabla, o sea, ¿por qué? Porque toma B
+
+293
+00:36:36.690 --> 00:36:41.380
+EFREN JUAREZ CASTILLO: entonces ya no ya nos queda en la mesa. Digo que B tampoco esté libre.
+
+294
+00:36:41.770 --> 00:36:48.109
+EFREN JUAREZ CASTILLO: que significa clive, pues que ve está libre, No hay nada sobre él. Pero si yo lo agarro, tampoco está libre
+
+295
+00:36:49.580 --> 00:36:50.540
+EFREN JUAREZ CASTILLO: y
+
+296
+00:36:51.390 --> 00:37:00.960
+EFREN JUAREZ CASTILLO: y que también deja de ser verdadero aquí. Este que la la la mano robótica está, no está vacía.
+
+297
+00:37:01.520 --> 00:37:03.240
+EFREN JUAREZ CASTILLO: ¿por qué? Porque estás obteniendo B,
+
+298
+00:37:03.480 --> 00:37:09.419
+EFREN JUAREZ CASTILLO: o sea, estas 3 acciones. Una, 2, 3 son acciones que se niegan. Ahora vamos a ver eso.
+
+299
+00:37:09.790 --> 00:37:12.080
+EFREN JUAREZ CASTILLO: Y la acción que se agrega
+
+300
+00:37:12.430 --> 00:37:21.820
+EFREN JUAREZ CASTILLO: es esta, que es sosteniendo. Ve, o sea, la mano, está sosteniendo, ve porque estas son acciones que se niegan Aquí tienen un no.
+
+301
+00:37:22.100 --> 00:37:24.239
+EFREN JUAREZ CASTILLO: pero ahorita. Voy a explicar esa forma. ¿vale?
+
+302
+00:37:25.250 --> 00:37:26.120
+EFREN JUAREZ CASTILLO: Bueno.
+
+303
+00:37:26.490 --> 00:37:26.990
+William Antonio Coba Jimenez: Profe de.
+
+304
+00:37:26.990 --> 00:37:28.300
+EFREN JUAREZ CASTILLO: Ahora vamos.
+
+305
+00:37:28.490 --> 00:37:29.260
+EFREN JUAREZ CASTILLO: Sí.
+
+306
+00:37:30.050 --> 00:37:32.239
+William Antonio Coba Jimenez: A la diapositiva anterior.
+
+307
+00:37:33.120 --> 00:37:34.140
+EFREN JUAREZ CASTILLO: Ajá.
+
+308
+00:37:36.240 --> 00:37:39.590
+William Antonio Coba Jimenez: Esta acción. Pick, Ut, y después S T, A, C.
+
+309
+00:37:40.990 --> 00:37:41.670
+EFREN JUAREZ CASTILLO: Mhm.
+
+310
+00:37:42.040 --> 00:37:47.300
+William Antonio Coba Jimenez: A qué se debe que vaya cambiando, que significa, porque.
+
+311
+00:37:47.300 --> 00:37:48.439
+EFREN JUAREZ CASTILLO: Y se.
+
+312
+00:37:48.440 --> 00:37:50.540
+William Antonio Coba Jimenez: ¿por qué no? Pick Pickup, Pick Ut.
+
+313
+00:37:51.760 --> 00:37:56.560
+EFREN JUAREZ CASTILLO: porque así está el problema. ¿no? O sea, es este es un programa ya programado. No
+
+314
+00:37:56.700 --> 00:37:58.719
+EFREN JUAREZ CASTILLO: es como cuando tú haces un ciclo.
+
+315
+00:37:59.150 --> 00:38:01.929
+EFREN JUAREZ CASTILLO: Y si me dijeras y por qué un ciclofour?
+
+316
+00:38:02.090 --> 00:38:07.900
+EFREN JUAREZ CASTILLO: Pues porque el programador se le ocurrió hacer un ciclofas. No pudo haber puesto un wine o cualquier otro ¿no?
+
+317
+00:38:08.230 --> 00:38:13.910
+EFREN JUAREZ CASTILLO: Pero aquí no hay instrucciones, sólo hay acciones
+
+318
+00:38:14.690 --> 00:38:19.000
+EFREN JUAREZ CASTILLO: y tú defines en tu mundo. Qué acciones son válidas
+
+319
+00:38:19.670 --> 00:38:22.350
+EFREN JUAREZ CASTILLO: y cuáles lo que no. Lo pones.
+
+320
+00:38:22.680 --> 00:38:26.230
+EFREN JUAREZ CASTILLO: este, pues, deja de es, no no es válido, no
+
+321
+00:38:26.860 --> 00:38:29.100
+EFREN JUAREZ CASTILLO: vale en plan Pick up se agarra.
+
+322
+00:38:29.480 --> 00:38:33.149
+EFREN JUAREZ CASTILLO: y tú dices, ¿Por qué no? Nada más a pilar y a pilar a pilar? Bueno.
+
+323
+00:38:33.760 --> 00:38:37.190
+EFREN JUAREZ CASTILLO: si tienes un brazo mecánico, Yo creo que lo
+
+324
+00:38:37.520 --> 00:38:43.180
+EFREN JUAREZ CASTILLO: pues para pi para pilar necesita tomar algo para después apilarlo.
+
+325
+00:38:44.510 --> 00:38:48.250
+EFREN JUAREZ CASTILLO: Si tú dices, no hay brazo mecánico en mi mundo, pues no lo pones.
+
+326
+00:38:48.710 --> 00:38:53.300
+EFREN JUAREZ CASTILLO: Pero eso es lo que tú decidas a la hora de programar. Entonces.
+
+327
+00:38:53.520 --> 00:38:58.890
+EFREN JUAREZ CASTILLO: ¿por qué? Porque así está programado pero ahorita. Vamos a avanzar un poquito más, porque eso viene más adelante. Vale.
+
+328
+00:38:59.720 --> 00:39:07.149
+EFREN JUAREZ CASTILLO: vamos ahora a hacerlo en visual Studio. Este coast sale Entonces vamos a abrir el visual. Studio Coud.
+
+329
+00:39:10.820 --> 00:39:16.739
+EFREN JUAREZ CASTILLO: Mhm Mhm, que es donde yo les recomiendo.
+
+330
+00:39:17.000 --> 00:39:29.130
+EFREN JUAREZ CASTILLO: digo, aunque es lo mismo. Si no funciona, ella no va a funcionar acá Este y aquí está
+
+331
+00:39:29.800 --> 00:39:32.059
+EFREN JUAREZ CASTILLO: visual. Studiopro Vale.
+
+332
+00:39:32.370 --> 00:39:36.200
+EFREN JUAREZ CASTILLO: Entonces voy a cerrar este holder.
+
+333
+00:39:37.600 --> 00:39:39.910
+EFREN JUAREZ CASTILLO: Pompón es esta.
+
+334
+00:39:40.070 --> 00:39:47.560
+EFREN JUAREZ CASTILLO: Tal está vacío visual. Studio sale que donde está lo visual estudio porque no tengo visual. Studio por.
+
+335
+00:39:47.900 --> 00:39:55.860
+EFREN JUAREZ CASTILLO: pues ya les había dicho que busquen visual un guión joder.
+
+336
+00:39:56.840 --> 00:40:01.719
+EFREN JUAREZ CASTILLO: Vale, Y aquí lo podemos descargar.
+
+337
+00:40:05.420 --> 00:40:09.090
+EFREN JUAREZ CASTILLO: vale y le das descargar, sale
+
+338
+00:40:09.240 --> 00:40:14.680
+EFREN JUAREZ CASTILLO: y lo descargas, ya tienes visual. Studio no pesa, es muy ligero.
+
+339
+00:40:15.930 --> 00:40:18.639
+EFREN JUAREZ CASTILLO: Y aquí tenemos las extensiones.
+
+340
+00:40:18.800 --> 00:40:26.549
+EFREN JUAREZ CASTILLO: Vale, aquí donde está este cuadrito. Este dice: extensiones. Ahí nos vamos.
+
+341
+00:40:27.140 --> 00:40:36.610
+EFREN JUAREZ CASTILLO: Entonces vamos a buscar una extensión para que entienda el P. D. L. Vamos a poner P Pdl si buscamos una extensión.
+
+342
+00:40:37.720 --> 00:40:42.719
+EFREN JUAREZ CASTILLO: y la extensión que queremos es precisamente
+
+343
+00:40:43.060 --> 00:40:48.170
+EFREN JUAREZ CASTILLO: esta que es Pdl Planning Domine Description Language. Esta
+
+344
+00:40:48.500 --> 00:40:51.950
+EFREN JUAREZ CASTILLO: sale la puedo identificar por el logo
+
+345
+00:40:52.410 --> 00:40:55.200
+EFREN JUAREZ CASTILLO: y por el autor. Quién es el autor.
+
+346
+00:40:55.810 --> 00:40:59.069
+EFREN JUAREZ CASTILLO: Jan Golenski, sale.
+
+347
+00:41:00.040 --> 00:41:02.420
+EFREN JUAREZ CASTILLO: Él es todo guiándoles tal.
+
+348
+00:41:02.780 --> 00:41:03.950
+EFREN JUAREZ CASTILLO: Este.
+
+349
+00:41:04.430 --> 00:41:14.369
+EFREN JUAREZ CASTILLO: Bueno, es esta. Vale Entonces nomás, busquen Facebook sale enviándoles. Entonces le Dan instalar.
+
+350
+00:41:14.750 --> 00:41:15.440
+EFREN JUAREZ CASTILLO: Vale.
+
+351
+00:41:15.890 --> 00:41:21.430
+EFREN JUAREZ CASTILLO: Esa es la extensión para que el visual studio Pop pueda entender el pedebell
+
+352
+00:41:21.540 --> 00:41:26.969
+EFREN JUAREZ CASTILLO: realmente nada más. Para que lo pueda entender, no lo cumpliré ahí. No planifica y le envía
+
+353
+00:41:27.110 --> 00:41:35.930
+EFREN JUAREZ CASTILLO: el problema. Le envía el el los archivos a un planificador remoto y el planificador remoto resuelve al final de cuentas. No vale.
+
+354
+00:41:36.100 --> 00:41:45.760
+EFREN JUAREZ CASTILLO: Pero primer punto, instálenlo. Suponiendo que ya lo tenemos instalado. Ahora vamos a abrir un folder donde tengamos nuestros archivos.
+
+355
+00:41:46.200 --> 00:41:50.709
+EFREN JUAREZ CASTILLO: Yo, la verdad. Lo más fácil que encuentro de hacer esto
+
+356
+00:41:51.770 --> 00:41:55.319
+EFREN JUAREZ CASTILLO: es arrastrar y soltar el folder, Es decir, en mi caso.
+
+357
+00:41:55.440 --> 00:41:58.610
+EFREN JUAREZ CASTILLO: este es el Folder, donde tengo mis 2 archivos.
+
+358
+00:42:00.570 --> 00:42:08.100
+EFREN JUAREZ CASTILLO: Ahí están mis 2 archivos. Nada más me voy al folder. Este es el Folder. Vale la Carpeta
+
+359
+00:42:08.530 --> 00:42:13.709
+EFREN JUAREZ CASTILLO: Entonces yo nada más arrastro la carpetita. Me la traigo para acá la suelto aquí.
+
+360
+00:42:14.280 --> 00:42:20.710
+EFREN JUAREZ CASTILLO: Y la vale, mi carpeta sigue guardada en el mismo lugar.
+
+361
+00:42:20.870 --> 00:42:25.069
+EFREN JUAREZ CASTILLO: Vale, nada más abre la carpeta como su espacio de trabajo vale
+
+362
+00:42:26.510 --> 00:42:29.239
+EFREN JUAREZ CASTILLO: y ya está ya está abierto, ¿no?
+
+363
+00:42:29.630 --> 00:42:39.290
+EFREN JUAREZ CASTILLO: Entonces aquí tú puedes abrir cualquier archivo, dominio, problema, dominio problem, este, etc. Sale.
+
+364
+00:42:39.570 --> 00:42:47.729
+EFREN JUAREZ CASTILLO: tienes aquí el archivo de dominio y el archivo de problema. Vale, como lo ejecutas aquí.
+
+365
+00:42:49.000 --> 00:42:56.160
+EFREN JUAREZ CASTILLO: Bueno, le das aquí en dominio o en problema, le das botón derecho.
+
+366
+00:42:56.910 --> 00:42:57.710
+EFREN JUAREZ CASTILLO: ¿vale?
+
+367
+00:42:58.230 --> 00:42:59.960
+EFREN JUAREZ CASTILLO: Y aquí te va a aparecer.
+
+368
+00:43:00.150 --> 00:43:03.810
+EFREN JUAREZ CASTILLO: Pbb: L Round Planner and Display de plan
+
+369
+00:43:04.130 --> 00:43:08.060
+EFREN JUAREZ CASTILLO: correr el planificador y desplegar el plano sale.
+
+370
+00:43:08.500 --> 00:43:10.620
+EFREN JUAREZ CASTILLO: Que es lo mismo que hiciste allá.
+
+371
+00:43:11.330 --> 00:43:15.880
+EFREN JUAREZ CASTILLO: Le damos clic aquí y
+
+372
+00:43:19.600 --> 00:43:21.590
+EFREN JUAREZ CASTILLO: estás corriendo.
+
+373
+00:43:24.620 --> 00:43:26.230
+EFREN JUAREZ CASTILLO: Ya le corro a alguien ahí.
+
+374
+00:43:35.210 --> 00:43:39.509
+Víctor Hugo Rodríguez Monzón: Pide una configuración de de plan. Luego, la primera vez.
+
+375
+00:43:40.460 --> 00:43:43.030
+EFREN JUAREZ CASTILLO: Ajá, o sea, la primera vez que te pide.
+
+376
+00:43:44.910 --> 00:43:45.719
+Víctor Hugo Rodríguez Monzón: A ver.
+
+377
+00:43:46.910 --> 00:43:48.330
+EFREN JUAREZ CASTILLO: Pide otro. El pescador No.
+
+378
+00:43:48.330 --> 00:43:50.199
+Víctor Hugo Rodríguez Monzón: Sí en New Planner configuration.
+
+379
+00:43:50.200 --> 00:43:55.920
+EFREN JUAREZ CASTILLO: Sí para los que están correndo sin Gracias por la imagen aquí. No
+
+380
+00:43:56.700 --> 00:44:04.390
+EFREN JUAREZ CASTILLO: crear New Planner Configuration Este ponla ahí, crear este plan configuration.
+
+381
+00:44:04.740 --> 00:44:07.930
+EFREN JUAREZ CASTILLO: Y aquí lo que tienen que poner
+
+382
+00:44:08.760 --> 00:44:14.930
+EFREN JUAREZ CASTILLO: entonces busca la extensión, instala. La extensión sale abre la carpeta.
+
+383
+00:44:15.130 --> 00:44:17.409
+EFREN JUAREZ CASTILLO: ahí está, hasta ahí está muy bien. Sale
+
+384
+00:44:18.150 --> 00:44:26.009
+EFREN JUAREZ CASTILLO: y seleccionar Planning Domain en visual studio. Code abre la paleta de comandos control. Shift P. En Windows
+
+385
+00:44:26.160 --> 00:44:29.460
+EFREN JUAREZ CASTILLO: o Linux tiene Linux. Acá. Está.
+
+386
+00:44:29.660 --> 00:44:34.409
+Victor Manuel Espinosa Villegas: Profe en visual es solo seleccionar. Hay planning hasta Services.
+
+387
+00:44:34.670 --> 00:44:39.119
+Victor Manuel Espinosa Villegas: danis asal cervizi. Ya el ahí ya estaría como el como el que tienes tú.
+
+388
+00:44:39.300 --> 00:44:40.359
+EFREN JUAREZ CASTILLO: Sí, sí.
+
+389
+00:44:40.610 --> 00:44:48.900
+EFREN JUAREZ CASTILLO: Entonces este control shippe, que sería la la forma de abrir el el menú en el
+
+390
+00:44:49.030 --> 00:44:55.940
+EFREN JUAREZ CASTILLO: Y el problema es que cuando se queda colgado es porque ya control ship y ahí están.
+
+391
+00:44:57.130 --> 00:45:03.469
+EFREN JUAREZ CASTILLO: Aquí es donde, pues a mí ya no me aparece este las opciones, pero ustedes sí
+
+392
+00:45:03.900 --> 00:45:07.509
+EFREN JUAREZ CASTILLO: funciona. No funcionan mal, dice, insta.
+
+393
+00:45:08.000 --> 00:45:12.479
+EFREN JUAREZ CASTILLO: ahí está esa opción. Luego acá me mandan otra
+
+394
+00:45:12.600 --> 00:45:16.460
+EFREN JUAREZ CASTILLO: que dice seleccionar y ejecutar en esta computadora?
+
+395
+00:45:16.940 --> 00:45:21.430
+EFREN JUAREZ CASTILLO: No, esa opción. No, Esa no es la que estamos probando.
+
+396
+00:45:21.870 --> 00:45:32.480
+Victor Manuel Espinosa Villegas: Mira ahí en el visual suyo abajo en la parte inferior izquierda. Dice planificar a services, toca ese que dice Planning hasta service.
+
+397
+00:45:32.840 --> 00:45:33.200
+EFREN JUAREZ CASTILLO: Mhm.
+
+398
+00:45:33.200 --> 00:45:37.059
+Victor Manuel Espinosa Villegas: Les aparece allá arriba y simplemente seleccionan ese. Y ya.
+
+399
+00:45:38.460 --> 00:45:38.860
+EFREN JUAREZ CASTILLO: Bueno.
+
+400
+00:45:38.860 --> 00:45:39.530
+Victor Manuel Espinosa Villegas: De la han.
+
+401
+00:45:39.530 --> 00:45:42.139
+EFREN JUAREZ CASTILLO: Es este solber plan Maisnes. Ahí está.
+
+402
+00:45:42.140 --> 00:45:42.780
+Victor Manuel Espinosa Villegas: Exacto.
+
+403
+00:45:43.380 --> 00:45:50.239
+EFREN JUAREZ CASTILLO: Ahí está ahí. Que no. Planning Acervece. Y aquí, Planning Acerves. Aquí dice Solber Tomain.
+
+404
+00:45:50.550 --> 00:45:51.390
+EFREN JUAREZ CASTILLO: Vale.
+
+405
+00:45:51.650 --> 00:46:00.329
+EFREN JUAREZ CASTILLO: el problema es que si se queda colgado. Es exactamente el mismo problema que estaba pasando allá. O sea, por ejemplo, aquí le das botón, derecho.
+
+406
+00:46:00.550 --> 00:46:04.869
+EFREN JUAREZ CASTILLO: correr el plan y desplegar el plan. Si se te queda colgado aquí,
+
+407
+00:46:05.360 --> 00:46:11.059
+EFREN JUAREZ CASTILLO: es porque nos está funcionando por el mismo motivo que no te funcionó en línea. Sales
+
+408
+00:46:11.390 --> 00:46:17.160
+EFREN JUAREZ CASTILLO: ese detalle, sí nos ha pasado, y
+
+409
+00:46:17.330 --> 00:46:22.709
+EFREN JUAREZ CASTILLO: en otras ocasiones les les he indicado, O sea, si ese problema.
+
+410
+00:46:22.920 --> 00:46:32.500
+EFREN JUAREZ CASTILLO: a mí me queda Discovery en parte, eso sí, cuando te aparece, se queda colgado aquí, ya no va a avanzar. ¿por qué no avanza? Porque precisamente te está dando el mismo problema
+
+411
+00:46:32.710 --> 00:46:34.410
+EFREN JUAREZ CASTILLO: que te estaba dando.
+
+412
+00:46:37.190 --> 00:46:48.890
+EFREN JUAREZ CASTILLO: Vale, Es el mismo caso. Vale que tú le dabas cargar y este cargabas el dominio y
+
+413
+00:46:49.310 --> 00:46:56.300
+EFREN JUAREZ CASTILLO: y le dabas cargar y seleccionabas. El problem
+
+414
+00:46:57.630 --> 00:47:05.129
+EFREN JUAREZ CASTILLO: sale ya tenía los 2, y el problema es aquí no que no te está cargando el sol. Ese es el problema.
+
+415
+00:47:05.810 --> 00:47:13.310
+EFREN JUAREZ CASTILLO: o sea, es el mismo problema. No está, o sea, el que lo está haciendo aquí intentando contactar al al servidor remoto. Y es ahí donde no
+
+416
+00:47:13.420 --> 00:47:21.960
+EFREN JUAREZ CASTILLO: cuando la Okay, ¿Qué pasa si, o sea, esto es, temporal, llega a fallar si
+
+417
+00:47:22.420 --> 00:47:28.470
+EFREN JUAREZ CASTILLO: a veces llega a fallar. Es cierto, si te pasa esto
+
+418
+00:47:30.680 --> 00:47:35.790
+EFREN JUAREZ CASTILLO: en el último de los casos de que esto ya lo intentas varias veces, y no te funciona.
+
+419
+00:47:36.290 --> 00:47:38.490
+EFREN JUAREZ CASTILLO: Bueno, te voy a dar una opción.
+
+420
+00:47:38.700 --> 00:47:42.050
+EFREN JUAREZ CASTILLO: Este que no le había puesto en mis diapositivas
+
+421
+00:47:42.550 --> 00:47:46.960
+EFREN JUAREZ CASTILLO: como lo probé. Y dije, no, no, no va a fallar. Esta vez no va a fallar
+
+422
+00:47:47.360 --> 00:47:52.020
+EFREN JUAREZ CASTILLO: este, pero este ya me ha dado ese problema en otras ocasiones.
+
+423
+00:47:52.910 --> 00:48:03.340
+EFREN JUAREZ CASTILLO: Entonces permítame, están sesión de laboratorio aquí. Está.
+
+424
+00:48:11.220 --> 00:48:16.650
+EFREN JUAREZ CASTILLO: Entonces voy a tener que recurrir a mis diapositivas anteriores en el
+
+425
+00:48:29.260 --> 00:48:36.140
+EFREN JUAREZ CASTILLO: miren. Ahí es donde, o sea, cuando te carga. Bien, tú le das a. Y este correr el el planificador
+
+426
+00:48:36.500 --> 00:48:40.669
+EFREN JUAREZ CASTILLO: Aquí no le das correr tu indicador y desplegar el resultado sale.
+
+427
+00:48:40.880 --> 00:48:45.300
+EFREN JUAREZ CASTILLO: Y ya después te permite elegir los planificadores no ahí mismo
+
+428
+00:48:45.490 --> 00:48:52.310
+EFREN JUAREZ CASTILLO: que sería el Bf: W S. Y en la mafias. Ahí están los puedes elegir ahí. ¿vale?
+
+429
+00:48:52.840 --> 00:48:57.099
+EFREN JUAREZ CASTILLO: Y A, y en
+
+430
+00:48:58.040 --> 00:49:05.199
+EFREN JUAREZ CASTILLO: sale. Y cómo te debería de dar el plan, pues así te te va. Te da un plan Aquí al lado, no te dice.
+
+431
+00:49:05.980 --> 00:49:16.699
+EFREN JUAREZ CASTILLO: te da ahí el este, puedes exportar el plan como un archivo, también tienes esa opción valida el plano.
+
+432
+00:49:16.900 --> 00:49:25.609
+EFREN JUAREZ CASTILLO: La otra opción es Piper, Plan Esta te la voy a dejar. No la voy a hacer. Ahorita ahí. La dejo para que la hagas este, pero que es Peter plano.
+
+433
+00:49:26.430 --> 00:49:32.200
+EFREN JUAREZ CASTILLO: Peterplan es un planificador Pdl, ligero educativo y hecho en Python.
+
+434
+00:49:32.300 --> 00:49:49.830
+EFREN JUAREZ CASTILLO: Entonces, espere de L. Python y simbólica, no. Entonces, ¿para qué todo sirve para resolver problemas de planificación, bla, bla, bla, entonces esto lo puede resolver. O sea, si este es el plan B, que te dejo por si lo intentas, si lo intentas hoy, no te funciona, Inténtalo al rato, mañana.
+
+435
+00:49:50.350 --> 00:49:52.869
+EFREN JUAREZ CASTILLO: este te te funcionará. Seguramente.
+
+436
+00:49:53.450 --> 00:50:08.460
+EFREN JUAREZ CASTILLO: Pero aquí hablo de cómo instalar hacer la instalación en visual. Studio Ford: Aquí sí, requerirías Python, O sea, aquí pondrías Pip Install peterplan este y compruebas la la instalación
+
+437
+00:50:09.640 --> 00:50:12.919
+EFREN JUAREZ CASTILLO: y tu tu es tu carpeta.
+
+438
+00:50:13.050 --> 00:50:25.249
+EFREN JUAREZ CASTILLO: ¿vale? Y cómo ejecutas el planificador ¿no? Este. Y aquí viene un ejemplo. Tiene un archivo de configuración aquí que normalmente te da.
+
+439
+00:50:25.580 --> 00:50:32.830
+EFREN JUAREZ CASTILLO: tienes que agregar, se lo genera. Y aquí viene la información de aquí viene como correrlo.
+
+440
+00:50:33.280 --> 00:50:38.949
+EFREN JUAREZ CASTILLO: y la otra opción todavía es Unifi Planning en Coll? Ab: No.
+
+441
+00:50:39.070 --> 00:50:43.140
+EFREN JUAREZ CASTILLO: este. Entonces yo te voy a dejar estas este
+
+442
+00:50:45.230 --> 00:50:48.480
+EFREN JUAREZ CASTILLO: esas opciones, te las voy a dejar.
+
+443
+00:50:49.340 --> 00:50:55.219
+EFREN JUAREZ CASTILLO: digo estas opciones. Yo ya no las había contemplado porque probé,
+
+444
+00:50:56.040 --> 00:51:01.720
+EFREN JUAREZ CASTILLO: ahí está. Y paso estas diaposiciones diapositivas de hiperplan.
+
+445
+00:51:02.360 --> 00:51:07.060
+EFREN JUAREZ CASTILLO: las voy a agregar a mis diapositivas y la de Colab.
+
+446
+00:51:10.540 --> 00:51:17.250
+EFREN JUAREZ CASTILLO: Entonces modifico mis diapositivas ahorita para agregarte esas opciones.
+
+447
+00:51:20.960 --> 00:51:32.790
+EFREN JUAREZ CASTILLO: Mhm: Entonces a aquí es ejecutar plancitador en línea. Black. Visual Studio.
+
+448
+00:51:42.290 --> 00:51:46.580
+EFREN JUAREZ CASTILLO: Bueno, aquí lo voy a. Lo voy a poner ahi.
+
+449
+00:51:47.480 --> 00:51:51.529
+EFREN JUAREZ CASTILLO: y lo voy a poner la otra opción. Sale de Pepperplan.
+
+450
+00:51:52.940 --> 00:51:56.079
+EFREN JUAREZ CASTILLO: vale ahí. Las voy a dejar en las diapositivas. ¿vale?
+
+451
+00:51:57.080 --> 00:52:05.259
+EFREN JUAREZ CASTILLO: Bueno, pero independientemente de eso, entiendo que no les puede funcionar ahorita algunos, Pero este
+
+452
+00:52:05.980 --> 00:52:10.430
+EFREN JUAREZ CASTILLO: tengo que explicar, no la la teoría o los conceptos de lo que hay detrás de todo esto.
+
+453
+00:52:10.970 --> 00:52:18.569
+EFREN JUAREZ CASTILLO: Entonces, aquí es ejecutar el plan en visual studio code. Y este
+
+454
+00:52:18.770 --> 00:52:26.110
+EFREN JUAREZ CASTILLO: dice que hemos seleccionado el motor bien visual Studio. ¿en qué parte hemos seleccionado el motor te refieres al planificador.
+
+455
+00:52:29.590 --> 00:52:30.770
+EFREN JUAREZ CASTILLO: No entiendo
+
+456
+00:52:31.560 --> 00:52:48.709
+EFREN JUAREZ CASTILLO: este okay. Este P. D. L sería aquí, abre el problem ejecuta pdl rolón de planes. Han visualizado el plan y eliges, un planificador, lamafies Wf y revisas. El plan sale, te da el plan, también.
+
+457
+00:52:49.570 --> 00:52:52.270
+EFREN JUAREZ CASTILLO: Vale ahora
+
+458
+00:52:54.310 --> 00:53:05.269
+EFREN JUAREZ CASTILLO: preguntas, abran sus aunque no se ejecute, aunque no se ejecute, si le está marcando error aún y con el error. Observen lo siguiente.
+
+459
+00:53:06.040 --> 00:53:10.800
+EFREN JUAREZ CASTILLO: tenemos 2 archivos, 1 de problema y otro de dominio.
+
+460
+00:53:11.710 --> 00:53:16.320
+EFREN JUAREZ CASTILLO: Pregunta: ¿qué nombre enlaza los archivos
+
+461
+00:53:17.000 --> 00:53:27.270
+EFREN JUAREZ CASTILLO: a ver, vean el código y cómo se enlazan esos 2 archivos, es decir, cómo se enlaza del archivo de dominio al archivo de P de de de
+
+462
+00:53:28.220 --> 00:53:38.279
+EFREN JUAREZ CASTILLO: de este de problem con el dominio. ¿es correcto. Sale entonces el archivo de dominio tiene un nombre
+
+463
+00:53:38.630 --> 00:53:42.639
+EFREN JUAREZ CASTILLO: que dice dominio de bloques. Así se llama el dominio.
+
+464
+00:53:43.300 --> 00:53:44.090
+EFREN JUAREZ CASTILLO: Sale.
+
+465
+00:53:44.250 --> 00:53:48.919
+EFREN JUAREZ CASTILLO: Y si tú te vas al al problema aquí. Te dice
+
+466
+00:53:49.400 --> 00:53:56.109
+EFREN JUAREZ CASTILLO: cuál es el dominio de ese problema, O sea, este problema utiliza el dominio de bloques
+
+467
+00:53:56.460 --> 00:53:59.099
+EFREN JUAREZ CASTILLO: que tú puedes tener un dominio, el dominio.
+
+468
+00:53:59.690 --> 00:54:04.830
+EFREN JUAREZ CASTILLO: ponen las reglas de cómo funciona el mundo. Y puedes incluso tener varios problemas.
+
+469
+00:54:06.650 --> 00:54:20.720
+EFREN JUAREZ CASTILLO: ¿no? Este lo adecuado es que un dominio pueda tener varios problemas, o sea, con un dominio. Tú puedes tener varios problemas, no que un problema pueda tener este más dominio. Bueno, no lo he intentado. Así sale
+
+470
+00:54:21.040 --> 00:54:23.179
+EFREN JUAREZ CASTILLO: lo común. Es. Tú tienes un dominio.
+
+471
+00:54:23.360 --> 00:54:26.409
+EFREN JUAREZ CASTILLO: El dominio dice cómo funcionan las cosas en el límite.
+
+472
+00:54:26.980 --> 00:54:30.429
+EFREN JUAREZ CASTILLO: Y tal vez tú en ese mundo quieras resolver varios problemas.
+
+473
+00:54:30.950 --> 00:54:33.390
+EFREN JUAREZ CASTILLO: Puedes tener varios archivos de problemas, vale
+
+474
+00:54:33.780 --> 00:54:40.890
+EFREN JUAREZ CASTILLO: Luego dice con qué planificadores ejecutaste el ejemplo, pues tal vez con el de la mafia o no sé cuál.
+
+475
+00:54:42.920 --> 00:54:48.590
+EFREN JUAREZ CASTILLO: Bueno, aquí vemos este el domain bloques. Este es el que enlaza el planificador
+
+476
+00:54:48.710 --> 00:54:51.680
+EFREN JUAREZ CASTILLO: de F. W. S. O la mafirs
+
+477
+00:54:51.810 --> 00:55:00.880
+EFREN JUAREZ CASTILLO: y las relaciones finales de la torre, las relaciones finales, que es el plan que sería ya esté sobre B y B. Este. Sobre
+
+478
+00:55:02.280 --> 00:55:06.759
+EFREN JUAREZ CASTILLO: aquí está la otra opción de Pepperplan. No nos va a dar tiempo.
+
+479
+00:55:07.130 --> 00:55:10.560
+EFREN JUAREZ CASTILLO: Por eso me lo brinco. Y la otra es
+
+480
+00:55:11.000 --> 00:55:17.389
+EFREN JUAREZ CASTILLO: con Unifire Planning, o sea, Unifire Planning, también lo puedes instalar es Python.
+
+481
+00:55:17.770 --> 00:55:22.820
+EFREN JUAREZ CASTILLO: o lo puedes abrir en colab también sin ningún problema. Sales. Si ya quieres trabajar en línea, sale
+
+482
+00:55:22.960 --> 00:55:25.390
+EFREN JUAREZ CASTILLO: entonces aquí aquí te estoy diciendo, no
+
+483
+00:55:25.610 --> 00:55:31.770
+EFREN JUAREZ CASTILLO: plann domains, puede fallar. Aunque el dominio del problema del Pdbl esté incorrecto, vale
+
+484
+00:55:32.540 --> 00:55:38.770
+EFREN JUAREZ CASTILLO: el objetivo didáctico no es instalar herramientas, sino comprender dominio y problema, y el plan general.
+
+485
+00:55:39.190 --> 00:55:47.120
+EFREN JUAREZ CASTILLO: Por eso se propone una vía alternativa. Ejecutar el plan ilustrador desde un cuaderno remoto. Eso es lo que la otra opción no
+
+486
+00:55:47.700 --> 00:55:57.210
+EFREN JUAREZ CASTILLO: sale. Entonces, ahí está, este, o sea, te estoy dando 2 opciones. Una con Unifire Planning en Col Ab.
+
+487
+00:55:57.440 --> 00:56:10.260
+EFREN JUAREZ CASTILLO: Sale, que aquí está instalando. Unity Planning. Vale. Entonces este, bueno, ahí bien, vale, vale, Y
+
+488
+00:56:11.880 --> 00:56:24.650
+EFREN JUAREZ CASTILLO: con los 2 motores debe dar el mismo resultado? No necesariamente en este caso, sí, porque es un plan muy sencillo, vale, pero a veces no nos da el mismo plan. Pero la idea es que si nos lleva al mismo objetivo.
+
+489
+00:56:24.930 --> 00:56:30.380
+EFREN JUAREZ CASTILLO: ahora vamos entendiendo que tiene cada archivo, sale, que tiene el dominio.
+
+490
+00:56:30.840 --> 00:56:36.970
+EFREN JUAREZ CASTILLO: El dominio tiene las reglas del mundo de bloques. En este caso, o sea, las reglas del mundo sale.
+
+491
+00:56:37.350 --> 00:56:42.729
+EFREN JUAREZ CASTILLO: tiene 2 cosas predicados que describen sus Estados. Cuáles son los predicados?
+
+492
+00:56:43.620 --> 00:56:47.780
+EFREN JUAREZ CASTILLO: Vámonos ahí El domingo. Sale. Aquí están los predicados ahí está
+
+493
+00:56:48.410 --> 00:56:52.160
+EFREN JUAREZ CASTILLO: aquí. Inicia Estos son los predicados.
+
+494
+00:56:52.700 --> 00:57:03.529
+EFREN JUAREZ CASTILLO: ¿quién ¿Qué son esos predicados por los predicados? Cuando Cuando vimos este lógica clásica, sale hablábamos
+
+495
+00:57:03.750 --> 00:57:08.430
+EFREN JUAREZ CASTILLO: de un predicado, un predicado por ser verdadero o falso, dale nada más.
+
+496
+00:57:08.600 --> 00:57:18.930
+EFREN JUAREZ CASTILLO: Entonces, por ejemplo, aquí los predicados, como se conforman con una palabra. Por ejemplo, este clear no Dale.
+
+497
+00:57:19.620 --> 00:57:21.420
+EFREN JUAREZ CASTILLO: Y el predicado es cliente.
+
+498
+00:57:21.910 --> 00:57:25.680
+EFREN JUAREZ CASTILLO: Y aquí estaba un parámetro que es X.
+
+499
+00:57:26.800 --> 00:57:28.930
+EFREN JUAREZ CASTILLO: Entonces X, es una variable.
+
+500
+00:57:29.720 --> 00:57:35.919
+EFREN JUAREZ CASTILLO: Y lo que toma el valor de X, Lo que va a evaluar de alguna manera es si está libre.
+
+501
+00:57:36.460 --> 00:57:41.970
+EFREN JUAREZ CASTILLO: X, está libre, La respuesta solo es verdadero o falso.
+
+502
+00:57:42.660 --> 00:57:48.949
+EFREN JUAREZ CASTILLO: Sí, clear es palabra reservada. No, realmente son espacios nada más.
+
+503
+00:57:49.300 --> 00:57:53.439
+EFREN JUAREZ CASTILLO: porque en tu mundo tal vez no necesites clic, necesitas
+
+504
+00:57:53.640 --> 00:57:59.720
+EFREN JUAREZ CASTILLO: saber no sé si si si el si la botella está destapada.
+
+505
+00:58:00.830 --> 00:58:06.560
+EFREN JUAREZ CASTILLO: entonces tú haces un enunciado que pones destapados y recibe como parámetro de la botella ¿no?
+
+506
+00:58:06.980 --> 00:58:11.149
+EFREN JUAREZ CASTILLO: Y te va a decir si está destapado o no está destapado realmente. Es lógica.
+
+507
+00:58:11.610 --> 00:58:24.379
+EFREN JUAREZ CASTILLO: Sale entonces los predicados son funciones, no son funciones, Vale, Son proposiciones que describen el mundo
+
+508
+00:58:25.170 --> 00:58:31.310
+EFREN JUAREZ CASTILLO: y pueden ser verdaderos o falsos. Se pueden llamar como tú quieras ahorita. Vamos más allá, ¿verdad?
+
+509
+00:58:31.770 --> 00:58:38.929
+EFREN JUAREZ CASTILLO: Entonces, tenemos los predicados que hace un predicado, describe los Estados.
+
+510
+00:58:39.450 --> 00:58:43.759
+EFREN JUAREZ CASTILLO: o sea, un conjunto de predicados, describe un Estado como está el mundo
+
+511
+00:58:44.150 --> 00:58:50.510
+EFREN JUAREZ CASTILLO: y las acciones son las que pueden cambiar esos Estados, o sea, aquí están las acciones. No, Aquí está una acción.
+
+512
+00:58:50.670 --> 00:58:58.259
+EFREN JUAREZ CASTILLO: identifique nada más. ¿dónde empieza una acción? Por ejemplo, esta es la acción Pick Up, o sea, la la la la la acción coger
+
+513
+00:58:58.810 --> 00:59:02.680
+EFREN JUAREZ CASTILLO: vale tomar sale. Esa es una acción.
+
+514
+00:59:02.990 --> 00:59:11.250
+EFREN JUAREZ CASTILLO: Te puede llamar así. No es una palabra reservada. Se puede llamar soltar. Se puede llamar agarrar
+
+515
+00:59:11.820 --> 00:59:15.620
+EFREN JUAREZ CASTILLO: como le quieras llamar el nombre, Se lo pones Tú vale.
+
+516
+00:59:15.760 --> 00:59:31.959
+EFREN JUAREZ CASTILLO: Por ejemplo, aquí tomar acción, tomar empieza en un paréntesis, cierra paréntesis, comienza con 2 puntos action. Este es el nombre que le das a la acción como tú le quieras llamar. Y estos son los parámetros. Estas son las precondiciones, y
+
+517
+00:59:32.040 --> 00:59:37.389
+EFREN JUAREZ CASTILLO: y y estos son los efectos, Es decir, una acción, tiene parámetros.
+
+518
+00:59:37.540 --> 00:59:40.639
+EFREN JUAREZ CASTILLO: precondiciones y efectos, pero ahorita vamos, allá sale
+
+519
+00:59:42.580 --> 00:59:45.300
+EFREN JUAREZ CASTILLO: y que tiene un pre un problema.
+
+520
+00:59:45.780 --> 00:59:52.550
+EFREN JUAREZ CASTILLO: pues es una situación concreta del dominio, sale, tiene objetos? Vamos al problema?
+
+521
+00:59:52.830 --> 00:59:54.940
+EFREN JUAREZ CASTILLO: Problema, tiene objetos a pie.
+
+522
+00:59:55.440 --> 01:00:00.459
+EFREN JUAREZ CASTILLO: Los objetos son el objeto A, B y C Vale.
+
+523
+01:00:00.630 --> 01:00:05.649
+EFREN JUAREZ CASTILLO: y también tiene el estado inicial, la meta. ¿cuál es el estado inicial, acá
+
+524
+01:00:06.020 --> 01:00:12.950
+EFREN JUAREZ CASTILLO: el estado inicial es Init. Desde aquí hasta acá Vale, Este es el estado inicial.
+
+525
+01:00:14.330 --> 01:00:16.169
+EFREN JUAREZ CASTILLO: ¿qué dice el estado inicial?
+
+526
+01:00:17.680 --> 01:00:21.280
+EFREN JUAREZ CASTILLO: A Está en la mesa. Pero si yo pongo aquí
+
+527
+01:00:21.460 --> 01:00:26.450
+EFREN JUAREZ CASTILLO: un predicado con table a ese predicado, tiene que estar en el dominio.
+
+528
+01:00:26.980 --> 01:00:31.170
+EFREN JUAREZ CASTILLO: como te digo, nada más que acá es el predicado general. No
+
+529
+01:00:31.430 --> 01:00:37.330
+EFREN JUAREZ CASTILLO: dice on table X, quien es X, es una variable, es un espacio, cualquier cosa, ¿no?
+
+530
+01:00:37.780 --> 01:00:44.109
+EFREN JUAREZ CASTILLO: Y entonces acá. En el problema ya dice contable. ¿quién es a este objeto que está aquí?
+
+531
+01:00:44.530 --> 01:00:47.909
+EFREN JUAREZ CASTILLO: Entonces, ¡Ah, ya tomó el valor de una variable, no
+
+532
+01:00:48.490 --> 01:00:54.479
+EFREN JUAREZ CASTILLO: on table B, on Table, C, o sea A, B y C, están en la mesa
+
+533
+01:00:54.660 --> 01:01:03.219
+EFREN JUAREZ CASTILLO: clear A: Obviamente, si lo pongo aquí es porque existe en el dominio. En el dominio. Existe un predicado que es clear X.
+
+534
+01:01:03.690 --> 01:01:11.840
+EFREN JUAREZ CASTILLO: Entonces acá. El problema. Estoy diciendo clear a Clear Beits, o sea, los 3 objetos están libres, ¿vale?
+
+535
+01:01:12.200 --> 01:01:18.780
+EFREN JUAREZ CASTILLO: Y aquí estoy diciendo hand empty, que es este, pues es otro predicado tiene que estar en el dominio
+
+536
+01:01:19.430 --> 01:01:20.360
+EFREN JUAREZ CASTILLO: ente.
+
+537
+01:01:20.810 --> 01:01:27.090
+EFREN JUAREZ CASTILLO: Es un predicado y no recibe ningún parámetro simple y sencillamente dice: se cumple esto y ya
+
+538
+01:01:27.610 --> 01:01:34.530
+EFREN JUAREZ CASTILLO: que es, pues para nosotros significa que la la la pinza está vacía, no la mano estaba la mano está vacía, ¿no?
+
+539
+01:01:34.890 --> 01:01:44.139
+EFREN JUAREZ CASTILLO: Entonces El problema es, dice el estado inicial, es A, B C, Están en la mesa A, B, C, están libres y la mano está vacía
+
+540
+01:01:44.400 --> 01:01:47.630
+EFREN JUAREZ CASTILLO: vale y dice cuál es la meta.
+
+541
+01:01:48.600 --> 01:01:55.929
+EFREN JUAREZ CASTILLO: La meta dice acá A indica que todos los demás están unidos por un ant.
+
+542
+01:01:56.520 --> 01:02:02.099
+EFREN JUAREZ CASTILLO: Aquí hay 2 2 predicados on A B, o sea, A está sobre B,
+
+543
+01:02:02.540 --> 01:02:08.620
+EFREN JUAREZ CASTILLO: ya que aunque el alma está aquí en medio, dice on B, C y Bestia sobre C.
+
+544
+01:02:08.830 --> 01:02:14.390
+EFREN JUAREZ CASTILLO: El Lance pone al inicio en medio de los 2, y el An puede aplicar no tan solo a 2 a muchos
+
+545
+01:02:14.550 --> 01:02:17.749
+EFREN JUAREZ CASTILLO: indica. Es este solamente A.
+
+546
+01:02:18.300 --> 01:02:31.960
+EFREN JUAREZ CASTILLO: No hay palabras reservadas. Las únicas palabras reservadas de aquí son: define Problem domain oye Inid. Las palabritas azules son las palabras reservadas. Todo lo demás no son palabras reservadas.
+
+547
+01:02:32.110 --> 01:02:38.300
+EFREN JUAREZ CASTILLO: Olvídense del lenguaje. Por eso les decía yo, cuando me decían, oiga. Nos va a enseñar Python. Les dije que Python está fácil.
+
+548
+01:02:39.670 --> 01:02:45.259
+EFREN JUAREZ CASTILLO: No es necesario que le enseñemos Python aquí Casi no hay palabras observadas. Es lógicas.
+
+549
+01:02:45.450 --> 01:02:53.519
+EFREN JUAREZ CASTILLO: Entonces aquí estamos definiendo cuál es la meta. La meta es que se cumpla, ya está sobre B I,
+
+550
+01:02:54.020 --> 01:03:04.299
+EFREN JUAREZ CASTILLO: que de este sobre C. Pero ahorita, vamos a ir ahí, aguánteme, tantito. Vamos. Todavía no llover. Nada más entiende qué tiene el dominio, tiene 2 cosas: los predicados
+
+551
+01:03:04.340 --> 01:03:17.630
+EFREN JUAREZ CASTILLO: y las acciones que tiene el problema: los objetos, el estado inicial y la meta con eso que me entendiste. Ya estoy bien servido en esta diapositiva. Lo demás son preguntas que ahorita Voy para eso. ¿vale?
+
+552
+01:03:18.430 --> 01:03:22.190
+EFREN JUAREZ CASTILLO: Ahora, cómo comienza un dominio, sale.
+
+553
+01:03:22.320 --> 01:03:26.070
+EFREN JUAREZ CASTILLO: dice the fine domain bloques, sale
+
+554
+01:03:26.990 --> 01:03:35.789
+EFREN JUAREZ CASTILLO: the find abre la definición completa. Si se dan cuenta desfingl abre el paréntesis y el paréntesis que cierra el Desfint es el que cierra hasta Acá abajo.
+
+555
+01:03:36.010 --> 01:03:39.490
+EFREN JUAREZ CASTILLO: o sea, toda la definición. Aquí son puros paréntesis.
+
+556
+01:03:39.880 --> 01:03:45.169
+EFREN JUAREZ CASTILLO: Vemos Acá en el Domai este paréntesis que abre aquí
+
+557
+01:03:45.330 --> 01:03:47.439
+EFREN JUAREZ CASTILLO: es el que cierra hasta Acá
+
+558
+01:03:48.230 --> 01:03:52.070
+EFREN JUAREZ CASTILLO: tal o sea, todos son paréntesis. Realmente todos están englobados.
+
+559
+01:03:52.210 --> 01:04:04.149
+EFREN JUAREZ CASTILLO: Este por paréntesis de fin desfing es la definición de todo tu dominio. Aquí ponemos definió dominio, bloque. Es como se llama mi dominio. Mi dominio se llama
+
+560
+01:04:04.410 --> 01:04:12.040
+EFREN JUAREZ CASTILLO: lo que sale. Es lo único que tenemos aquí vale este ok afecto.
+
+561
+01:04:12.690 --> 01:04:18.260
+EFREN JUAREZ CASTILLO: Entonces doma en bloques, declara el nombre interno del dominio, como se llama el dominio.
+
+562
+01:04:18.660 --> 01:04:26.609
+EFREN JUAREZ CASTILLO: Vamos. Este lego dice river coin strips
+
+563
+01:04:26.940 --> 01:04:30.640
+EFREN JUAREZ CASTILLO: Vale, ¿Qué son los los wine.
+
+564
+01:04:31.060 --> 01:04:36.829
+EFREN JUAREZ CASTILLO: Los recuadros se vea como cuando incluyes librerías. Sale.
+
+565
+01:04:37.040 --> 01:04:46.640
+EFREN JUAREZ CASTILLO: dice, recurrimos streets. Es decir, vamos a utilizar la librería de strips. ¿qué es strips strips. Viene de Stand Stanford Research Institute.
+
+566
+01:04:46.770 --> 01:04:52.799
+EFREN JUAREZ CASTILLO: El Problem Sol Streeps es la lógica mediante la cual
+
+567
+01:04:52.920 --> 01:04:59.900
+EFREN JUAREZ CASTILLO: nosotros describimos las acciones y, según el estándar de Strips, Sale
+
+568
+01:05:00.370 --> 01:05:08.460
+EFREN JUAREZ CASTILLO: el planificador describe una acción con 2 cuestiones: las precondiciones y los efectos.
+
+569
+01:05:08.670 --> 01:05:18.519
+EFREN JUAREZ CASTILLO: y hablamos de las acciones, las acciones tienen precondición, es decir, si quieres realizar una acción.
+
+570
+01:05:18.710 --> 01:05:25.619
+EFREN JUAREZ CASTILLO: Imagínate que estás jugando ajedrez y tú dices, voy a mover la pieza que es el rey.
+
+571
+01:05:26.280 --> 01:05:27.920
+EFREN JUAREZ CASTILLO: Hay una precondición.
+
+572
+01:05:28.150 --> 01:05:43.240
+EFREN JUAREZ CASTILLO: tiene que existir el rey. ¿qué pasa si tú quieres mover el rey y no existe el rey. No lo puedes mover porque no existe. No puedes mover algo que no existe. Entonces una precondición es si quieres mover el rey. Una precondición es que la pieza del rey existe.
+
+573
+01:05:43.850 --> 01:05:51.720
+EFREN JUAREZ CASTILLO: Esas son precondiciones, darle condiciones que deben ser verdaderas antes de ejecutar esa acción. Vale.
+
+574
+01:05:51.860 --> 01:05:56.629
+EFREN JUAREZ CASTILLO: entonces son hechos que deben ser verdaderos antes de ejecutar.
+
+575
+01:05:56.770 --> 01:06:05.090
+EFREN JUAREZ CASTILLO: y los efectos son los hechos que se agregan o eliminan. Y aquí hay 2 palabras: agregan.
+
+576
+01:06:05.260 --> 01:06:10.830
+EFREN JUAREZ CASTILLO: y el inventario, o sea, unos hechos se agregan y otros hechos se eliminan.
+
+577
+01:06:11.840 --> 01:06:18.030
+EFREN JUAREZ CASTILLO: Entonces, ¿quién define la estructura de una acción trips y
+
+578
+01:06:18.620 --> 01:06:25.389
+EFREN JUAREZ CASTILLO: por eso nosotros estamos indicando que estamos utilizando streets. Nuestras acciones van a seguir esa estructura. Sale
+
+579
+01:06:26.530 --> 01:06:35.860
+EFREN JUAREZ CASTILLO: ahora, vamos a los predicados. Es decir, empezamos. Empezamos con lo primero. Voy. Me voy pasito a pasito, ¿no? Si así lo único que hemos visto es.
+
+580
+01:06:36.030 --> 01:06:39.030
+EFREN JUAREZ CASTILLO: Ya vimos aquí, que es esta línea.
+
+581
+01:06:39.410 --> 01:06:54.019
+EFREN JUAREZ CASTILLO: Ya vimos que es esta línea, y ahora vamos a ver qué son los predicados. Es decir, voy explicando pasito a pasito para que lo vayas entendiendo, Vale, pon atención, no pierdas el hilo, por favor.
+
+582
+01:06:55.990 --> 01:06:58.820
+EFREN JUAREZ CASTILLO: Y aquí,
+
+583
+01:06:59.290 --> 01:07:07.960
+EFREN JUAREZ CASTILLO: ¿qué son los predicados? Sale un predicado. Es una proposición que puede ser verdadera o falsa. Su única estructura es que
+
+584
+01:07:08.320 --> 01:07:13.340
+EFREN JUAREZ CASTILLO: abre un paréntesis y va a cerrar con un paréntesis, Sale
+
+585
+01:07:13.860 --> 01:07:18.809
+EFREN JUAREZ CASTILLO: y va a tener una palabra como aquí. La palabra on vale
+
+586
+01:07:19.450 --> 01:07:27.080
+EFREN JUAREZ CASTILLO: estas palabras, por ejemplo, aquí On Tatebo. Este es el nombre del predicado clif de la
+
+587
+01:07:27.300 --> 01:07:38.209
+EFREN JUAREZ CASTILLO: tan ente. Ese es el nombre del predicado Holden. Ese es el nombre del predicado. Sale esos nombres del predicado. Tú te los inventas.
+
+588
+01:07:39.110 --> 01:07:46.859
+EFREN JUAREZ CASTILLO: tú decides. ¿cómo se queda? Pues que quiero quiero ponerle, No, en español. No le pongo on le pongo en
+
+589
+01:07:47.520 --> 01:07:54.390
+EFREN JUAREZ CASTILLO: está bien, es correcto como tú, le quieras son realmente son palabras, nada más huecos sale.
+
+590
+01:07:54.900 --> 01:07:56.990
+EFREN JUAREZ CASTILLO: Pero ¿qué significan para ti?
+
+591
+01:07:59.200 --> 01:08:05.600
+EFREN JUAREZ CASTILLO: Pues on X, Y significa que X está encima de
+
+592
+01:08:06.360 --> 01:08:12.549
+EFREN JUAREZ CASTILLO: entonces en los predicados. Tú tienes que saber qué significa un predicado, ¿Cuál es su significado? ¿no?
+
+593
+01:08:12.870 --> 01:08:19.570
+EFREN JUAREZ CASTILLO: Cuando tú programas algo tú defines un predicado. Este predicado significa esto un predicado? Tiene variables no
+
+594
+01:08:19.880 --> 01:08:26.460
+EFREN JUAREZ CASTILLO: como aquí. X, y las variables empiezan con un signo de interrogación y normalmente son letras minúsculas.
+
+595
+01:08:27.000 --> 01:08:32.690
+EFREN JUAREZ CASTILLO: Sale que son las variables. Son espacios que van a ocupar objetos realmente no
+
+596
+01:08:33.779 --> 01:08:36.979
+EFREN JUAREZ CASTILLO: on table. X está sobre la mesa.
+
+597
+01:08:37.340 --> 01:08:45.560
+EFREN JUAREZ CASTILLO: Clear X X está apoyado sin bloques, encima, o sea, está libre can't Mty.
+
+598
+01:08:45.890 --> 01:08:52.179
+EFREN JUAREZ CASTILLO: El brazo está vacío holding X el brazo sostiene X, Vale.
+
+599
+01:08:53.359 --> 01:09:03.239
+EFREN JUAREZ CASTILLO: Ahora, esos son los predicados. De manera general, en el dominio. Nosotros definimos los predicados de manera general
+
+600
+01:09:03.479 --> 01:09:09.950
+EFREN JUAREZ CASTILLO: y todo se construye con base a predicados. Si tú no pones un predicado aquí, no lo puedes usar después.
+
+601
+01:09:10.290 --> 01:09:12.529
+EFREN JUAREZ CASTILLO: o sea, este
+
+602
+01:09:14.450 --> 01:09:21.630
+EFREN JUAREZ CASTILLO: las definición que hacen los de, pues pues tú podrías. Este sería como hacer un diccionario de predicados.
+
+603
+01:09:22.210 --> 01:09:28.169
+EFREN JUAREZ CASTILLO: Pues pues sí, normalmente des debería de existir algo para que alguien entienda que que es eso no
+
+604
+01:09:28.330 --> 01:09:36.369
+EFREN JUAREZ CASTILLO: este. Pero bueno, normalmente los descrip los predicados son descriptivos. Normalmente se entiende que hacen vale
+
+605
+01:09:36.580 --> 01:09:42.710
+EFREN JUAREZ CASTILLO: ahora ¿qué pasa cuando los predicados toman valores con objetos concretos? Vale.
+
+606
+01:09:43.120 --> 01:09:47.099
+EFREN JUAREZ CASTILLO: pues, que el predicado puede ser verdadero o falso.
+
+607
+01:09:47.899 --> 01:09:52.880
+EFREN JUAREZ CASTILLO: Por ejemplo, ontable a conocimos a un tévola. ¿qué pasó con la A,
+
+608
+01:09:53.370 --> 01:09:56.789
+EFREN JUAREZ CASTILLO: Pues que la tomó el valor de la variable X.
+
+609
+01:09:57.090 --> 01:10:00.300
+EFREN JUAREZ CASTILLO: Ahora está instancia mhm.
+
+610
+01:10:00.980 --> 01:10:05.900
+EFREN JUAREZ CASTILLO: Y puede ser verdadero falso dependiendo si a está en la mesa o si está en la mesa. No.
+
+611
+01:10:06.260 --> 01:10:15.089
+EFREN JUAREZ CASTILLO: Bueno, ¿cómo se lee un predicado, vamos aquí un predicado. Por ejemplo, el predicado Om
+
+612
+01:10:15.600 --> 01:10:20.420
+EFREN JUAREZ CASTILLO: Vale, dice on X y vale.
+
+613
+01:10:20.590 --> 01:10:31.750
+EFREN JUAREZ CASTILLO: los paréntesis se agrupan los espacios separan los elementos. Aquí no hay comas ni puntos y comas. Lo que separa un elemento es un espacio. Entonces, tus predicados no pueden tener espacio
+
+614
+01:10:31.970 --> 01:10:33.380
+EFREN JUAREZ CASTILLO: vale regla. No.
+
+615
+01:10:33.990 --> 01:10:45.289
+EFREN JUAREZ CASTILLO: las variables van con un signo de interrogación X y R. Presentan bloques en la declaración, o sea, son sólo son espacios, son variables si tú quieres, pero no en el término
+
+616
+01:10:45.310 --> 01:10:56.740
+EFREN JUAREZ CASTILLO: común de la programación de variables, porque una variable dice: haz una variable de tipo entero? No, no, no. Aquí no hay tipos, nada de eso, o sea, realmente ve la variable como un hueco
+
+617
+01:10:56.900 --> 01:10:59.600
+EFREN JUAREZ CASTILLO: donde algo va a ocupar ese espacio. Y ya
+
+618
+01:10:59.930 --> 01:11:01.659
+EFREN JUAREZ CASTILLO: esa es la lógica más común.
+
+619
+01:11:02.530 --> 01:11:16.700
+EFREN JUAREZ CASTILLO: Cuando utilizamos mayúsculas, minúsculas B y B identifican el mismo bloque. Allá también se puede utilizar a este. Pero por Convención se utilizan para las variables minúsculas y para los objetos mayúsculas
+
+620
+01:11:17.710 --> 01:11:19.699
+EFREN JUAREZ CASTILLO: orden de los argumentos.
+
+621
+01:11:20.240 --> 01:11:26.119
+EFREN JUAREZ CASTILLO: Primero va al bloque de arriba y luego el de apoyo aquí depende también el orden. Tú lo defines.
+
+622
+01:11:26.790 --> 01:11:30.890
+EFREN JUAREZ CASTILLO: Entonces el nombre del predicado es o
+
+623
+01:11:31.130 --> 01:11:35.610
+EFREN JUAREZ CASTILLO: vale, y si nosotros instanciamos, o sea on B, A,
+
+624
+01:11:35.850 --> 01:11:42.400
+EFREN JUAREZ CASTILLO: Pues, ¿qué pasa que B toma el valor de X y que a toma el valor de sí sale.
+
+625
+01:11:43.240 --> 01:11:46.600
+EFREN JUAREZ CASTILLO: puede ser minúsculas Acá también sin problema. Vale.
+
+626
+01:11:46.920 --> 01:11:50.590
+EFREN JUAREZ CASTILLO: hasta ahí predicados. Nada más va entendido
+
+627
+01:11:50.820 --> 01:11:54.050
+EFREN JUAREZ CASTILLO: dudas sobre el predicado. Eso es lo más importante.
+
+628
+01:11:55.410 --> 01:11:59.719
+EFREN JUAREZ CASTILLO: Los predicados es lo más importante. No entendemos predicados
+
+629
+01:12:00.230 --> 01:12:06.839
+EFREN JUAREZ CASTILLO: y ya no entendimos nada. Sale Entonces, ¿quién declara estos predicados? Pues tú
+
+630
+01:12:07.440 --> 01:12:12.130
+EFREN JUAREZ CASTILLO: ¿de qué depende el problema que quieras resolver? Tú quieres encontrar un plan
+
+631
+01:12:12.360 --> 01:12:19.690
+EFREN JUAREZ CASTILLO: para mover una pieza, pues vas a tener un predicado que sea mover rey, Vale.
+
+632
+01:12:20.270 --> 01:12:22.540
+EFREN JUAREZ CASTILLO: qué parámetro va a recibir un rey
+
+633
+01:12:23.320 --> 01:12:25.380
+EFREN JUAREZ CASTILLO: y a que casillas se va a mover el rey
+
+634
+01:12:26.370 --> 01:12:28.700
+EFREN JUAREZ CASTILLO: sea tú defines. Depende del problema.
+
+635
+01:12:28.820 --> 01:12:33.430
+EFREN JUAREZ CASTILLO: Si tienes unos audífonos y quieres colocarte los audífonos.
+
+636
+01:12:33.730 --> 01:12:38.599
+EFREN JUAREZ CASTILLO: Vale, pues, vas a hacer un predicado que diga colocar audífonos.
+
+637
+01:12:39.690 --> 01:12:45.569
+EFREN JUAREZ CASTILLO: Y qué necesitas para colocarte los audífonos. Tener los audífonos. Un parámetro, hacer los audífonos
+
+638
+01:12:46.270 --> 01:12:49.660
+EFREN JUAREZ CASTILLO: y el otro parámetro es la oreja donde lo vamos a colocar.
+
+639
+01:12:50.830 --> 01:12:51.650
+EFREN JUAREZ CASTILLO: ¿sí?
+
+640
+01:12:52.780 --> 01:12:54.629
+EFREN JUAREZ CASTILLO: Entonces eso tú lo haces.
+
+641
+01:12:57.150 --> 01:13:04.320
+EFREN JUAREZ CASTILLO: Pon X, y significa que X va. Sobre y sí, en ese en ese caso, eso significa, ¿vale?
+
+642
+01:13:05.680 --> 01:13:13.899
+EFREN JUAREZ CASTILLO: Entonces ahí tenemos los predicados, pero vámonos. Ahora vamos en las acciones, ya habíamos predicados.
+
+643
+01:13:14.620 --> 01:13:28.320
+EFREN JUAREZ CASTILLO: Ahora vamos a los predicados nada más. Son con variables, no con objetos. Son con variables. No hay ningún predicado que tenga objetos, todos tienen variables, o sea, signo de interrogación, ¿no?
+
+644
+01:13:28.380 --> 01:13:35.769
+EFREN JUAREZ CASTILLO: Y Y X y minúscula X, y Z, que la variable Y aquí quieres poner pero signo de interrogación es el que hace que sea una variable, sale
+
+645
+01:13:35.960 --> 01:13:43.510
+EFREN JUAREZ CASTILLO: ahora, vamos a descubrir a describir y a entender una acción qué tiene una acción.
+
+646
+01:13:44.090 --> 01:13:50.799
+EFREN JUAREZ CASTILLO: Fíjate la acción. Empieza aquí en el paréntesis, Sale a ver este
+
+647
+01:13:52.430 --> 01:13:55.110
+EFREN JUAREZ CASTILLO: a ver si se ve más grande esto.
+
+648
+01:13:55.750 --> 01:13:57.529
+EFREN JUAREZ CASTILLO: Este? Creo que sí.
+
+649
+01:13:58.110 --> 01:14:03.599
+EFREN JUAREZ CASTILLO: La acción La acción empieza aquí
+
+650
+01:14:04.150 --> 01:14:08.149
+EFREN JUAREZ CASTILLO: en ese sí. En en ese paréntesis, ¿verdad? Y termina
+
+651
+01:14:08.590 --> 01:14:13.809
+EFREN JUAREZ CASTILLO: en ese paréntesis. Entonces, cuáles empieza 2 puntos: acción.
+
+652
+01:14:13.940 --> 01:14:17.790
+EFREN JUAREZ CASTILLO: nombre de la acción. ¿cómo se llama la acción pico?
+
+653
+01:14:18.240 --> 01:14:24.330
+EFREN JUAREZ CASTILLO: No puedes utilizar espacios, por eso se utilizan guiones medios para unir, tal tomar
+
+654
+01:14:24.490 --> 01:14:28.520
+EFREN JUAREZ CASTILLO: picóptero. Entonces ahí empieza la acción. ¿cómo se llama la acción pico?
+
+655
+01:14:29.630 --> 01:14:32.120
+EFREN JUAREZ CASTILLO: Tú le puedes poner la acción agarrar?
+
+656
+01:14:33.020 --> 01:14:37.949
+EFREN JUAREZ CASTILLO: Vale, Podem. Podemos cambiar. ¿no? Ah, que mi acción se llame a guerra.
+
+657
+01:14:39.760 --> 01:14:40.690
+EFREN JUAREZ CASTILLO: Estás bien
+
+658
+01:14:40.890 --> 01:14:49.289
+EFREN JUAREZ CASTILLO: sin problema. Y pones. Así como así como los predicados, tú les das el nombre que tú quieras igual.
+
+659
+01:14:49.930 --> 01:14:52.680
+EFREN JUAREZ CASTILLO: Entonces, si tú vas a agarrar algo.
+
+660
+01:14:53.440 --> 01:14:56.880
+EFREN JUAREZ CASTILLO: ¿qué necesitas como parámetro, ese algo
+
+661
+01:14:57.060 --> 01:15:01.310
+EFREN JUAREZ CASTILLO: que vas a agarrar. Entonces este es el parámetro.
+
+662
+01:15:01.900 --> 01:15:09.369
+EFREN JUAREZ CASTILLO: Vale, Tú vas a agarrar, y los parámetros puedes tener varios parámetros X, nada más.
+
+663
+01:15:09.830 --> 01:15:14.500
+EFREN JUAREZ CASTILLO: O sea, ¿qué es? Qué es equis? Pues lo que vas a agarrar no vale.
+
+664
+01:15:15.070 --> 01:15:19.540
+EFREN JUAREZ CASTILLO: Y luego vienen las precondiciones, sale.
+
+665
+01:15:21.030 --> 01:15:26.339
+EFREN JUAREZ CASTILLO: ¿qué son las precondiciones, los requisitos que tienen que ser verdaderos
+
+666
+01:15:27.230 --> 01:15:31.179
+EFREN JUAREZ CASTILLO: para que tú puedas ejecutar esta acción, agarrarla.
+
+667
+01:15:32.910 --> 01:15:40.329
+EFREN JUAREZ CASTILLO: Las Las precondiciones empiezan en un paréntesis y terminan acá en un paréntesis, sale
+
+668
+01:15:40.700 --> 01:15:46.570
+EFREN JUAREZ CASTILLO: y siempre ponemos una porque se tienen que cumplir todas. No es que a una sí y otras no
+
+669
+01:15:46.920 --> 01:15:53.960
+EFREN JUAREZ CASTILLO: sale, por ejemplo, aquí dice, esta es esta es una un una pre condición
+
+670
+01:15:54.420 --> 01:16:07.639
+EFREN JUAREZ CASTILLO: clear X. Pero claro, si tú vas a poner clip X e clear X tiene que estar en los predicados. Tú no puedes utilizar aquí un predicado, o sea, todo se hace la materia prima son los predicados, ¿no?
+
+671
+01:16:08.720 --> 01:16:11.880
+EFREN JUAREZ CASTILLO: Entonces una precondición es clip X,
+
+672
+01:16:12.130 --> 01:16:15.049
+EFREN JUAREZ CASTILLO: o sea, X. Si lo quiero agarrar
+
+673
+01:16:15.690 --> 01:16:19.140
+EFREN JUAREZ CASTILLO: X, tiene que estar libre. Si tiene algo encima, no lo puedo agarrar, ¿no?
+
+674
+01:16:19.560 --> 01:16:27.890
+EFREN JUAREZ CASTILLO: Pedir X Vale, Segundo requisito que X esté en la mesa.
+
+675
+01:16:28.120 --> 01:16:31.300
+EFREN JUAREZ CASTILLO: Claro, X, tiene que estar en la mesa.
+
+676
+01:16:31.680 --> 01:16:34.920
+EFREN JUAREZ CASTILLO: Tercer requisito que la mano
+
+677
+01:16:35.230 --> 01:16:41.390
+EFREN JUAREZ CASTILLO: con la que lo voy a agarrar esté libre, porque para si mi mano tengo otra cosa aquí agarrando.
+
+678
+01:16:41.730 --> 01:16:45.910
+EFREN JUAREZ CASTILLO: pues no voy a poder agarrar. Esto tendría que soltar esto para agarrar esto.
+
+679
+01:16:46.620 --> 01:16:52.210
+EFREN JUAREZ CASTILLO: Entonces tú vas construyendo tus requisitos, tus precauciones y sabe el número.
+
+680
+01:16:55.190 --> 01:17:02.050
+Isabel Cristina Benítez Quezada: En la pre condición me toma todas las variables A, B, C, Ohh.
+
+681
+01:17:02.050 --> 01:17:03.310
+EFREN JUAREZ CASTILLO: Qué? ¿por qué a veces.
+
+682
+01:17:03.310 --> 01:17:04.439
+Isabel Cristina Benítez Quezada: Pero es que la.
+
+683
+01:17:04.440 --> 01:17:05.740
+EFREN JUAREZ CASTILLO: Visto ni variables.
+
+684
+01:17:06.090 --> 01:17:07.529
+Isabel Cristina Benítez Quezada: No, no, acá en el problema. Es.
+
+685
+01:17:07.530 --> 01:17:09.740
+EFREN JUAREZ CASTILLO: Perdón variables y objetos. Más bien dicho.
+
+686
+01:17:09.740 --> 01:17:16.479
+Isabel Cristina Benítez Quezada: Objetos Objetos A, B, C en una corrida. Me coge solamente una vez.
+
+687
+01:17:16.620 --> 01:17:18.730
+Isabel Cristina Benítez Quezada: o me cogen todas a la vez.
+
+688
+01:17:20.060 --> 01:17:24.979
+EFREN JUAREZ CASTILLO: Cuántos parámetros está recibiendo aquí 1 o 3 o 2, cuánto está recibiendo.
+
+689
+01:17:26.450 --> 01:17:27.440
+Isabel Cristina Benítez Quezada: Un X.
+
+690
+01:17:29.450 --> 01:17:30.860
+EFREN JUAREZ CASTILLO: Cuántos parámetros recibe.
+
+691
+01:17:32.930 --> 01:17:33.590
+Isabel Cristina Benítez Quezada: Uno.
+
+692
+01:17:34.200 --> 01:17:37.670
+EFREN JUAREZ CASTILLO: Una entonces agarra 1.
+
+693
+01:17:40.800 --> 01:17:42.570
+Isabel Cristina Benítez Quezada: Y cómo se repite para la B.
+
+694
+01:17:44.120 --> 01:17:49.329
+EFREN JUAREZ CASTILLO: Pues lo haces comer otra vez y luego agarrarlo. Ves.
+
+695
+01:17:49.510 --> 01:17:58.950
+EFREN JUAREZ CASTILLO: si si mi si mi acción es estar a 2 parámetros, por ejemplo, X, y poner aquí 2 variables
+
+696
+01:17:59.810 --> 01:18:02.970
+EFREN JUAREZ CASTILLO: Vale, están aquí. Están.
+
+697
+01:18:02.970 --> 01:18:03.570
+Isabel Cristina Benítez Quezada: Bueno.
+
+698
+01:18:03.570 --> 01:18:12.180
+EFREN JUAREZ CASTILLO: Esta acción recibe 2 variables, pero únicamente si tú necesitas 2 objetos Aquí estamos.
+
+699
+01:18:13.000 --> 01:18:17.239
+EFREN JUAREZ CASTILLO: imagínate que estamos en el juego del ajedrez y vamos a hacer un enroje.
+
+700
+01:18:17.340 --> 01:18:20.280
+EFREN JUAREZ CASTILLO: Necesito al rey y necesito la torre
+
+701
+01:18:20.990 --> 01:18:25.950
+EFREN JUAREZ CASTILLO: para hacer un enroque Necesito 2 objetos, el rey y la torre para hacer el enroque.
+
+702
+01:18:26.130 --> 01:18:29.159
+EFREN JUAREZ CASTILLO: entonces tendríamos que recibir 2 2 parámetros, ¿verdad?
+
+703
+01:18:29.340 --> 01:18:38.040
+EFREN JUAREZ CASTILLO: Pero, ¿qué es agarrar si agarras un objeto, nada más necesitas un un parámetro del objeto que vas a agarrar. Es una acción muy básica agarras. Un objeto
+
+704
+01:18:38.280 --> 01:18:40.360
+EFREN JUAREZ CASTILLO: no tendría caso.
+
+705
+01:18:40.360 --> 01:18:40.880
+Isabel Cristina Benítez Quezada: Mhm.
+
+706
+01:18:41.040 --> 01:18:43.960
+EFREN JUAREZ CASTILLO: Pasar 2. Dos. Este objeto sale
+
+707
+01:18:44.180 --> 01:18:55.160
+EFREN JUAREZ CASTILLO: entonces yo quiero agarrar si si yo lo quiero agarrar las precondiciones es que el objeto está limpi libre, que está en la mesa y que la mano esté si sale. Entonces
+
+708
+01:18:56.100 --> 01:19:00.769
+EFREN JUAREZ CASTILLO: esto es, son los parámetros en una acción sale
+
+709
+01:19:01.060 --> 01:19:04.880
+EFREN JUAREZ CASTILLO: los parámetros, Puede haber 2 parámetros X, Y Y
+
+710
+01:19:05.190 --> 01:19:18.549
+EFREN JUAREZ CASTILLO: vale, ¿Qué pasa cuando yo llamé a esa acción. Entonces le voy a pasar los objetos si la acción recibe 2 objetos X. Y Y cuando yo aquí la acción se llama Star.
+
+711
+01:19:19.260 --> 01:19:32.299
+EFREN JUAREZ CASTILLO: Cuando yo llamé a la acción Star, le voy a tener que pasar un objeto y otro objeto, y el primer objeto tomará el lugar de X Y el segundo objeto tomará lugar de y
+
+712
+01:19:34.240 --> 01:19:37.360
+EFREN JUAREZ CASTILLO: sale, vale
+
+713
+01:19:40.570 --> 01:19:41.640
+EFREN JUAREZ CASTILLO: ahora.
+
+714
+01:19:41.750 --> 01:19:44.200
+EFREN JUAREZ CASTILLO: Cuáles son los efectos?
+
+715
+01:19:44.820 --> 01:19:46.260
+EFREN JUAREZ CASTILLO: Vale, vamos a ver?
+
+716
+01:19:47.220 --> 01:19:54.349
+EFREN JUAREZ CASTILLO: Bueno, aquí vamos. Vamos. Los parámetros. Los parámetros son. Cuántos define cuántos parámetros hay.
+
+717
+01:19:54.530 --> 01:20:08.450
+EFREN JUAREZ CASTILLO: sale? Y cuando yo ejecuto esa acción, pues eso son, si recibo 2 parámetros y tengo que pasar 2 si recibe 1, le tengo que pasar 1. Si recibe 3, le tengo que pasar 3. Es programación funcionas en cualquier lenguaje es exactamente lo mismo. Sale
+
+718
+01:20:08.770 --> 01:20:14.310
+EFREN JUAREZ CASTILLO: siguiente precondiciones de una acción sale entonces con a
+
+719
+01:20:14.670 --> 01:20:20.210
+EFREN JUAREZ CASTILLO: Basta una condición falsa para que la acción sea inaplicable. O sea, aquí
+
+720
+01:20:20.420 --> 01:20:29.289
+EFREN JUAREZ CASTILLO: dice Pick Up. La acción es Pick Up. Tomar sale los parámetros. Son X, que voy a lo que voy a tomar cuáles son las precauciones. Aquí hay una
+
+721
+01:20:29.970 --> 01:20:40.300
+EFREN JUAREZ CASTILLO: que X esté vacía, que está en la Mesa y que la mano esté vacía el brazo esté vacío. ¿qué pasa si si X no está en la mesa
+
+722
+01:20:40.830 --> 01:20:48.800
+EFREN JUAREZ CASTILLO: con 1 que sea falso? Ya no se puede ejecutar en ese momento. Esa acción. Ese es el detalle.
+
+723
+01:20:48.980 --> 01:20:49.720
+EFREN JUAREZ CASTILLO: ¿vale?
+
+724
+01:20:50.680 --> 01:20:54.339
+EFREN JUAREZ CASTILLO: Esas son las precondiciones, luego los efectos
+
+725
+01:20:55.170 --> 01:21:06.170
+EFREN JUAREZ CASTILLO: Streeps define que los efectos en los efectos hay acciones que sean o perdón, hay este, como decíamos.
+
+726
+01:21:06.660 --> 01:21:19.899
+EFREN JUAREZ CASTILLO: predicados predicados. Recuerden, recuerden, la materia prima son los predicados. Sale Entonces hay predicados que se agregan
+
+727
+01:21:20.930 --> 01:21:23.820
+EFREN JUAREZ CASTILLO: y hay predicados que se eliminan
+
+728
+01:21:24.080 --> 01:21:32.110
+EFREN JUAREZ CASTILLO: y, por tanto, habrá predicados que se conservan, vale por ejemplo, en Pica.
+
+729
+01:21:32.830 --> 01:21:35.119
+EFREN JUAREZ CASTILLO: Cuál es el efecto de Pick Up.
+
+730
+01:21:36.020 --> 01:21:39.290
+EFREN JUAREZ CASTILLO: Los que dicen no a no.
+
+731
+01:21:39.470 --> 01:21:46.870
+EFREN JUAREZ CASTILLO: no. Estos son los que se eliminan con estos 3,
+
+732
+01:21:47.150 --> 01:21:53.819
+EFREN JUAREZ CASTILLO: Esto quiere decir el no quiere decir que no, que no, no van a ser verdad, o sea, dejan de ser verdaderos.
+
+733
+01:21:54.070 --> 01:22:01.810
+EFREN JUAREZ CASTILLO: O sea, si Yo cojo, Pick up. X, pues después de cogerlo
+
+734
+01:22:03.260 --> 01:22:08.109
+EFREN JUAREZ CASTILLO: ontable vamos a suponer que cogemos a B,
+
+735
+01:22:09.580 --> 01:22:14.310
+EFREN JUAREZ CASTILLO: pues ve. Ella no va a estar en la mesa B
+
+736
+01:22:14.990 --> 01:22:16.669
+EFREN JUAREZ CASTILLO: ya no va a estar libre
+
+737
+01:22:18.550 --> 01:22:25.599
+EFREN JUAREZ CASTILLO: y la mano no está vacía porque está sosteniendo B. O sea, pasa esto. No estaba B en la mesa.
+
+738
+01:22:26.050 --> 01:22:27.810
+EFREN JUAREZ CASTILLO: pero cogimos B.
+
+739
+01:22:28.120 --> 01:22:34.650
+EFREN JUAREZ CASTILLO: Entonces bella. No está en la mesa bella, no está libre y la mano ya no está libre, sale.
+
+740
+01:22:34.800 --> 01:22:45.570
+EFREN JUAREZ CASTILLO: Eso es lo que se elimina. Son hechos que se eliminan, que se agrega holding equis, o sea.
+
+741
+01:22:46.640 --> 01:22:50.729
+EFREN JUAREZ CASTILLO: si es que el bloque que estamos sosteniendo es B.
+
+742
+01:22:53.160 --> 01:22:57.350
+EFREN JUAREZ CASTILLO: Pues si yo tomo B, pues la mano está
+
+743
+01:22:57.720 --> 01:23:02.710
+EFREN JUAREZ CASTILLO: sosteniendo a B. Claro que en la expresión es una variable X.
+
+744
+01:23:03.080 --> 01:23:07.009
+EFREN JUAREZ CASTILLO: Entonces lo que tenemos que entender es
+
+745
+01:23:07.590 --> 01:23:09.669
+EFREN JUAREZ CASTILLO: que el no elimina un hecho.
+
+746
+01:23:09.780 --> 01:23:13.869
+EFREN JUAREZ CASTILLO: Y lo que no meten tienen no es que sea Grey
+
+747
+01:23:14.150 --> 01:23:23.880
+EFREN JUAREZ CASTILLO: y lo que no está ni segrega ni se eliminan. Son hechos que se mantienen. Vale, Entonces vamos a ver esto. Acá por ejemplo, aquí agarrar. No vayamos entendiendo esto, por favor.
+
+748
+01:23:27.360 --> 01:23:32.710
+EFREN JUAREZ CASTILLO: Aquí están los efectos. Sale aquí, están los efectos. Sale
+
+749
+01:23:33.040 --> 01:23:37.380
+EFREN JUAREZ CASTILLO: aquí, empieza con An Y vean, aquí está 1, no.
+
+750
+01:23:38.360 --> 01:23:43.439
+EFREN JUAREZ CASTILLO: O sea, si nosotros agarramos a X, pues X ya no va a estar en la mesa, ¿verdad?
+
+751
+01:23:43.660 --> 01:23:44.460
+EFREN JUAREZ CASTILLO: Vale.
+
+752
+01:23:45.180 --> 01:23:47.989
+EFREN JUAREZ CASTILLO: X, ya no va a estar libre, ¿verdad?
+
+753
+01:23:49.010 --> 01:23:51.690
+EFREN JUAREZ CASTILLO: La mano ya no va a estar vacía, ¿verdad?
+
+754
+01:23:52.280 --> 01:23:56.849
+EFREN JUAREZ CASTILLO: Y o sea, estos 3 tienen. No
+
+755
+01:23:57.810 --> 01:24:00.489
+EFREN JUAREZ CASTILLO: son hechos que dejan de ser verdaderos.
+
+756
+01:24:01.720 --> 01:24:04.199
+EFREN JUAREZ CASTILLO: Y este que no tiene note.
+
+757
+01:24:04.930 --> 01:24:11.380
+EFREN JUAREZ CASTILLO: Es un hecho que pasa a ser verdadero holding estamos sosteniendo X.
+
+758
+01:24:11.600 --> 01:24:12.450
+EFREN JUAREZ CASTILLO: Vale.
+
+759
+01:24:13.000 --> 01:24:13.680
+EFREN JUAREZ CASTILLO: Mhm.
+
+760
+01:24:14.990 --> 01:24:21.990
+EFREN JUAREZ CASTILLO: Vale, Entonces ahí está. Vale, ahora. Vamos a ver si entendemos, entendemos en esta acción
+
+761
+01:24:22.840 --> 01:24:31.030
+EFREN JUAREZ CASTILLO: en esta acción puta. Vamos Vamos a esta acción. Está ¿Vale la acción? ¿está Cuántos parámetros recibe.
+
+762
+01:24:31.380 --> 01:24:32.779
+EFREN JUAREZ CASTILLO: por favor, en el chat?
+
+763
+01:24:34.730 --> 01:24:44.780
+EFREN JUAREZ CASTILLO: Cuántos parámetros recibe, 2, sale que es Stack Apilar, sale apilar. Vamos. Entonces, necesitamos 2 X y sales.
+
+764
+01:24:45.880 --> 01:25:02.189
+EFREN JUAREZ CASTILLO: Cuántas precondiciones requiere. Cuántas precondiciones requiere 2 precondiciones Okay Menciónme una pre condición, una precaución.
+
+765
+01:25:05.420 --> 01:25:10.790
+EFREN JUAREZ CASTILLO: y me están poniendo holding, X y clear yes.
+
+766
+01:25:11.140 --> 01:25:18.700
+EFREN JUAREZ CASTILLO: Así estamos que se está apilar. ¿vale? Entonces yo tengo algo aquí y quiero apilar algo encima.
+
+767
+01:25:18.960 --> 01:25:35.770
+EFREN JUAREZ CASTILLO: pues cuáles son las lo lo lo lo las precondiciones, o sea, aunque tú no tengas una explicación de qué hace está capilar, dice Holding X, pues entonces X es el objeto que estoy sosteniendo.
+
+768
+01:25:36.460 --> 01:25:47.330
+EFREN JUAREZ CASTILLO: Dice clear ye a entonces, y es el objeto de abajo A donde yo voy a apilar X, entonces X, es el objeto que queda arriba
+
+769
+01:25:47.610 --> 01:26:02.319
+EFREN JUAREZ CASTILLO: sale y es el objeto que está va a quedar abajo. Te estoy apilando. Digamos. Entonces estas son las precondiciones. ¿no? Entonces, ¿quién es X, que hay 2 parámetros X y X es el objeto que
+
+770
+01:26:02.510 --> 01:26:04.410
+EFREN JUAREZ CASTILLO: lo que estaba agarrando la mano.
+
+771
+01:26:04.990 --> 01:26:13.860
+EFREN JUAREZ CASTILLO: Y es sobre el cual lo voy a apilar ahí está diciendo ahora cuáles son los efectos.
+
+772
+01:26:14.240 --> 01:26:19.670
+EFREN JUAREZ CASTILLO: Pues que obviamente, cuando yo Apile estaba yo sosteniendo
+
+773
+01:26:20.370 --> 01:26:28.030
+EFREN JUAREZ CASTILLO: X, Vale, pues eso ya va a dejar de ser cierto, porque yo estaba sosteniendo X,
+
+774
+01:26:28.490 --> 01:26:32.979
+EFREN JUAREZ CASTILLO: Vale, pero lo apilé. Ya no lo estoy sosteniendo, ¿verdad?
+
+775
+01:26:33.630 --> 01:26:43.089
+EFREN JUAREZ CASTILLO: Y acá dice Hand Empty, o sea, no tiene, no, O sea, la mano, quedó vacía.
+
+776
+01:26:43.540 --> 01:26:47.660
+EFREN JUAREZ CASTILLO: sale y luego dice on equis ye.
+
+777
+01:26:47.880 --> 01:26:52.700
+EFREN JUAREZ CASTILLO: o sea, X quedó sobre ye porque es que lo apilé
+
+778
+01:26:53.320 --> 01:26:57.199
+EFREN JUAREZ CASTILLO: y clear X, claro. X se puse arriba.
+
+779
+01:26:57.300 --> 01:27:01.419
+EFREN JUAREZ CASTILLO: no tiene nada encima. Lo acabo de poner mismo, que tengo otra cosa encima, ¿verdad?
+
+780
+01:27:01.520 --> 01:27:04.040
+EFREN JUAREZ CASTILLO: Entonces, esos son los efectos.
+
+781
+01:27:04.150 --> 01:27:11.160
+EFREN JUAREZ CASTILLO: Entonces, las acciones. Primero, las acciones tienen nombre.
+
+782
+01:27:11.340 --> 01:27:17.200
+EFREN JUAREZ CASTILLO: Número 1, 2: reciben parámetros. Cuántos los que Necesitas
+
+783
+01:27:17.600 --> 01:27:24.089
+EFREN JUAREZ CASTILLO: 3. Tienen una lista de precondiciones que tienen que ser verdaderas para que puedan ejecutarse.
+
+784
+01:27:24.230 --> 01:27:26.769
+EFREN JUAREZ CASTILLO: Y luego tiene una lista de efectos.
+
+785
+01:27:27.000 --> 01:27:28.430
+EFREN JUAREZ CASTILLO: Si Algunos
+
+786
+01:27:28.640 --> 01:27:39.719
+EFREN JUAREZ CASTILLO: son cosas que dejan de ser verdaderas, y otras son cosas que pasan a ser verdaderas. Alex: Hay una, hay hay cosas que se agregan y cosas que se eliminan, ¿verdad?
+
+787
+01:27:40.390 --> 01:27:45.450
+EFREN JUAREZ CASTILLO: Esto es lo que teníamos y lo que no se agrega ni se elimina se conserva como estado
+
+788
+01:27:47.440 --> 01:27:56.890
+EFREN JUAREZ CASTILLO: An en la pre condición solo se usa Ant. No me acuerdo precondiciones, Sí, sí están Sí, vale
+
+789
+01:27:57.370 --> 01:28:00.840
+EFREN JUAREZ CASTILLO: Okay. Entonces aquí tenemos una acción, ¿no?
+
+790
+01:28:01.130 --> 01:28:05.850
+EFREN JUAREZ CASTILLO: Pick Up. Tomar bloque de la mesa antes
+
+791
+01:28:06.120 --> 01:28:19.250
+EFREN JUAREZ CASTILLO: si si nosotros, o sea la la la acción se llama Pick Up, y recibo un parámetro que es X. Entonces cuando yo llamo a esa acción, digo Pick up, y le paso el parámetro nada más que aquí ya le pasé el objeto B, no.
+
+792
+01:28:19.270 --> 01:28:27.050
+EFREN JUAREZ CASTILLO: Entonces, cuáles son las precondiciones que ve? Tiene que estar libre que tiene B tiene que estar en la mesa y que el brazo tiene que estar
+
+793
+01:28:27.200 --> 01:28:29.240
+EFREN JUAREZ CASTILLO: vacío. ¿vale?
+
+794
+01:28:29.790 --> 01:28:33.789
+EFREN JUAREZ CASTILLO: ¿qué es lo que se agrega holding b que es esto
+
+795
+01:28:34.380 --> 01:28:48.650
+EFREN JUAREZ CASTILLO: vale. O sea, esto se niega, se elimina, se elimina, ve, ya no está en la mesa, ya no está libre y la mano ya no está libre y se agrega holding b Ahí está la radiografía de este
+
+796
+01:28:48.750 --> 01:28:51.180
+EFREN JUAREZ CASTILLO: de una acción, sale
+
+797
+01:28:51.550 --> 01:29:01.279
+EFREN JUAREZ CASTILLO: pulgar, Vamos con esta acción. Este, dejar el bloque en la mesa. No, aquí está la acción. Put Dow: Este recibe, X, sale Purdown B
+
+798
+01:29:01.690 --> 01:29:04.999
+EFREN JUAREZ CASTILLO: Ve es el objeto que toma el lugar de X, entonces
+
+799
+01:29:05.390 --> 01:29:13.490
+EFREN JUAREZ CASTILLO: que tiene, que es una pre condición, pues, que se tiene que estar sosteniendo el brazo, tiene que estar sosteniendo a P.
+
+800
+01:29:13.990 --> 01:29:18.129
+EFREN JUAREZ CASTILLO: ¿qué es lo que se agrega este clear?
+
+801
+01:29:18.530 --> 01:29:23.510
+EFREN JUAREZ CASTILLO: B, Pam: E, P, T, I, On Table, B,
+
+802
+01:29:23.990 --> 01:29:29.069
+EFREN JUAREZ CASTILLO: Vale, qué es lo que se elimina o el Dim B, Porque eso tiene aquí un no
+
+803
+01:29:29.490 --> 01:29:36.110
+EFREN JUAREZ CASTILLO: not houding B Otra acción. Starck, colocar un bloque sobre otro. No.
+
+804
+01:29:36.300 --> 01:29:48.830
+EFREN JUAREZ CASTILLO: La acción se llama Stack. Cuántos parámetros recibe 2 X Y Y entonces, si yo llamo a la función Stack y le paso B primero, pues, B va a hacer X
+
+805
+01:29:48.940 --> 01:29:54.009
+EFREN JUAREZ CASTILLO: si le paso C, después, pues, C va a ser y sale
+
+806
+01:29:54.420 --> 01:30:06.230
+EFREN JUAREZ CASTILLO: cuáles son las precondiciones holding X, que el brazo esté sosteniendo a b liar yé que se esté libre.
+
+807
+01:30:06.560 --> 01:30:15.769
+EFREN JUAREZ CASTILLO: que se agrega aquí en los efectos que se agrega tan empty. Aquí está también se agrega on
+
+808
+01:30:16.750 --> 01:30:24.810
+EFREN JUAREZ CASTILLO: B, C, o sea, B, va a estar sobre sí lear B
+
+809
+01:30:25.280 --> 01:30:33.720
+EFREN JUAREZ CASTILLO: sale, que se eliminan, los que no. Los que tienen. ¿no? Holding B, que vendría siendo esta, sale
+
+810
+01:30:33.930 --> 01:30:38.330
+EFREN JUAREZ CASTILLO: clear c que vendría. Siendo. Esto sale.
+
+811
+01:30:38.460 --> 01:30:40.919
+EFREN JUAREZ CASTILLO: Ahí está. Vamos con otra acción.
+
+812
+01:30:41.270 --> 01:30:50.170
+EFREN JUAREZ CASTILLO: Un Stack vale un stack, retiramos un bloque de otro. Desapilar no estaban 2 bloques, 1 sobre otro y un stack desapilar.
+
+813
+01:30:50.370 --> 01:30:56.310
+EFREN JUAREZ CASTILLO: Entonces, ¿cómo se llama la acción On Star: Entonces ahí ya está.
+
+814
+01:30:56.620 --> 01:31:05.359
+EFREN JUAREZ CASTILLO: Cuántos parámetros recibe 2 X yes y yo le paso. B, primero. B es X, si le paso C, después y
+
+815
+01:31:05.550 --> 01:31:15.729
+EFREN JUAREZ CASTILLO: cuáles son las precondiciones? Aquí hay 3 precondiciones que tienen que ser verdaderas, que B debe estar sobre C, ¿Dónde está on Xi.
+
+816
+01:31:16.690 --> 01:31:21.960
+EFREN JUAREZ CASTILLO: que este B tiene que estar libre.
+
+817
+01:31:22.390 --> 01:31:27.660
+EFREN JUAREZ CASTILLO: que es este clip X, que el brazo tiene que estar vacío and Epite.
+
+818
+01:31:28.010 --> 01:31:33.250
+EFREN JUAREZ CASTILLO: Luego vamos a los efectos que se agrega holding b
+
+819
+01:31:33.400 --> 01:31:40.089
+EFREN JUAREZ CASTILLO: que sería aquí Holding, X que se agrega clearce que sería cleary
+
+820
+01:31:40.490 --> 01:31:50.239
+EFREN JUAREZ CASTILLO: que se eliminan los 3 que tienen. No clear B no clip pan ente not hand ente
+
+821
+01:31:50.580 --> 01:31:57.780
+EFREN JUAREZ CASTILLO: 11 Not on X, y sale ahí está.
+
+822
+01:31:58.750 --> 01:32:05.640
+EFREN JUAREZ CASTILLO: ¿qué movimientos representa cada acción Pick Up: Pues este sería coger no
+
+823
+01:32:05.990 --> 01:32:08.990
+EFREN JUAREZ CASTILLO: dónde estaba el bloque antes en la mesa.
+
+824
+01:32:09.120 --> 01:32:13.150
+EFREN JUAREZ CASTILLO: ¿dónde queda después en el brazo? Eso es coger el bloque? ¿no?
+
+825
+01:32:13.430 --> 01:32:14.480
+EFREN JUAREZ CASTILLO: Put. Dow.
+
+826
+01:32:15.770 --> 01:32:27.510
+EFREN JUAREZ CASTILLO: ¿Dónde estaba el bloque antes en el brazo. Después donde queda en la mesa, está capilar dónde estaba el bloque antes en el brazo, donde queda sobre otro bloque.
+
+827
+01:32:27.750 --> 01:32:34.260
+EFREN JUAREZ CASTILLO: Un stack de esta pilar donde estaba el bloque sobre otro bloque. ¿dónde queda en el brazo, sale?
+
+828
+01:32:34.960 --> 01:32:38.589
+EFREN JUAREZ CASTILLO: Eso es lo que tenemos ahora. Eso es todo el dominio.
+
+829
+01:32:39.890 --> 01:32:49.020
+EFREN JUAREZ CASTILLO: Ahora, como se enlaza el dominio con el problema. Lo que les decía, el problema empieza Desfild
+
+830
+01:32:49.500 --> 01:32:52.160
+EFREN JUAREZ CASTILLO: Problem es el nombre del problema.
+
+831
+01:32:52.380 --> 01:32:54.260
+EFREN JUAREZ CASTILLO: Y aquí dice Don Mind.
+
+832
+01:32:54.370 --> 01:33:00.170
+EFREN JUAREZ CASTILLO: Y aquí me dice ese problema: ¿con qué dominio está enlazado?
+
+833
+01:33:00.500 --> 01:33:04.139
+EFREN JUAREZ CASTILLO: Entonces aquí me dice: este. Me voy al problema.
+
+834
+01:33:04.970 --> 01:33:15.719
+EFREN JUAREZ CASTILLO: Desfile problem. Es el nombre del problema. Y Acá abajo me dice con qué dominio enlaza, Ese problema, Don May Block sale
+
+835
+01:33:15.870 --> 01:33:20.300
+EFREN JUAREZ CASTILLO: ahora, vamos. Acá Vale, Eso es lo que tenemos ahí.
+
+836
+01:33:22.190 --> 01:33:25.969
+EFREN JUAREZ CASTILLO: ¿qué son los objetos A, B y C.
+
+837
+01:33:26.130 --> 01:33:29.469
+EFREN JUAREZ CASTILLO: Tenemos Objects A, B, I, C,
+
+838
+01:33:29.700 --> 01:33:36.089
+EFREN JUAREZ CASTILLO: Existe un tipo de dato nada más general que se llama el tipo objet. Si tú no indicas tipo de dato.
+
+839
+01:33:36.670 --> 01:33:41.500
+EFREN JUAREZ CASTILLO: Este, todos son objetos de tipo obvia. ¿vale?
+
+840
+01:33:42.700 --> 01:33:59.639
+EFREN JUAREZ CASTILLO: Este y esos objetos se sustituyen por en las variables como X y etcétera. Son los objetos con los cuales puedes trabajar en tu mundo. Es decir, tú no puedes agarrar otro objeto e inventártelo a mera hora. Tiene que estar ahí en la lista de objetos. Por eso aquí tenemos 3 objetos A, B I:
+
+841
+01:34:00.000 --> 01:34:01.800
+EFREN JUAREZ CASTILLO: Sí, vale.
+
+842
+01:34:03.310 --> 01:34:11.250
+EFREN JUAREZ CASTILLO: Ahora que describe Inid Inid, describe el estado del mundo al inicio.
+
+843
+01:34:11.950 --> 01:34:21.520
+EFREN JUAREZ CASTILLO: Aquí estamos, dice aquí. Ya estamos con base en los objetos pontable A, está sobre la mesa
+
+844
+01:34:21.850 --> 01:34:29.520
+EFREN JUAREZ CASTILLO: o T. Y Vol B de esta sobre la mesa o table. Sé, está sobre la mesa.
+
+845
+01:34:30.000 --> 01:34:38.270
+EFREN JUAREZ CASTILLO: Clear a A está libre. No hay nada aquí le irrbe, está libre clipse. Si está libre
+
+846
+01:34:38.490 --> 01:34:44.340
+EFREN JUAREZ CASTILLO: tan entey, quiere decir que el brazo robótico, la mano robótica tal vez está por ahí, pero está vacía.
+
+847
+01:34:44.930 --> 01:34:46.580
+EFREN JUAREZ CASTILLO: La mano está vacía.
+
+848
+01:34:46.820 --> 01:34:54.560
+EFREN JUAREZ CASTILLO: Eso describe un Estado, un Estado, son un conjunto de predicados que son verdaderos en ese momento.
+
+849
+01:34:55.880 --> 01:34:59.220
+EFREN JUAREZ CASTILLO: Y ese init me define el estado.
+
+850
+01:35:00.200 --> 01:35:03.199
+EFREN JUAREZ CASTILLO: Y luego tenemos aquí
+
+851
+01:35:06.300 --> 01:35:07.480
+EFREN JUAREZ CASTILLO: la meta.
+
+852
+01:35:08.070 --> 01:35:09.680
+EFREN JUAREZ CASTILLO: Entonces aquí está la meta.
+
+853
+01:35:10.090 --> 01:35:15.270
+EFREN JUAREZ CASTILLO: Quiere decir que todos estos predicados tienen que ser verdaderos en la meta.
+
+854
+01:35:15.520 --> 01:35:22.989
+EFREN JUAREZ CASTILLO: Digamos que son sub metas y también está en base a los predicados. Por ejemplo, on
+
+855
+01:35:23.740 --> 01:35:27.619
+EFREN JUAREZ CASTILLO: B quiere decir que A tiene que estar sobre B,
+
+856
+01:35:28.380 --> 01:35:33.800
+EFREN JUAREZ CASTILLO: on B, C. Quiere decir que B tiene que estar sobre C.
+
+857
+01:35:34.860 --> 01:35:35.929
+EFREN JUAREZ CASTILLO: Esa es la más.
+
+858
+01:35:37.000 --> 01:35:39.639
+EFREN JUAREZ CASTILLO: Entonces hay un Estado inicial que es este.
+
+859
+01:35:40.860 --> 01:35:45.139
+EFREN JUAREZ CASTILLO: Hay una meta que es esto: ¿Qué hace el planificador?
+
+860
+01:35:45.440 --> 01:35:49.810
+EFREN JUAREZ CASTILLO: Busca una serie de pasos para llegar del estado inicial a la meta.
+
+861
+01:35:50.670 --> 01:35:53.410
+EFREN JUAREZ CASTILLO: ahora.
+
+862
+01:35:55.910 --> 01:36:00.360
+EFREN JUAREZ CASTILLO: Mhm: Veamos el plan que generó.
+
+863
+01:36:00.780 --> 01:36:06.380
+EFREN JUAREZ CASTILLO: Vale, si ustedes ven el plan, este
+
+864
+01:36:08.870 --> 01:36:12.690
+EFREN JUAREZ CASTILLO: este el estado. Este es el estado inicial, ¿no?
+
+865
+01:36:13.670 --> 01:36:22.819
+EFREN JUAREZ CASTILLO: Entonces el plan dice Pick Up. B quiere decir el brazo toma Av: luego dice Stack B, 11
+
+866
+01:36:23.860 --> 01:36:33.050
+EFREN JUAREZ CASTILLO: B se coloca sobre luego Pick Up, o sea, el brazo toma A, Luego está a B,
+
+867
+01:36:33.280 --> 01:36:39.919
+EFREN JUAREZ CASTILLO: coloca a sobre B. Este es el plan. Digamos Paso 1, paso 2, paso 3. Paso 4
+
+868
+01:36:40.330 --> 01:36:46.560
+EFREN JUAREZ CASTILLO: en ese orden está el plan. Y llegamos del estado inicial al Estado meta.
+
+869
+01:36:47.220 --> 01:36:54.289
+EFREN JUAREZ CASTILLO: Pregunta Pregunta: ahora sí, revisen su código código en mano
+
+870
+01:36:59.190 --> 01:37:12.190
+EFREN JUAREZ CASTILLO: code. Esto es un Esto es un cuerdas, es el Hola. Mundo. Ese es el ejercicio de juguetes, el más sencillo que hay más sencillo que hay. Todavía no tenemos tipos de datos y otras cuestiones. Vale.
+
+871
+01:37:12.370 --> 01:37:16.759
+EFREN JUAREZ CASTILLO: vale este Mi pregunta? Esta es una pregunta de examen?
+
+872
+01:37:17.330 --> 01:37:18.110
+EFREN JUAREZ CASTILLO: Vale.
+
+873
+01:37:18.720 --> 01:37:24.170
+EFREN JUAREZ CASTILLO: ¿Vamos a suponer una pregunta de examen? Claro, te da un código más complicado, pero te da un código. Así
+
+874
+01:37:24.440 --> 01:37:27.959
+EFREN JUAREZ CASTILLO: te dicen a ver este. Este es el dominio.
+
+875
+01:37:30.740 --> 01:37:33.360
+EFREN JUAREZ CASTILLO: Este es el dominio, te dice, Este es el dominio. Vale.
+
+876
+01:37:38.300 --> 01:37:39.690
+EFREN JUAREZ CASTILLO: Este es tu dominio.
+
+877
+01:37:40.800 --> 01:37:42.330
+EFREN JUAREZ CASTILLO: Es tu problema.
+
+878
+01:37:49.010 --> 01:37:57.220
+EFREN JUAREZ CASTILLO: El ejercicio más sencillo de P. D, L. Que te vas a encontrar es el siguiente.
+
+879
+01:38:00.380 --> 01:38:08.660
+EFREN JUAREZ CASTILLO: Te dicen, este es el problema. Te dan el código, o sea, un qué es un ejercicio de examen. Depende de ellos
+
+880
+01:38:08.900 --> 01:38:10.289
+EFREN JUAREZ CASTILLO: te dan el problema.
+
+881
+01:38:11.990 --> 01:38:17.930
+EFREN JUAREZ CASTILLO: Vale, te dan el dominio a tu dominio, Tú lo tienes ahí.
+
+882
+01:38:18.590 --> 01:38:19.880
+EFREN JUAREZ CASTILLO: Y te pregunta.
+
+883
+01:38:20.440 --> 01:38:24.429
+EFREN JUAREZ CASTILLO: Este es el ejercicio de los 5 puntos que vale un punto de los 5,
+
+884
+01:38:26.030 --> 01:38:31.040
+EFREN JUAREZ CASTILLO: dice desde el estado inicial que ya lo tienes. Tú ahí
+
+885
+01:38:31.860 --> 01:38:33.770
+EFREN JUAREZ CASTILLO: aquí te lo estoy dando dibujado.
+
+886
+01:38:34.150 --> 01:38:36.359
+EFREN JUAREZ CASTILLO: obviamente te lo van a dar en código.
+
+887
+01:38:36.950 --> 01:38:38.740
+EFREN JUAREZ CASTILLO: Desde el estado inicial
+
+888
+01:38:42.240 --> 01:38:42.910
+EFREN JUAREZ CASTILLO: pasta
+
+889
+01:38:46.660 --> 01:38:51.110
+EFREN JUAREZ CASTILLO: puede quedar B sobre A con una sola acción.
+
+890
+01:38:52.230 --> 01:38:55.310
+EFREN JUAREZ CASTILLO: O sea, te dicen, podemos llegar al estado.
+
+891
+01:38:55.870 --> 01:39:07.270
+EFREN JUAREZ CASTILLO: ¿cuál es el estado meta que se diría o n perdón, on B, O sea, si cumple esto
+
+892
+01:39:07.710 --> 01:39:11.220
+EFREN JUAREZ CASTILLO: se escrib, se cumple ontable a
+
+893
+01:39:11.490 --> 01:39:20.600
+EFREN JUAREZ CASTILLO: contable a libre. O sea, te dan todas las descripciones de este estado, Y la pregunta es: ¿podemos pasar
+
+894
+01:39:21.010 --> 01:39:26.850
+EFREN JUAREZ CASTILLO: del estado inicial a este Estado propuesto con una sola acción?
+
+895
+01:39:28.210 --> 01:39:32.379
+EFREN JUAREZ CASTILLO: Entonces? Pues ya que hay hay hay situaciones, ¿verdad?
+
+896
+01:39:32.830 --> 01:39:35.399
+EFREN JUAREZ CASTILLO: Si me dice, hay unos que dicen que sí
+
+897
+01:39:36.110 --> 01:39:39.730
+EFREN JUAREZ CASTILLO: hay otros que dicen que no, ¿verdad?
+
+898
+01:39:40.130 --> 01:39:40.910
+EFREN JUAREZ CASTILLO: Vale.
+
+899
+01:39:41.800 --> 01:39:45.020
+EFREN JUAREZ CASTILLO: Si yo quiero apilar B sobre A
+
+900
+01:39:45.630 --> 01:39:51.320
+EFREN JUAREZ CASTILLO: tendría yo que estar sosteniendo B. Y aquí no estoy sosteniendo B, pues no se puede
+
+901
+01:39:51.500 --> 01:40:01.370
+EFREN JUAREZ CASTILLO: requieres al menos 2 acciones, y Esa es una preguntita. Así te la hacen que vale un normalmente vale.
+
+902
+01:40:02.000 --> 01:40:04.399
+EFREN JUAREZ CASTILLO: Entonces esa es la respuesta. No.
+
+903
+01:40:04.660 --> 01:40:07.869
+EFREN JUAREZ CASTILLO: No se puede. Se necesitan 2 acciones.
+
+904
+01:40:08.590 --> 01:40:09.570
+EFREN JUAREZ CASTILLO: ¿por qué?
+
+905
+01:40:09.840 --> 01:40:17.580
+EFREN JUAREZ CASTILLO: Porque si yo quiero apilar que que sería eso, no si quiero poner B sobre A,
+
+906
+01:40:18.290 --> 01:40:24.409
+EFREN JUAREZ CASTILLO: pues voy a apilar beso de A. Pero para que yo apile P sobre A, me tengo que ir a
+
+907
+01:40:24.550 --> 01:40:29.700
+EFREN JUAREZ CASTILLO: y revisar en el dominio Start, aquí está, está, no
+
+908
+01:40:30.160 --> 01:40:35.800
+EFREN JUAREZ CASTILLO: y que tiene qué precondiciones tiene. Hasta Holding X
+
+909
+01:40:36.040 --> 01:40:38.229
+EFREN JUAREZ CASTILLO: Y yo me voy al estado inicial.
+
+910
+01:40:38.370 --> 01:40:48.150
+EFREN JUAREZ CASTILLO: Tengo aquí holding algo no no hay nada, tendría que tener holding best y no está.
+
+911
+01:40:48.260 --> 01:40:51.890
+EFREN JUAREZ CASTILLO: No está holding bang, No estoy sosteniendo. Esto ¿vale?
+
+912
+01:40:53.170 --> 01:41:05.110
+EFREN JUAREZ CASTILLO: Entonces, no, no, no tengo eso sale, necesitaríamos Holding B es esto no clear ye clip A
+
+913
+01:41:05.280 --> 01:41:12.340
+EFREN JUAREZ CASTILLO: que sería acá no si está libre, Ah, si está libre en el estado inicial vale cli A,
+
+914
+01:41:12.950 --> 01:41:19.839
+EFREN JUAREZ CASTILLO: claro si quiero apilar B sobre a a necesitar libre. Ok, la pre condición clic a si se cumple.
+
+915
+01:41:20.170 --> 01:41:24.979
+EFREN JUAREZ CASTILLO: Pero la pre condición Holding Be no se cumple. Entonces.
+
+916
+01:41:25.580 --> 01:41:33.189
+EFREN JUAREZ CASTILLO: ¿cómo va tu examen? Te ponen el código así escrito y te dicen: se puede lograr esto, y tú nada más vas a contestar. Si no tienes que decir.
+
+917
+01:41:34.140 --> 01:41:37.150
+EFREN JUAREZ CASTILLO: no se puede, porque
+
+918
+01:41:37.420 --> 01:41:53.820
+EFREN JUAREZ CASTILLO: para que yo pueda llegar a este Estado, necesito apilar B sobre A y para pilar B, Sobre A, necesito que se cumplan 2 condiciones: Holding B y clear a clear a si se cumple. Pero holding B no se cumple porque B está en inglés.
+
+919
+01:41:54.180 --> 01:41:58.100
+EFREN JUAREZ CASTILLO: así lo tienes que explicar Escribirlo en texto ¿vale?
+
+920
+01:41:59.050 --> 01:42:14.259
+EFREN JUAREZ CASTILLO: Y no puedo crear una acción que una de esas 2. Bueno, si existiera la acción, sí, pero aquí no están siendo más código, te está diciendo con el código que ya existe. No te dicen, invéntate código. La parte que te dicen invéntate código es la que vale 3 puntos, y es la más difícil
+
+921
+01:42:15.380 --> 01:42:17.640
+EFREN JUAREZ CASTILLO: que se modifica el código.
+
+922
+01:42:18.720 --> 01:42:25.819
+EFREN JUAREZ CASTILLO: Eso sí, ya es más complicado. Aquí ni siquiera tienes que modificar el código. Aquí realmente están evaluando si entiendes el código.
+
+923
+01:42:26.880 --> 01:42:33.480
+EFREN JUAREZ CASTILLO: Obviamente, si tú quieres entender el código primero lo necesitas si quieres modificar el código, lo mínimo que puedes hacer es entenderlo.
+
+924
+01:42:33.670 --> 01:42:41.170
+EFREN JUAREZ CASTILLO: Si no lo entiendes, no lo no tienes capacidad de modificarlo. Ahora, sí vamos a un ejemplo un poquito más complicado.
+
+925
+01:42:41.930 --> 01:42:44.790
+EFREN JUAREZ CASTILLO: Ahora sí vamos a abrir el otro ejercicio.
+
+926
+01:42:45.880 --> 01:42:46.680
+EFREN JUAREZ CASTILLO: ¿vale?
+
+927
+01:42:49.120 --> 01:42:58.379
+EFREN JUAREZ CASTILLO: Así que vamos cerrando esto. Le doy aquí close close folders. Voy a cerrar el Folder. Vamos a abrir aquí
+
+928
+01:42:58.960 --> 01:43:07.800
+EFREN JUAREZ CASTILLO: por acá Y ahora me voy a mi carpeta ya, pero me voy, ya no me va a tiempo. Vamos a ver hasta dónde le avanzó.
+
+929
+01:43:08.120 --> 01:43:13.360
+EFREN JUAREZ CASTILLO: Vale, hasta ver a dónde llego.
+
+930
+01:43:14.550 --> 01:43:19.050
+EFREN JUAREZ CASTILLO: El otro es ¿no?
+
+931
+01:43:19.350 --> 01:43:21.750
+EFREN JUAREZ CASTILLO: Y.
+
+932
+01:43:23.970 --> 01:43:28.159
+EFREN JUAREZ CASTILLO: Mhm: Bueno, estoy aquí esto de aquí.
+
+933
+01:43:29.050 --> 01:43:37.600
+EFREN JUAREZ CASTILLO: P: D. L. Inspección Industrial. Este es el Código de Inspección Industrial. Sale Este es
+
+934
+01:43:38.110 --> 01:43:41.480
+EFREN JUAREZ CASTILLO: ahora. Sí, ya este es un poquito más elaboradito.
+
+935
+01:43:44.420 --> 01:43:48.559
+EFREN JUAREZ CASTILLO: Sale así que cargamos el de inspección industrial.
+
+936
+01:43:49.800 --> 01:43:55.499
+EFREN JUAREZ CASTILLO: Vale, entonces tenemos el dominio y tenemos el problema.
+
+937
+01:43:55.670 --> 01:44:01.750
+EFREN JUAREZ CASTILLO: Y ahora, si se dan cuenta como que sí se ve ya un poquito más, más, este
+
+938
+01:44:03.680 --> 01:44:10.670
+EFREN JUAREZ CASTILLO: este más completo, no tenemos aquí para empezar, tipos que no los teníamos antes.
+
+939
+01:44:11.480 --> 01:44:16.180
+EFREN JUAREZ CASTILLO: Entonces vamos a empezar a entender ahí los tipos ¿vale?
+
+940
+01:44:18.280 --> 01:44:22.279
+EFREN JUAREZ CASTILLO: Bueno, ¿de qué trata este problema sale.
+
+941
+01:44:23.100 --> 01:44:28.550
+EFREN JUAREZ CASTILLO: Este es es un problema en donde tenemos un robot, sale
+
+942
+01:44:29.010 --> 01:44:35.770
+EFREN JUAREZ CASTILLO: el robot. Se llama inspector. Es este robot. El robot. Nada más va aquí. Este es el robot. Esto que está aquí. Es una cámara, A,
+
+943
+01:44:36.270 --> 01:44:46.240
+EFREN JUAREZ CASTILLO: Vale, es un robot que tiene una cámara a bordo sale y tenemos
+
+944
+01:44:46.520 --> 01:44:54.810
+EFREN JUAREZ CASTILLO: Y bueno, el robot también tiene un almacén para las lecturas, o sea, el robot hace lecturas, pero tiene un almacén, o sea, una memoria.
+
+945
+01:44:55.690 --> 01:45:03.620
+EFREN JUAREZ CASTILLO: El robot sale de la zona, base, o sea, hay una zona de cuentas que es una casita, hagan de cuentas
+
+946
+01:45:04.150 --> 01:45:08.470
+EFREN JUAREZ CASTILLO: una habitación. La zona base sale ahí, vale.
+
+947
+01:45:09.130 --> 01:45:19.020
+EFREN JUAREZ CASTILLO: y lo que tiene que hacer es preparar su equipo en el taller, entonces hay otra casita. Otra ubicación que se llama que es el taller, no el taller.
+
+948
+01:45:19.390 --> 01:45:23.900
+EFREN JUAREZ CASTILLO: entonces tiene que el robot tiene que preparar su equipo en el taller
+
+949
+01:45:24.030 --> 01:45:28.989
+EFREN JUAREZ CASTILLO: y se tiene que dirigir a depósito, o sea, depósito. Dan de cuenta que es otro lugar.
+
+950
+01:45:29.940 --> 01:45:42.920
+EFREN JUAREZ CASTILLO: Vale, en depósito están la válvula, sale la misión del robot es y
+
+951
+01:45:43.230 --> 01:45:49.509
+EFREN JUAREZ CASTILLO: que la estación control. Esta es la estación, control. Hacemos la contratación, control.
+
+952
+01:45:50.270 --> 01:45:53.860
+EFREN JUAREZ CASTILLO: recibo una lectura, va a tomar una lectura de la válvula
+
+953
+01:45:54.580 --> 01:45:58.259
+EFREN JUAREZ CASTILLO: y una foto de detalles con su camarita. Le toma una foto.
+
+954
+01:45:59.140 --> 01:46:10.990
+EFREN JUAREZ CASTILLO: Vale, Y bueno, esto es lo que tenemos, ¿no? Entonces este esa es la situación. Este es el problema.
+
+955
+01:46:11.710 --> 01:46:13.180
+EFREN JUAREZ CASTILLO: Entonces vamos a empezar.
+
+956
+01:46:13.910 --> 01:46:14.740
+EFREN JUAREZ CASTILLO: Vale.
+
+957
+01:46:16.010 --> 01:46:28.809
+EFREN JUAREZ CASTILLO: que debe resolver el planificador? Bueno, tiene un estado inicial. ¿no? ¿cuál es el estado inicial inspector. Uno y su cámara están en base. Entonces vamos a Vamos acá. A verlo.
+
+958
+01:46:30.540 --> 01:46:34.480
+EFREN JUAREZ CASTILLO: Me voy acá. Al problema. Sale el estado
+
+959
+01:46:36.090 --> 01:46:40.040
+EFREN JUAREZ CASTILLO: inspector. Uno está en su base, estamos.
+
+960
+01:46:40.460 --> 01:46:44.540
+EFREN JUAREZ CASTILLO: Vale, Entonces ahí está el predicado en
+
+961
+01:46:44.750 --> 01:46:50.640
+EFREN JUAREZ CASTILLO: eso. Quiere decir que en el dominio tiene que haber un predicado en sales.
+
+962
+01:46:50.900 --> 01:46:52.730
+EFREN JUAREZ CASTILLO: Pero aquí ya tenemos
+
+963
+01:46:53.700 --> 01:47:00.909
+EFREN JUAREZ CASTILLO: en R. Es de tipo robot, y Z es de tipo zona. Es decir, aquí ya tenemos tipos de datos.
+
+964
+01:47:01.230 --> 01:47:02.020
+EFREN JUAREZ CASTILLO: Vale.
+
+965
+01:47:03.420 --> 01:47:12.550
+EFREN JUAREZ CASTILLO: la batería, empieza en B 1, o sea, la batería, tiene niveles de carga, y su nivel de carga está en 1. Hay nivel 0, 1 y 2.
+
+966
+01:47:12.820 --> 01:47:18.970
+EFREN JUAREZ CASTILLO: La Cámara está sin calibrar. O sea, la Cámara, se tiene que calibrar, calibra en el taller. No.
+
+967
+01:47:19.420 --> 01:47:20.820
+EFREN JUAREZ CASTILLO: el control
+
+968
+01:47:21.660 --> 01:47:27.229
+EFREN JUAREZ CASTILLO: es una estación fija de taller control. Se da cuenta que es una mesita que está en un taller.
+
+969
+01:47:27.800 --> 01:47:29.909
+EFREN JUAREZ CASTILLO: vale ¿Cuál es la meta.
+
+970
+01:47:30.430 --> 01:47:37.730
+EFREN JUAREZ CASTILLO: El robot tiene que medir una válvula en depósito. O sea, va la válvula y mide la válvula no que que va a medir
+
+971
+01:47:38.040 --> 01:47:40.640
+EFREN JUAREZ CASTILLO: la expresión del aval tanta presente
+
+972
+01:47:41.270 --> 01:47:49.979
+EFREN JUAREZ CASTILLO: tiene que tomar una foto en modo detalle, porque la Cámara tiene diferentes modos para tomar la foto, la tiene que tomar en modo detalle.
+
+973
+01:47:50.400 --> 01:47:51.110
+EFREN JUAREZ CASTILLO: ¿vale?
+
+974
+01:47:54.170 --> 01:48:00.979
+EFREN JUAREZ CASTILLO: Y este y tiene que enviar una lectura.
+
+975
+01:48:01.150 --> 01:48:08.279
+EFREN JUAREZ CASTILLO: La lectura. Tomas la lectura, no mide la válvula, tiene que enviar la lectura y la foto a control.
+
+976
+01:48:09.070 --> 01:48:16.830
+EFREN JUAREZ CASTILLO: le puedes enviar, vale, y los 2 envíos deben quedar registrados
+
+977
+01:48:17.190 --> 01:48:27.309
+EFREN JUAREZ CASTILLO: entonces para pasar de base a depósito. Inspector debe ir por taller ande cuenta que está base, y hay un caminito que lleva a depósito. Y hay un caminito que lleva taller
+
+978
+01:48:27.990 --> 01:48:30.389
+EFREN JUAREZ CASTILLO: está aquí, tienen que pasar por acá. Por eso ¿no?
+
+979
+01:48:31.680 --> 01:48:41.429
+EFREN JUAREZ CASTILLO: Entonces este el dominio indica cuándo puede moverse, recargar, calibrar, medir y enviar todas esas acciones tan definidas, ¿no?
+
+980
+01:48:41.930 --> 01:48:51.220
+EFREN JUAREZ CASTILLO: Entonces la ruta del robot y envío de datos vale, está en base el robot sale de la base con carga de su batería de B. Uno
+
+981
+01:48:51.320 --> 01:49:03.919
+EFREN JUAREZ CASTILLO: en el taller puede recargar y puede su batería y puede cargar la cámara y en el depósito mide la válvula y toma fotografías de la válvula sale.
+
+982
+01:49:04.030 --> 01:49:12.699
+EFREN JUAREZ CASTILLO: Entonces cada páramo permite circular en ambos sentidos se puede ir al taller al depósito del depósito, al taller del taller a la base.
+
+983
+01:49:12.840 --> 01:49:22.859
+EFREN JUAREZ CASTILLO: vale y trayecto directo de la base a de de depósito, en
+
+984
+01:49:24.390 --> 01:49:35.250
+EFREN JUAREZ CASTILLO: hay visibilidad de base a depósitos, o sea, de aquí, puede ver, acá pero tiene que pasar por el taller, o sea, una cosa es que lo vea. Y otra cosa es que tenga que pasar por ti. No es como tú
+
+985
+01:49:35.400 --> 01:49:37.550
+EFREN JUAREZ CASTILLO: de aquí ves hasta allá el baño
+
+986
+01:49:37.990 --> 01:49:40.690
+EFREN JUAREZ CASTILLO: para ir al baño, vas a pasar por la sala.
+
+987
+01:49:40.800 --> 01:49:41.530
+EFREN JUAREZ CASTILLO: Vale.
+
+988
+01:49:42.470 --> 01:49:47.160
+EFREN JUAREZ CASTILLO: Mhm y un.
+
+989
+01:49:47.750 --> 01:49:51.190
+EFREN JUAREZ CASTILLO: Bueno, vamos adelantando este.
+
+990
+01:49:52.610 --> 01:50:04.360
+EFREN JUAREZ CASTILLO: bueno, vamos a control, recarga y recibe los datos, ubicación de control en Init. Este control es una estación fija de taller
+
+991
+01:50:04.570 --> 01:50:08.160
+EFREN JUAREZ CASTILLO: vale inspector. Uno es un robot que se traslada Saleh
+
+992
+01:50:08.370 --> 01:50:16.450
+EFREN JUAREZ CASTILLO: recarga en taller inspector. Uno llega con carga de 0, y este
+
+993
+01:50:16.740 --> 01:50:20.299
+EFREN JUAREZ CASTILLO: comparte zona con kontroldora. Me Me voy a adelantar un poquito.
+
+994
+01:50:20.470 --> 01:50:22.280
+EFREN JUAREZ CASTILLO: Vamos aquí los archivos? ¿no?
+
+995
+01:50:23.090 --> 01:50:24.590
+EFREN JUAREZ CASTILLO: Y
+
+996
+01:50:27.950 --> 01:50:29.690
+EFREN JUAREZ CASTILLO: bueno, aquí empiezo.
+
+997
+01:50:30.270 --> 01:50:35.490
+EFREN JUAREZ CASTILLO: Si se dan cuenta aquí, tenemos el taipi
+
+998
+01:50:36.290 --> 01:50:39.750
+EFREN JUAREZ CASTILLO: hace rato, nada más. Teníamos strips, que es lo que utilizamos.
+
+999
+01:50:39.990 --> 01:50:43.679
+EFREN JUAREZ CASTILLO: Pero aquí necesitamos. También tenemos Iipes.
+
+1000
+01:50:43.800 --> 01:50:46.310
+EFREN JUAREZ CASTILLO: ¿qué estyping es el tipado.
+
+1001
+01:50:46.450 --> 01:50:54.949
+EFREN JUAREZ CASTILLO: Vale, los objetos aquí pueden indicar un tipo de qué tipo son.
+
+1002
+01:50:55.920 --> 01:51:03.090
+EFREN JUAREZ CASTILLO: ¿existe una clase obviet, o sea, cuando algo no se dice de qué tipo es por default. Es de tipo obvio.
+
+1003
+01:51:03.320 --> 01:51:13.750
+EFREN JUAREZ CASTILLO: por ejemplo, equipo, zona objetivo y modo no se dice de de de qué tipo son.
+
+1004
+01:51:14.620 --> 01:51:27.630
+EFREN JUAREZ CASTILLO: Vale este batería nivel y almacén son de tipo Object Vale, es del tipo general, sale
+
+1005
+01:51:27.940 --> 01:51:32.179
+EFREN JUAREZ CASTILLO: robot, cámara y estación son de tipo equipo.
+
+1006
+01:51:32.510 --> 01:51:36.050
+EFREN JUAREZ CASTILLO: o sea, equipo, está, acá. No equipo. Es un tipo.
+
+1007
+01:51:36.520 --> 01:51:39.259
+EFREN JUAREZ CASTILLO: pero de de de del tipo equipo.
+
+1008
+01:51:40.200 --> 01:51:50.230
+EFREN JUAREZ CASTILLO: Este, un robot, ese tipo, tipo, una cámara es de tipo, equipo, unas estaciones de tipo equipo. Entonces lo que tenemos que a la derecha.
+
+1009
+01:51:51.290 --> 01:51:55.810
+EFREN JUAREZ CASTILLO: este, los nombres que quedan al final toman objeto como pa, L.
+
+1010
+01:51:56.270 --> 01:52:03.180
+EFREN JUAREZ CASTILLO: Estos que tenemos, no aquí. Este, por ejemplo, aquí tenemos aquí
+
+1011
+01:52:04.350 --> 01:52:08.979
+EFREN JUAREZ CASTILLO: aquí tenemos el Object de manera implícita, es decir.
+
+1012
+01:52:09.230 --> 01:52:14.649
+EFREN JUAREZ CASTILLO: a ver robot Cámara y estaciones de tipo equipo es esta línea de acá abajo.
+
+1013
+01:52:15.720 --> 01:52:21.910
+EFREN JUAREZ CASTILLO: Pero aquí, equipo, zona objetivo, modo, batería, nivel, almacén.
+
+1014
+01:52:22.200 --> 01:52:25.689
+EFREN JUAREZ CASTILLO: son de tipo o bien no lo estoy indicando. Son de tipo hoyo.
+
+1015
+01:52:25.790 --> 01:52:28.810
+EFREN JUAREZ CASTILLO: Acá. Lo pusimos. No vale.
+
+1016
+01:52:30.400 --> 01:52:32.690
+EFREN JUAREZ CASTILLO: Y
+
+1017
+01:52:35.210 --> 01:52:44.139
+EFREN JUAREZ CASTILLO: entonces se conserva el tipo Oyet. Si ese grupo aparece antes de otro tipo, o sea, por The lo pone del tipo obvio. Vamos al código.
+
+1018
+01:52:46.880 --> 01:52:58.489
+EFREN JUAREZ CASTILLO: Acá estamos diciendo recurements, tiping, o sea. Hay tipos de datos, y aquí estamos mostrando lo que antes no teníamos los tipos.
+
+1019
+01:52:58.950 --> 01:53:01.580
+EFREN JUAREZ CASTILLO: Y aquí que tenemos, dice: equipo.
+
+1020
+01:53:01.870 --> 01:53:07.530
+EFREN JUAREZ CASTILLO: zona, objetivo, modo, batería, nivel almacén. Todos estos son de tipo.
+
+1021
+01:53:07.640 --> 01:53:10.200
+EFREN JUAREZ CASTILLO: oye que es el tipo general, ¿no?
+
+1022
+01:53:11.050 --> 01:53:15.199
+EFREN JUAREZ CASTILLO: Y robot Cámara y estación son de tipo equipo.
+
+1023
+01:53:15.540 --> 01:53:19.529
+EFREN JUAREZ CASTILLO: Aquí estamos definiendo tipos de datos. Nada
+
+1024
+01:53:20.660 --> 01:53:23.840
+EFREN JUAREZ CASTILLO: puedo definir un taller como tipo objeto.
+
+1025
+01:53:25.170 --> 01:53:28.170
+EFREN JUAREZ CASTILLO: pues si no hay un tipo para definir el taller?
+
+1026
+01:53:28.440 --> 01:53:29.340
+EFREN JUAREZ CASTILLO: Pues sí,
+
+1027
+01:53:29.860 --> 01:53:39.679
+EFREN JUAREZ CASTILLO: ¿Por qué es importante el tipo? Porque hay acciones que aplican para cierto tipo. Por ejemplo, pensemos en algo. Si tú quieres tener un objeto
+
+1028
+01:53:39.800 --> 01:53:46.720
+EFREN JUAREZ CASTILLO: que es un automóvil, pero tienes diferentes automóviles, por ejemplo, tienes un actor.
+
+1029
+01:53:47.420 --> 01:53:52.549
+EFREN JUAREZ CASTILLO: Vale, tienes un tras un un volteo, un tráiler
+
+1030
+01:53:52.700 --> 01:53:58.849
+EFREN JUAREZ CASTILLO: pues mejor. Hago un tipo este móviles o carros
+
+1031
+01:53:59.930 --> 01:54:05.369
+EFREN JUAREZ CASTILLO: y tractor. Volteo y tráiler. Son de tipo carro, por fin los 3,
+
+1032
+01:54:05.850 --> 01:54:13.410
+EFREN JUAREZ CASTILLO: y entonces las acciones que creo que tienen ellos en común, como moverse las aplico al tipo vehículo
+
+1033
+01:54:14.010 --> 01:54:15.000
+EFREN JUAREZ CASTILLO: en general.
+
+1034
+01:54:15.120 --> 01:54:16.500
+EFREN JUAREZ CASTILLO: Esa es la idea.
+
+1035
+01:54:16.640 --> 01:54:17.370
+EFREN JUAREZ CASTILLO: Vale.
+
+1036
+01:54:17.760 --> 01:54:30.950
+EFREN JUAREZ CASTILLO: De hecho, si nosotros mostramos, mostramos aquí la jerarquía de los tipos, nos podemos dar cuenta, sale que equipo.
+
+1037
+01:54:31.940 --> 01:54:39.130
+EFREN JUAREZ CASTILLO: zona objetivo, modo, batería, todos estos que están aquí, Fíjense, son de tipo obvie
+
+1038
+01:54:39.370 --> 01:54:43.190
+EFREN JUAREZ CASTILLO: y robot cámara y estación son de tipo equipo.
+
+1039
+01:54:43.440 --> 01:54:46.950
+EFREN JUAREZ CASTILLO: O sea, ahí tenemos la la la jerarquía.
+
+1040
+01:54:47.320 --> 01:54:49.650
+EFREN JUAREZ CASTILLO: Este, de hecho a ver, déjeme.
+
+1041
+01:54:49.960 --> 01:54:55.460
+EFREN JUAREZ CASTILLO: déjeme, le le tomo un screen Shot aquí,
+
+1042
+01:54:56.180 --> 01:55:00.940
+EFREN JUAREZ CASTILLO: que se me permita hacer esto más más amplio.
+
+1043
+01:55:01.620 --> 01:55:07.669
+EFREN JUAREZ CASTILLO: El de ahí está, no sea un poquito mejor.
+
+1044
+01:55:10.940 --> 01:55:11.690
+EFREN JUAREZ CASTILLO: Vale.
+
+1045
+01:55:11.920 --> 01:55:22.199
+EFREN JUAREZ CASTILLO: Entonces, todos, o sea, hay un tipo de dato por default que es tipo Obvier. Pero tú puedes crear el tipo así, dijéramos aquí este almacén, pues hay
+
+1046
+01:55:22.410 --> 01:55:29.540
+EFREN JUAREZ CASTILLO: diferentes tipos de almacén de semillas, almacén de carros almacén de puedes generar tipos, no
+
+1047
+01:55:29.790 --> 01:55:33.769
+EFREN JUAREZ CASTILLO: subtipos, tipos y subtipos? No. Lo que está haciendo.
+
+1048
+01:55:35.120 --> 01:55:38.020
+EFREN JUAREZ CASTILLO: Entonces lo primero que cambia sale
+
+1049
+01:55:38.610 --> 01:55:42.700
+EFREN JUAREZ CASTILLO: es lo lo primero que estamos cambiando ahí.
+
+1050
+01:55:43.630 --> 01:55:50.910
+EFREN JUAREZ CASTILLO: Vale, Aquí está el árbol, ese árbol que que ven que yo despliegué, es este, no.
+
+1051
+01:55:51.020 --> 01:55:57.639
+EFREN JUAREZ CASTILLO: o sea, equipo son objetivo, modo, batería a nivel almacén. Son de tipo obvio.
+
+1052
+01:55:58.780 --> 01:56:04.680
+EFREN JUAREZ CASTILLO: Robot, Cámara y estación son de tipo equipo. Sale, ¿vale?
+
+1053
+01:56:05.190 --> 01:56:07.510
+EFREN JUAREZ CASTILLO: Bueno, eso es lo que tenemos, ¿no?
+
+1054
+01:56:09.040 --> 01:56:18.749
+EFREN JUAREZ CASTILLO: ¿cómo releer las declaraciones de objetos. Ahora vamos a las declaraciones de objetos. Por ejemplo, Inspector, 1 es de tipo robot. Eso es más padre.
+
+1055
+01:56:19.260 --> 01:56:22.770
+EFREN JUAREZ CASTILLO: Estos son los tipos. Lo tipos más generales.
+
+1056
+01:56:23.680 --> 01:56:33.969
+EFREN JUAREZ CASTILLO: Pero acá en el problema, tú tienes. Inspector, 1 es un robot.
+
+1057
+01:56:34.910 --> 01:56:42.690
+EFREN JUAREZ CASTILLO: Este es el tipo Cámara. Uno es una cámara, estación.
+
+1058
+01:56:43.820 --> 01:56:47.649
+EFREN JUAREZ CASTILLO: es perdón, control. Es de tipo. Estación.
+
+1059
+01:56:48.330 --> 01:56:55.389
+EFREN JUAREZ CASTILLO: base, taller y depósito son de tipo zona que son base taller y depósito, o son las áreas no
+
+1060
+01:56:58.840 --> 01:57:09.910
+EFREN JUAREZ CASTILLO: base, taller y depósito son de tipo, son vale válvula ese tipo objetivo.
+
+1061
+01:57:10.820 --> 01:57:14.170
+EFREN JUAREZ CASTILLO: los modos, que son los modos que tiene la Cámara.
+
+1062
+01:57:14.870 --> 01:57:19.170
+EFREN JUAREZ CASTILLO: la Cámara tiene modo detalle y modo panorámico.
+
+1063
+01:57:20.590 --> 01:57:27.520
+EFREN JUAREZ CASTILLO: Bat 1 es una batería B 0 de 1 y B. Dos son niveles
+
+1064
+01:57:28.290 --> 01:57:40.009
+EFREN JUAREZ CASTILLO: buffer 1 es el almacén, o sea, la memoria del robot donde puede almacenar la información, entonces estos son todos mis objetos. ¿qué pasa si yo quisiera tener 2 robots?
+
+1065
+01:57:40.390 --> 01:57:44.530
+EFREN JUAREZ CASTILLO: Pues es que tengo 2 robots
+
+1066
+01:57:45.300 --> 01:57:49.569
+EFREN JUAREZ CASTILLO: Inspector. Uno e inspector 2. Ahí tengo 2 robots.
+
+1067
+01:57:50.450 --> 01:57:56.790
+EFREN JUAREZ CASTILLO: Vale, tal Entonces este eso es lo que tú tienes que ir defendiendo. ¿no?
+
+1068
+01:57:57.130 --> 01:57:57.840
+EFREN JUAREZ CASTILLO: Vale.
+
+1069
+01:58:00.540 --> 01:58:02.820
+EFREN JUAREZ CASTILLO: Mhm: Vamos ahí
+
+1070
+01:58:07.550 --> 01:58:12.810
+EFREN JUAREZ CASTILLO: y en ahí está. ¿no?
+
+1071
+01:58:13.640 --> 01:58:17.050
+EFREN JUAREZ CASTILLO: Aquí están las declaraciones de objetos. Todo está ahí. Sale
+
+1072
+01:58:22.410 --> 01:58:32.340
+EFREN JUAREZ CASTILLO: Mhm: Bueno, ahora B Cero, B, Uno y B, Dos son hombres de niveles. ¿qué representan para mi mundo?
+
+1073
+01:58:32.660 --> 01:58:40.710
+EFREN JUAREZ CASTILLO: Pues ve 0? Quiere decir que este pues la pila está vacía y que implica.
+
+1074
+01:58:41.120 --> 01:58:43.170
+EFREN JUAREZ CASTILLO: pues el robot no se puede mover, No
+
+1075
+01:58:43.670 --> 01:58:46.079
+EFREN JUAREZ CASTILLO: ve 1 que es la carga inicial.
+
+1076
+01:58:46.410 --> 01:58:50.109
+EFREN JUAREZ CASTILLO: Permite un movimiento, o sea con B. Uno.
+
+1077
+01:58:50.220 --> 01:58:55.270
+EFREN JUAREZ CASTILLO: El robot se puede mover de un lugar a otro. Tiene pilas para mover.
+
+1078
+01:58:56.290 --> 01:59:02.049
+EFREN JUAREZ CASTILLO: B. Dos es la carga máxima de de de de batería.
+
+1079
+01:59:02.260 --> 01:59:06.199
+EFREN JUAREZ CASTILLO: Y estamos ¿vale? Entonces aquí tenemos no.
+
+1080
+01:59:07.320 --> 01:59:16.379
+EFREN JUAREZ CASTILLO: por ejemplo, de 0 B, Uno y B, 2 son los niveles, no. Y hay una función pasocarga de 0 a B, 1 sale
+
+1081
+01:59:17.120 --> 01:59:22.640
+EFREN JUAREZ CASTILLO: que paso carga de 0 B, 1 pues, para bajar
+
+1082
+01:59:23.170 --> 01:59:25.830
+EFREN JUAREZ CASTILLO: de de de B 1 a B. Cero.
+
+1083
+01:59:26.070 --> 01:59:30.120
+EFREN JUAREZ CASTILLO: Se debe buscar el pan. No pensemos en esto y
+
+1084
+01:59:30.830 --> 01:59:35.749
+EFREN JUAREZ CASTILLO: aquí en el dominio. Debe haber un predicado que se llame paso carga
+
+1085
+01:59:36.110 --> 01:59:40.820
+EFREN JUAREZ CASTILLO: a ver si alguien lo encuentra que esta no pasó carga.
+
+1086
+01:59:40.960 --> 01:59:52.490
+EFREN JUAREZ CASTILLO: Estamos ¿Qué recibe 2 do 2, 2 parámetros siguiente y actual, pero son de tipo nivel.
+
+1087
+01:59:53.390 --> 01:59:54.829
+EFREN JUAREZ CASTILLO: Hay 2 niveles.
+
+1088
+01:59:55.860 --> 02:00:02.749
+EFREN JUAREZ CASTILLO: Este es el nivel actual, y este es el nivel siguiente: si yo le digo.
+
+1089
+02:00:03.120 --> 02:00:08.790
+EFREN JUAREZ CASTILLO: pues está en en en B 1 y va a pasar a B: Cero, pues estás cargando
+
+1090
+02:00:09.390 --> 02:00:15.210
+EFREN JUAREZ CASTILLO: si está E E en B 0 y va a pasar a B, Uno se está pagando? ¿no? Si el paso carga
+
+1091
+02:00:15.540 --> 02:00:21.199
+EFREN JUAREZ CASTILLO: vale, vale entonces la pilas por cargar o descargar
+
+1092
+02:00:23.760 --> 02:00:29.330
+EFREN JUAREZ CASTILLO: operativo. Describe una condición del equipo operativo.
+
+1093
+02:00:29.690 --> 02:00:34.210
+EFREN JUAREZ CASTILLO: equipo, o sea, le pasamos quienes es un equipo.
+
+1094
+02:00:35.290 --> 02:00:40.250
+EFREN JUAREZ CASTILLO: Quiénes son los objetos de tipo equipo. A ver si me dicen cuáles son los objetos de tipo equipo.
+
+1095
+02:00:45.590 --> 02:00:50.609
+EFREN JUAREZ CASTILLO: la cámara, el robot, y no me acuerdo. ¿cuál era el otro también yo
+
+1096
+02:00:50.720 --> 02:00:56.429
+EFREN JUAREZ CASTILLO: Vale. Entonces veamos acá quiénes son de tipo equipo a ver.
+
+1097
+02:00:57.120 --> 02:01:01.899
+EFREN JUAREZ CASTILLO: Pero acá acá estábamos en los ticos.
+
+1098
+02:01:02.410 --> 02:01:09.350
+EFREN JUAREZ CASTILLO: Aquí está no la cámara, el robot y la estación son de tipo de equipo.
+
+1099
+02:01:10.370 --> 02:01:22.009
+EFREN JUAREZ CASTILLO: Entonces operativo, equipo, me dices si el equipo está operativo, el paso, le el el el equipo está operativo o no está operativo, no
+
+1100
+02:01:23.070 --> 02:01:31.600
+EFREN JUAREZ CASTILLO: operativo C Se usa, por ejemplo, en la predicción de calibrar, o sea. Si yo quiero calibrar, por ejemplo.
+
+1101
+02:01:32.130 --> 02:01:49.110
+EFREN JUAREZ CASTILLO: hay hay una acción, este la acción calibrar. Vamos a ver acción, calibrar una. Qué va a calibrar, vale
+
+1102
+02:01:50.020 --> 02:01:52.729
+EFREN JUAREZ CASTILLO: que recibe, recibe un robot.
+
+1103
+02:01:53.540 --> 02:01:59.930
+EFREN JUAREZ CASTILLO: Vale, recibe la cámara y recibe una zona, vale.
+
+1104
+02:02:00.070 --> 02:02:06.409
+EFREN JUAREZ CASTILLO: que es la la la la pre condición que el robot esté operativo
+
+1105
+02:02:07.160 --> 02:02:09.809
+EFREN JUAREZ CASTILLO: y que la Cámara esté operativa.
+
+1106
+02:02:10.120 --> 02:02:13.640
+EFREN JUAREZ CASTILLO: tales, o sea que estén operativos, están funcionando.
+
+1107
+02:02:14.100 --> 02:02:21.760
+EFREN JUAREZ CASTILLO: Vale entonces operativo cámara, pues Tamara. Uno
+
+1108
+02:02:22.080 --> 02:02:27.749
+EFREN JUAREZ CASTILLO: es una su cámara del tipo equipo operativo. Equipo que no tiene
+
+1109
+02:02:28.030 --> 02:02:33.649
+EFREN JUAREZ CASTILLO: opera. ¿qué pasa si nosotros pudiéramos operativo taller? Sería incorrecta.
+
+1110
+02:02:34.150 --> 02:02:38.280
+EFREN JUAREZ CASTILLO: porque taller es una zona, no es un equipo.
+
+1111
+02:02:38.600 --> 02:02:46.659
+EFREN JUAREZ CASTILLO: o sea, cuando yo ejecuto, por ejemplo, un predicado operativo y le pasó algo aquí. Este algo tiene que ser de tipo equipo.
+
+1112
+02:02:46.850 --> 02:02:53.690
+EFREN JUAREZ CASTILLO: Si le pasó una cámara, está bien, pero si le pasa un taller, esto es un error. Y ahí es donde vemos a
+
+1113
+02:02:53.900 --> 02:02:59.500
+EFREN JUAREZ CASTILLO: este que coincidan los tipos. Por eso son los tipos necesarios. Vale
+
+1114
+02:03:01.200 --> 02:03:09.250
+EFREN JUAREZ CASTILLO: la firma de un predicado. Por ejemplo, aquí dice el predicado, es en
+
+1115
+02:03:10.520 --> 02:03:16.040
+EFREN JUAREZ CASTILLO: y recibe 2 parámetros R, que es un robot y Z, que es una zona.
+
+1116
+02:03:16.260 --> 02:03:17.959
+EFREN JUAREZ CASTILLO: ¿y ¿Qué me va a decir
+
+1117
+02:03:18.070 --> 02:03:20.489
+EFREN JUAREZ CASTILLO: si el robot está en una zona.
+
+1118
+02:03:21.070 --> 02:03:26.489
+EFREN JUAREZ CASTILLO: Por ejemplo, si yo le pongo en inspector, 1 que es un robot
+
+1119
+02:03:26.630 --> 02:03:29.590
+EFREN JUAREZ CASTILLO: y base que es una zona.
+
+1120
+02:03:29.910 --> 02:03:33.730
+EFREN JUAREZ CASTILLO: ¿vale? Entonces, si me voy aquí a ver
+
+1121
+02:03:34.000 --> 02:03:40.690
+EFREN JUAREZ CASTILLO: este inspector. Uno es un robot, vale y base.
+
+1122
+02:03:41.410 --> 02:03:45.180
+EFREN JUAREZ CASTILLO: es una zona. Está bien. No es correcto.
+
+1123
+02:03:45.540 --> 02:03:48.530
+EFREN JUAREZ CASTILLO: Inspector. Uno es un robot y base. Es una zona.
+
+1124
+02:03:48.790 --> 02:03:55.889
+EFREN JUAREZ CASTILLO: Pero si yo pusiera yo en depósito. Inspector Uno: Aquí hay un error, porque el primero de aquí
+
+1125
+02:03:56.600 --> 02:04:02.760
+EFREN JUAREZ CASTILLO: debería de ser un robot y depósito. No es un robot, y el segundo
+
+1126
+02:04:03.100 --> 02:04:10.429
+EFREN JUAREZ CASTILLO: sale, debería ser una zona Inspector. Uno no es una zona, es un robot, entonces debe haber congruencia.
+
+1127
+02:04:10.600 --> 02:04:19.409
+EFREN JUAREZ CASTILLO: Hay que revisar los argumentos, 1 por 1 y en el orden vale fijado por la firma que la firma, pues
+
+1128
+02:04:19.620 --> 02:04:23.440
+EFREN JUAREZ CASTILLO: la forma en que está descrito el predicado vale.
+
+1129
+02:04:24.730 --> 02:04:34.210
+EFREN JUAREZ CASTILLO: Por ejemplo, admite admite que este son los modos que acepta. Una cámara vale.
+
+1130
+02:04:34.460 --> 02:04:40.720
+EFREN JUAREZ CASTILLO: Por ejemplo, admite recibe 2 parámetros, una cámara y un mod.
+
+1131
+02:04:40.830 --> 02:04:50.760
+EFREN JUAREZ CASTILLO: Entonces, por ejemplo, admite Cámara. Uno detalle: quiere decir que la Cámara, 1, este
+
+1132
+02:04:51.390 --> 02:04:55.159
+EFREN JUAREZ CASTILLO: admite un modo de detalle en el estado inicial.
+
+1133
+02:04:56.030 --> 02:05:01.800
+EFREN JUAREZ CASTILLO: por ejemplo, aquí en el estado inicial. Aquí está Cámara. Uno que es de tipo
+
+1134
+02:05:01.920 --> 02:05:05.310
+EFREN JUAREZ CASTILLO: cámara. Bueno, este no es el estado inicial son los objetos. Sale.
+
+1135
+02:05:05.620 --> 02:05:07.189
+EFREN JUAREZ CASTILLO: está el estado de inser vale
+
+1136
+02:05:07.440 --> 02:05:12.760
+EFREN JUAREZ CASTILLO: y estado en estado inicial. Dice que la Cámara 1 admite detalle.
+
+1137
+02:05:12.870 --> 02:05:14.160
+EFREN JUAREZ CASTILLO: Vamos a ver.
+
+1138
+02:05:15.140 --> 02:05:22.870
+EFREN JUAREZ CASTILLO: Vamos a ver el estado inicial y tenemos admit Vale, aquí está.
+
+1139
+02:05:23.480 --> 02:05:29.699
+EFREN JUAREZ CASTILLO: Eso quiere decir que al inicio, la Cámara admite el modo detalle.
+
+1140
+02:05:31.350 --> 02:05:39.320
+EFREN JUAREZ CASTILLO: Mhm: Ahora, si ponemos admite cámara, 1 panorámico.
+
+1141
+02:05:39.430 --> 02:05:44.870
+EFREN JUAREZ CASTILLO: primero cámara, 1, pues si es cámara panorámico, es un modo, habría que verlo.
+
+1142
+02:05:45.010 --> 02:05:46.910
+EFREN JUAREZ CASTILLO: Vamos acá los modos.
+
+1143
+02:05:49.650 --> 02:05:55.779
+EFREN JUAREZ CASTILLO: Mhm, Pues sí, es un modo tal vez
+
+1144
+02:05:56.740 --> 02:06:01.509
+EFREN JUAREZ CASTILLO: detalle y panorámico. Son 2 modos de la Cámara si es un modo.
+
+1145
+02:06:02.000 --> 02:06:06.040
+EFREN JUAREZ CASTILLO: pero en el estado inicial es falso. ¿por qué?
+
+1146
+02:06:06.520 --> 02:06:13.980
+EFREN JUAREZ CASTILLO: Porque sí tiene los los los, o sea, los parámetros son correctos, pero en el estado inicial no está,
+
+1147
+02:06:14.080 --> 02:06:16.989
+EFREN JUAREZ CASTILLO: no está configurado de esa manera.
+
+1148
+02:06:17.380 --> 02:06:20.899
+EFREN JUAREZ CASTILLO: La ves, es decir, en el estado inicial.
+
+1149
+02:06:21.070 --> 02:06:24.100
+EFREN JUAREZ CASTILLO: Si yo en el estado inicial.
+
+1150
+02:06:25.030 --> 02:06:35.700
+EFREN JUAREZ CASTILLO: Quisiera decir en el estado inicial. La Cámara admite modo detalle, sí
+
+1151
+02:06:36.060 --> 02:06:46.440
+EFREN JUAREZ CASTILLO: en el estado inicial. La Cámara admite modo panorámico, no ¿Por qué, pues busquen en todas las sentencias de ines y no van a encontrar
+
+1152
+02:06:46.710 --> 02:06:56.579
+EFREN JUAREZ CASTILLO: este que admite el modo a ver operativo operativo operativo a bordo, admite cámara, 1 detalle, patrón, almacén, vacío.
+
+1153
+02:06:56.760 --> 02:07:09.339
+EFREN JUAREZ CASTILLO: tramo, tramo, visiblen visible, medible, batería, paso. No está el listado inicial, entonces la Cámara solo admite
+
+1154
+02:07:09.680 --> 02:07:12.000
+EFREN JUAREZ CASTILLO: el modo a detalle.
+
+1155
+02:07:12.250 --> 02:07:20.349
+EFREN JUAREZ CASTILLO: ¿qué pasa si el robot quisiera tomar una foto en un modo panorámico, tendría que cambiar el modo
+
+1156
+02:07:20.860 --> 02:07:28.450
+EFREN JUAREZ CASTILLO: ¿Cómo va a cambiar el modo, pues depende de este un segundo.
+
+1157
+02:07:29.210 --> 02:07:35.120
+EFREN JUAREZ CASTILLO: Y bueno, buenas noches. Permita, Sí,
+
+1158
+02:07:38.840 --> 02:07:41.379
+EFREN JUAREZ CASTILLO: este quedamos que 7 y media.
+
+1159
+02:07:43.990 --> 02:07:49.899
+EFREN JUAREZ CASTILLO: Sí, Siete. Y media, llego por ahí ahora. Bye
+
+1160
+02:07:53.400 --> 02:08:00.450
+EFREN JUAREZ CASTILLO: Este. Entonces, si yo quiero tomar una foto en modo panorámico
+
+1161
+02:08:00.980 --> 02:08:04.130
+EFREN JUAREZ CASTILLO: en el estado inicial. No lo puedo hacer.
+
+1162
+02:08:04.970 --> 02:08:14.810
+EFREN JUAREZ CASTILLO: Hay forma de cambiar mi cámara a un modo panorámico. Tendría que este ver si hay una función
+
+1163
+02:08:15.280 --> 02:08:17.790
+EFREN JUAREZ CASTILLO: vale que me permita
+
+1164
+02:08:18.030 --> 02:08:25.520
+EFREN JUAREZ CASTILLO: cambiar en está enviar fotos. No creo que sea ésta enviar lectura, Ver esas son las acciones, no
+
+1165
+02:08:25.790 --> 02:08:33.340
+EFREN JUAREZ CASTILLO: enviar lectura, vaciar, medir o no. Creo que sea esta fotografiar.
+
+1166
+02:08:33.770 --> 02:08:38.990
+EFREN JUAREZ CASTILLO: Solo que en un efecto cambiara la cámara en un modo no calibrar
+
+1167
+02:08:39.750 --> 02:08:46.029
+EFREN JUAREZ CASTILLO: aquí, calibrar, dice calibrar recibo un robot recibe una cámara y recibo una zona, vale
+
+1168
+02:08:46.540 --> 02:08:50.790
+EFREN JUAREZ CASTILLO: las precondiciones es que luego está operativo
+
+1169
+02:08:51.410 --> 02:08:54.500
+EFREN JUAREZ CASTILLO: que que la cámara esté operativa
+
+1170
+02:08:54.820 --> 02:08:57.709
+EFREN JUAREZ CASTILLO: que la Cámara esté a bordo del robot
+
+1171
+02:08:58.060 --> 02:08:59.820
+EFREN JUAREZ CASTILLO: que el robot está en la zona
+
+1172
+02:09:00.100 --> 02:09:02.559
+EFREN JUAREZ CASTILLO: y que el patrón se encuentre en Z.
+
+1173
+02:09:03.960 --> 02:09:05.290
+EFREN JUAREZ CASTILLO: En la zona seta.
+
+1174
+02:09:05.490 --> 02:09:12.339
+EFREN JUAREZ CASTILLO: No, Esto es calibrar. El efecto es la cámara calibrada, pero no tengo aquí,
+
+1175
+02:09:12.550 --> 02:09:17.690
+EFREN JUAREZ CASTILLO: es recargar, supongo que es para la batería, este mover ¿no?
+
+1176
+02:09:18.120 --> 02:09:25.609
+EFREN JUAREZ CASTILLO: Entonces no hay una acción que me cambie de de de de modo la Cámara. ¿estamos
+
+1177
+02:09:25.990 --> 02:09:33.110
+EFREN JUAREZ CASTILLO: entonces una pregunta: no examen pudiera ser. Puede después del robot, tomar una foto panorámica.
+
+1178
+02:09:33.870 --> 02:09:34.600
+EFREN JUAREZ CASTILLO: ¿no?
+
+1179
+02:09:36.640 --> 02:09:42.079
+EFREN JUAREZ CASTILLO: ¿por qué? Porque al inicio la cámara 1 está en modo detalle
+
+1180
+02:09:42.660 --> 02:09:55.290
+EFREN JUAREZ CASTILLO: y no hay una acción para cambiarla a modo panorámico. Dale. Pero, bueno, este voy a seguir explicando. Me quedo aquí. Estoy en la página en la diapositiva 52 de 70
+
+1181
+02:09:55.440 --> 02:10:06.659
+EFREN JUAREZ CASTILLO: en los espacios que vayamos teniendo. Voy a ir avanzando a partir de aquí. Les dejo todo eso. Creo que es mucho para analizar, para repasar. Y para entender.
+
+1182
+02:10:07.020 --> 02:10:15.800
+EFREN JUAREZ CASTILLO: tenemos clase, Creo que el jueves, los miércoles no me acuerdo. La tiene programada es clase de una hora. Es el contenido de la materia.
+
+1183
+02:10:16.270 --> 02:10:20.809
+EFREN JUAREZ CASTILLO: Si me da tiempo abordo algo de esto está relacionado. Obviamente está relacionada.
+
+1184
+02:10:20.930 --> 02:10:31.489
+EFREN JUAREZ CASTILLO: pero en los espacios que vaya teniendo voy a ir avanzando en esto. Vale, sería todo. Revisen esto con calma. Pruébenlo, pracquenlo y nos vemos en la clase
+
+1185
+02:10:32.560 --> 02:10:36.810
+EFREN JUAREZ CASTILLO: que tengan una muy buena tarde noche. Bye Bye.
+
+1186
+02:10:37.880 --> 02:10:40.369
+EFREN JUAREZ CASTILLO: Me tengo que ir porque ya me hablaron.
+
+1187
+02:10:40.370 --> 02:10:41.770
+Jonnathan Rodrigo Huertas Salas: Gracias por.
+
+1188
+02:10:41.770 --> 02:10:42.220
+Lina Maria Buitrago Espindola: Gracias.
+
+1189
+02:10:42.220 --> 02:10:43.220
+EFREN JUAREZ CASTILLO: Buenas noches.
+

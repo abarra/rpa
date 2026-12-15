@@ -247,7 +247,7 @@ Quedan 0,5 páginas para dificultades, declaración de IA y referencias. Las cap
 
 Las casillas de 4.1 y 4.2 se rellenaron al principio y no están al día. El estado real está en la sección 1. La sección 4.3 sí está actualizada.
 
-El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respondió y listaba `dual-bfws-ffparser` y `lama-first`. El 2026-11-30 se obtuvo un plan de 4 acciones para el mundo de bloques (`PDDL/Mundo_de_bloques_PDDL/problem.plan`, que no indica el planificador usado). El caso base del *rover* sigue sin ejecutarse. Alternativa en línea: editor.planning.domains. El servicio falló durante el laboratorio de clase; ver el plan alternativo en 11.5.
+El 2026-11-29 el servicio `https://solver.planning.domains:5001/package` respondió y listaba `dual-bfws-ffparser` y `lama-first`. El 2026-11-30 se obtuvo un plan de 4 acciones para el mundo de bloques (`contenido_curso/Temas/Tema8/labs/Mundo_de_bloques_PDDL/problem.plan`, que no indica el planificador usado). El caso base del *rover* sigue sin ejecutarse. Alternativa en línea: editor.planning.domains. El servicio falló durante el laboratorio de clase; ver el plan alternativo en 11.5.
 
 ### 4.1 Alexis
 
